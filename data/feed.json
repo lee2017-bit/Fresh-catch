@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-14T14:59:03+00:00",
+ "generated_at": "2026-12-14T23:56:15+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -21,11 +21,11 @@
     "step"
    ],
    "license": "GPL-3.0",
-   "stars": 25535,
-   "forks": 1988,
+   "stars": 26129,
+   "forks": 2035,
    "created_at": "2026-12-02T18:09:07Z",
-   "pushed_at": "2026-12-14T09:00:39Z",
-   "stars_per_day": 2151.6,
+   "pushed_at": "2026-12-14T15:15:39Z",
+   "stars_per_day": 2134.5,
    "readme": "https://github.com/wrong-nebula/sculta/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -99,11 +99,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 16889,
-   "forks": 2673,
+   "stars": 16986,
+   "forks": 2693,
    "created_at": "2026-12-05T11:09:19Z",
-   "pushed_at": "2026-12-14T14:48:31Z",
-   "stars_per_day": 1843.9,
+   "pushed_at": "2026-12-14T23:39:55Z",
+   "stars_per_day": 1781.9,
    "readme": "https://github.com/larpcity/larp/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -179,11 +179,11 @@
     "virtual-machine"
    ],
    "license": "GPL-3.0",
-   "stars": 12619,
-   "forks": 1368,
+   "stars": 12965,
+   "forks": 1419,
    "created_at": "2026-12-09T12:52:57Z",
-   "pushed_at": "2026-12-14T13:43:06Z",
-   "stars_per_day": 2480.4,
+   "pushed_at": "2026-12-14T23:52:55Z",
+   "stars_per_day": 2374.3,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -263,11 +263,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 9248,
-   "forks": 952,
+   "stars": 9942,
+   "forks": 1041,
    "created_at": "2026-12-06T21:12:44Z",
-   "pushed_at": "2026-12-14T14:32:49Z",
-   "stars_per_day": 1194.8,
+   "pushed_at": "2026-12-14T21:39:36Z",
+   "stars_per_day": 1225.4,
    "readme": "https://github.com/skuza-oss/vodka/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -313,16 +313,6 @@
      ]
     },
     "runtimes": {
-     "python_min": {
-      "value": "3.10",
-      "evidence": [
-       {
-        "quote": "For releases with vodka-linux-x86 64.tar.gz , extract the archive on a Linux filesystem and run ./vodka-launcher from the extracted vodka directory. The desktop launcher uses Python 3.10+ and Tk. It c",
-        "line": 53,
-        "source": "https://github.com/skuza-oss/vodka/blob/main/README.md#L53"
-       }
-      ]
-     },
      "node_min": {
       "value": 24,
       "evidence": [
@@ -361,11 +351,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 8681,
-   "forks": 1091,
+   "stars": 8736,
+   "forks": 1094,
    "created_at": "2026-11-27T20:42:34Z",
-   "pushed_at": "2026-12-14T14:06:07Z",
-   "stars_per_day": 517.9,
+   "pushed_at": "2026-12-14T22:41:28Z",
+   "stars_per_day": 509.8,
    "readme": "https://github.com/nvdriver/nvdriver/blob/master/README.md",
    "requirements": {
     "gpu": {
@@ -434,6 +424,76 @@
    "flags": []
   },
   {
+   "id": "rokartur/rscode",
+   "url": "https://github.com/rokartur/rscode",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "language": "Rust",
+   "topics": [],
+   "license": "Apache-2.0",
+   "stars": 8388,
+   "forks": 467,
+   "created_at": "2026-11-25T10:08:13Z",
+   "pushed_at": "2026-12-14T22:16:37Z",
+   "stars_per_day": 428.5,
+   "readme": "https://github.com/rokartur/rscode/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": [],
+     "vendors": [
+      "apple"
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Builds for macOS, Linux and Windows.",
+       "line": 29,
+       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
+      },
+      {
+       "quote": "Builds for macOS, Linux and Windows.",
+       "line": 29,
+       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
+      },
+      {
+       "quote": "Builds for macOS, Linux and Windows.",
+       "line": 29,
+       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
+      }
+     ]
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 24,
+      "evidence": [
+       {
+        "quote": "Rust (stable) with cargo-gc 0.2.0, Bun 1.4.5, Node.js 24 and Zig 0.17 (it builds the terminal's libghostty-vt):",
+        "line": 159,
+        "source": "https://github.com/rokartur/rscode/blob/main/README.md#L159"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "cargo install cargo-gc --version 0.2.0 --locked",
+     "bun port/tools/build-exthost"
+    ],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
    "id": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
@@ -451,11 +511,11 @@
     "qwen"
    ],
    "license": "MIT",
-   "stars": 7949,
-   "forks": 1194,
+   "stars": 8190,
+   "forks": 1223,
    "created_at": "2026-11-25T07:28:51Z",
-   "pushed_at": "2026-12-14T12:37:51Z",
-   "stars_per_day": 411.6,
+   "pushed_at": "2026-12-14T18:54:25Z",
+   "stars_per_day": 416.0,
    "readme": "https://github.com/alesha-pro/llm.asm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -525,17 +585,98 @@
    "flags": []
   },
   {
+   "id": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "language": "Python",
+   "topics": [
+    "ccpa",
+    "cli",
+    "data-brokers",
+    "data-deletion",
+    "gdpr",
+    "lgpd",
+    "mcp",
+    "mcp-server",
+    "opt-out",
+    "personal-data"
+   ],
+   "license": "MIT",
+   "stars": 7884,
+   "forks": 640,
+   "created_at": "2026-11-26T17:53:07Z",
+   "pushed_at": "2026-12-14T23:02:13Z",
+   "stars_per_day": 431.9,
+   "readme": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
+       "line": 113,
+       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
+      },
+      {
+       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
+       "line": 113,
+       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
+      },
+      {
+       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
+       "line": 113,
+       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
+      }
+     ]
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.8",
+      "evidence": [
+       {
+        "quote": "- Python 3.8 or newer. Check with python --version . If you do not have it, get it free from python.org.",
+        "line": 57,
+        "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L57"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "pip install fuck-data-brokers"
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
-   "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+   "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
    "language": "C++",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 7410,
-   "forks": 479,
+   "stars": 7451,
+   "forks": 481,
    "created_at": "2026-12-02T08:36:55Z",
-   "pushed_at": "2026-12-11T22:16:23Z",
-   "stars_per_day": 604.1,
+   "pushed_at": "2026-12-14T17:31:07Z",
+   "stars_per_day": 589.6,
    "readme": "https://github.com/mxhm11cr/WSM/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -543,13 +684,13 @@
      "evidence": [
       {
        "quote": "- GPU acceleration on supported hosts — a virtual GPU exposes Metal support; graphics-driver and hardware compatibility still apply.",
-       "line": 68,
-       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L68"
+       "line": 70,
+       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L70"
       },
       {
        "quote": "- A Vulkan-capable GPU; an SSD and sufficient free disk space for macOS are recommended.",
-       "line": 80,
-       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L80"
+       "line": 82,
+       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L82"
       }
      ],
      "vendors": [
@@ -562,13 +703,13 @@
      "evidence": [
       {
        "quote": "iOS Simulator is now a supported feature, rather than experimental. For the best experience, use a PC with at least 16 GB RAM , and allocate at least 8 GB RAM and preferably 6 or more vCPUs to the mac",
-       "line": 24,
-       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L24"
+       "line": 26,
+       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L26"
       },
       {
        "quote": "- 6 GB RAM minimum; more memory is recommended for multitasking.",
-       "line": 79,
-       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L79"
+       "line": 81,
+       "source": "https://github.com/mxhm11cr/WSM/blob/main/README.md#L81"
       }
      ]
     },
@@ -619,11 +760,11 @@
     "rl-environment"
    ],
    "license": "MIT",
-   "stars": 7284,
-   "forks": 689,
+   "stars": 7367,
+   "forks": 694,
    "created_at": "2026-12-06T05:12:35Z",
    "pushed_at": "2026-12-14T13:39:17Z",
-   "stars_per_day": 866.4,
+   "stars_per_day": 839.0,
    "readme": "https://github.com/HKUDS/Game-Anything/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -685,156 +826,6 @@
    "flags": []
   },
   {
-   "id": "rokartur/rscode",
-   "url": "https://github.com/rokartur/rscode",
-   "description": "Visual Studio Code, rebuilt in Rust",
-   "language": "Rust",
-   "topics": [],
-   "license": "Apache-2.0",
-   "stars": 7161,
-   "forks": 398,
-   "created_at": "2026-11-25T10:08:13Z",
-   "pushed_at": "2026-12-14T14:40:41Z",
-   "stars_per_day": 372.9,
-   "readme": "https://github.com/rokartur/rscode/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": [],
-     "vendors": [
-      "apple"
-     ]
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Builds for macOS, Linux and Windows.",
-       "line": 29,
-       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
-      },
-      {
-       "quote": "Builds for macOS, Linux and Windows.",
-       "line": 29,
-       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
-      },
-      {
-       "quote": "Builds for macOS, Linux and Windows.",
-       "line": 29,
-       "source": "https://github.com/rokartur/rscode/blob/main/README.md#L29"
-      }
-     ]
-    },
-    "runtimes": {
-     "node_min": {
-      "value": 24,
-      "evidence": [
-       {
-        "quote": "Rust (stable) with cargo-gc 0.2.0, Bun 1.4.5, Node.js 24 and Zig 0.17 (it builds the terminal's libghostty-vt):",
-        "line": 155,
-        "source": "https://github.com/rokartur/rscode/blob/main/README.md#L155"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "cargo install cargo-gc --version 0.2.0 --locked",
-     "bun port/tools/build-exthost"
-    ],
-    "kinds": []
-   },
-   "flags": []
-  },
-  {
-   "id": "gary23w/f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-   "language": "Python",
-   "topics": [
-    "ccpa",
-    "cli",
-    "data-brokers",
-    "data-deletion",
-    "gdpr",
-    "lgpd",
-    "mcp",
-    "mcp-server",
-    "opt-out",
-    "personal-data"
-   ],
-   "license": "MIT",
-   "stars": 7034,
-   "forks": 597,
-   "created_at": "2026-11-26T17:53:07Z",
-   "pushed_at": "2026-12-13T21:17:06Z",
-   "stars_per_day": 393.4,
-   "readme": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
-       "line": 113,
-       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
-      },
-      {
-       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
-       "line": 113,
-       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
-      },
-      {
-       "quote": "Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that r",
-       "line": 113,
-       "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L113"
-      }
-     ]
-    },
-    "runtimes": {
-     "python_min": {
-      "value": "3.8",
-      "evidence": [
-       {
-        "quote": "- Python 3.8 or newer. Check with python --version . If you do not have it, get it free from python.org.",
-        "line": 57,
-        "source": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md#L57"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "pip install fuck-data-brokers"
-    ],
-    "kinds": [
-     "mcp_server",
-     "library"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
@@ -852,11 +843,11 @@
     "game-engine"
    ],
    "license": "Apache-2.0",
-   "stars": 6888,
-   "forks": 1032,
+   "stars": 6907,
+   "forks": 1036,
    "created_at": "2026-11-25T10:35:45Z",
-   "pushed_at": "2026-12-14T14:49:32Z",
-   "stars_per_day": 359.1,
+   "pushed_at": "2026-12-14T18:57:19Z",
+   "stars_per_day": 353.2,
    "readme": "https://github.com/nexu-io/opengame/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -906,11 +897,11 @@
    "language": "Swift",
    "topics": [],
    "license": "AGPL-3.0",
-   "stars": 5475,
-   "forks": 1619,
+   "stars": 5482,
+   "forks": 1623,
    "created_at": "2026-11-25T17:29:48Z",
    "pushed_at": "2026-11-30T07:42:12Z",
-   "stars_per_day": 289.8,
+   "stars_per_day": 284.5,
    "readme": "https://github.com/Reukix/Reloc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -958,11 +949,11 @@
    "language": "Python",
    "topics": [],
    "license": "MIT",
-   "stars": 5175,
-   "forks": 413,
+   "stars": 5247,
+   "forks": 414,
    "created_at": "2026-11-25T03:33:15Z",
    "pushed_at": "2026-12-12T17:07:58Z",
-   "stars_per_day": 265.7,
+   "stars_per_day": 264.3,
    "readme": "https://github.com/baidu/Unlimited-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1026,6 +1017,76 @@
    "flags": []
   },
   {
+   "id": "LewisOrton/tailremote",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+   "language": "C",
+   "topics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 4948,
+   "forks": 388,
+   "created_at": "2026-12-02T11:33:28Z",
+   "pushed_at": "2026-12-14T22:02:26Z",
+   "stars_per_day": 395.3,
+   "readme": "https://github.com/LewisOrton/tailremote/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": [],
+     "vendors": [
+      "apple"
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+       "line": 9,
+       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L9"
+      },
+      {
+       "quote": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+       "line": 9,
+       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L9"
+      },
+      {
+       "quote": "TailRemote is the missing 0.5 MB native host. Install it on macOS, Windows, or Omarchy (Arch Linux · Hyprland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right t",
+       "line": 41,
+       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L41"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill",
+     "cli"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "google/anneal",
    "url": "https://github.com/google/anneal",
    "description": "Formal verification for Rust programs in Lean 4",
@@ -1037,11 +1098,11 @@
     "verification"
    ],
    "license": "Apache-2.0",
-   "stars": 4592,
+   "stars": 4609,
    "forks": 146,
    "created_at": "2026-11-24T18:24:40Z",
-   "pushed_at": "2026-12-14T07:29:36Z",
-   "stars_per_day": 231.3,
+   "pushed_at": "2026-12-14T23:28:38Z",
+   "stars_per_day": 227.8,
    "readme": "https://github.com/google/anneal/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1084,11 +1145,11 @@
     "claude"
    ],
    "license": "NOASSERTION",
-   "stars": 4550,
-   "forks": 678,
+   "stars": 4584,
+   "forks": 679,
    "created_at": "2026-12-08T10:52:45Z",
    "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 737.3,
+   "stars_per_day": 700.5,
    "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1132,11 +1193,11 @@
     "windows"
    ],
    "license": "Apache-2.0",
-   "stars": 4368,
-   "forks": 351,
+   "stars": 4391,
+   "forks": 357,
    "created_at": "2026-11-28T10:38:22Z",
    "pushed_at": "2026-12-14T06:08:35Z",
-   "stars_per_day": 269.9,
+   "stars_per_day": 265.3,
    "readme": "https://github.com/Nwflower/Reims-Go/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1217,87 +1278,17 @@
    "flags": []
   },
   {
-   "id": "LewisOrton/tailremote",
-   "url": "https://github.com/LewisOrton/tailremote",
-   "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-   "language": "C",
-   "topics": [
-    "hevc",
-    "hyprland",
-    "linux",
-    "low-latency",
-    "macos",
-    "omarchy",
-    "remote-desktop",
-    "screen-sharing",
-    "self-hosted",
-    "tailscale"
-   ],
-   "license": "AGPL-3.0",
-   "stars": 3989,
-   "forks": 309,
-   "created_at": "2026-12-02T11:33:28Z",
-   "pushed_at": "2026-12-14T06:55:56Z",
-   "stars_per_day": 328.5,
-   "readme": "https://github.com/LewisOrton/tailremote/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": [],
-     "vendors": [
-      "apple"
-     ]
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "0.5 MB native remote desktop (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-       "line": 9,
-       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L9"
-      },
-      {
-       "quote": "0.5 MB native remote desktop (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-       "line": 9,
-       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L9"
-      },
-      {
-       "quote": "TailRemote is the missing 0.5 MB native host. Install it on macOS, Windows, or Omarchy (Arch Linux · Hyprland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right t",
-       "line": 39,
-       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L39"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "agent_skill",
-     "cli"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "openai/mcpfs",
    "url": "https://github.com/openai/mcpfs",
    "description": "MCP Filesystem Tools",
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 3943,
-   "forks": 221,
+   "stars": 3959,
+   "forks": 224,
    "created_at": "2026-12-01T22:52:12Z",
    "pushed_at": "2026-12-01T22:52:24Z",
-   "stars_per_day": 311.2,
+   "stars_per_day": 303.5,
    "readme": "https://github.com/openai/mcpfs/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1360,11 +1351,11 @@
     "quantitative-finance"
    ],
    "license": "MIT",
-   "stars": 3871,
-   "forks": 859,
+   "stars": 3886,
+   "forks": 863,
    "created_at": "2026-12-09T22:03:13Z",
    "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 822.7,
+   "stars_per_day": 765.2,
    "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1410,11 +1401,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 3469,
-   "forks": 1804,
+   "stars": 3467,
+   "forks": 1805,
    "created_at": "2026-12-05T14:06:06Z",
    "pushed_at": "2026-12-14T04:01:32Z",
-   "stars_per_day": 383.9,
+   "stars_per_day": 368.4,
    "readme": "https://github.com/Covex-Code/covex-neuron/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1467,11 +1458,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 3291,
-   "forks": 304,
+   "stars": 3343,
+   "forks": 307,
    "created_at": "2026-12-08T11:49:20Z",
-   "pushed_at": "2026-12-14T14:44:24Z",
-   "stars_per_day": 536.7,
+   "pushed_at": "2026-12-14T23:48:09Z",
+   "stars_per_day": 513.9,
    "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1544,6 +1535,66 @@
    "flags": []
   },
   {
+   "id": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+   "language": "TypeScript",
+   "topics": [
+    "2d-animation",
+    "agent-skills",
+    "ai-agent",
+    "anime",
+    "arkit",
+    "avatar",
+    "cloudflare-workers",
+    "face-tracking",
+    "gemini",
+    "live2d"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 3306,
+   "forks": 378,
+   "created_at": "2026-12-09T12:17:22Z",
+   "pushed_at": "2026-12-14T14:30:48Z",
+   "stars_per_day": 602.7,
+   "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Windows 路径跨平台修复 & 小太阳 2K 精模 ：@Molinzzj ( 62)",
+       "line": 303,
+       "source": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md#L303"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npm install",
+     "npm run dev",
+     "npm run build",
+     "npm run deploy"
+    ],
+    "kinds": [
+     "agent_skill",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "isaac-btw/AmericasLauncher",
    "url": "https://github.com/isaac-btw/AmericasLauncher",
    "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
@@ -1555,11 +1606,11 @@
     "xbox"
    ],
    "license": "GPL-3.0",
-   "stars": 3256,
-   "forks": 275,
+   "stars": 3290,
+   "forks": 280,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-14T14:54:24Z",
-   "stars_per_day": 169.9,
+   "pushed_at": "2026-12-14T22:34:33Z",
+   "stars_per_day": 168.4,
    "readme": "https://github.com/isaac-btw/AmericasLauncher/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1618,116 +1669,17 @@
    "flags": []
   },
   {
-   "id": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-   "language": "TypeScript",
-   "topics": [
-    "2d-animation",
-    "agent-skills",
-    "ai-agent",
-    "anime",
-    "arkit",
-    "avatar",
-    "cloudflare-workers",
-    "face-tracking",
-    "gemini",
-    "live2d"
-   ],
-   "license": "AGPL-3.0",
-   "stars": 3235,
-   "forks": 370,
-   "created_at": "2026-12-09T12:17:22Z",
-   "pushed_at": "2026-12-14T14:30:48Z",
-   "stars_per_day": 632.8,
-   "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "- Windows 路径跨平台修复 & 小太阳 2K 精模 ：@Molinzzj ( 62)",
-       "line": 303,
-       "source": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md#L303"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "npm install",
-     "npm run dev",
-     "npm run build",
-     "npm run deploy"
-    ],
-    "kinds": [
-     "agent_skill",
-     "library"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "ibelick/skills",
-   "url": "https://github.com/ibelick/skills",
-   "description": "Making things with agents.",
-   "language": "Markdown",
-   "topics": [
-    "skills"
-   ],
-   "license": "MIT",
-   "stars": 3231,
-   "forks": 137,
-   "created_at": "2026-11-30T08:15:42Z",
-   "pushed_at": "2026-12-11T08:53:32Z",
-   "stars_per_day": 226.3,
-   "readme": "https://github.com/ibelick/skills/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "npx skills add ibelick/skills"
-    ],
-    "kinds": [
-     "agent_skill"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "QwenLM/Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
    "description": "",
    "language": null,
    "topics": [],
    "license": null,
-   "stars": 3207,
-   "forks": 134,
+   "stars": 3254,
+   "forks": 137,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 531.5,
+   "stars_per_day": 507.9,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1760,17 +1712,56 @@
    ]
   },
   {
+   "id": "ibelick/skills",
+   "url": "https://github.com/ibelick/skills",
+   "description": "Making things with agents.",
+   "language": "Markdown",
+   "topics": [
+    "skills"
+   ],
+   "license": "MIT",
+   "stars": 3244,
+   "forks": 137,
+   "created_at": "2026-11-30T08:15:42Z",
+   "pushed_at": "2026-12-11T08:53:32Z",
+   "stars_per_day": 221.4,
+   "readme": "https://github.com/ibelick/skills/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx skills add ibelick/skills"
+    ],
+    "kinds": [
+     "agent_skill"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "MiniMax-AI/MFlashKV",
    "url": "https://github.com/MiniMax-AI/MFlashKV",
    "description": "",
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 3192,
-   "forks": 331,
+   "stars": 3202,
+   "forks": 332,
    "created_at": "2026-12-05T06:13:39Z",
    "pushed_at": "2026-12-14T04:37:39Z",
-   "stars_per_day": 340.8,
+   "stars_per_day": 328.8,
    "readme": "https://github.com/MiniMax-AI/MFlashKV/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1827,11 +1818,11 @@
     "telegram-downloader"
    ],
    "license": "AGPL-3.0",
-   "stars": 2976,
-   "forks": 62,
+   "stars": 2989,
+   "forks": 63,
    "created_at": "2026-11-26T17:00:03Z",
    "pushed_at": "2026-12-13T07:10:27Z",
-   "stars_per_day": 166.1,
+   "stars_per_day": 163.4,
    "readme": "https://github.com/beautifulrem/tdl-next/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1900,11 +1891,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 2929,
-   "forks": 370,
+   "stars": 2972,
+   "forks": 376,
    "created_at": "2026-12-07T06:58:03Z",
-   "pushed_at": "2026-12-13T04:06:52Z",
-   "stars_per_day": 399.4,
+   "pushed_at": "2026-12-14T16:10:13Z",
+   "stars_per_day": 385.6,
    "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1920,17 +1911,17 @@
      "only": [],
      "evidence": [
       {
-       "quote": "🦀 One Rust binary. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
        "line": 45,
        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
       },
       {
-       "quote": "🦀 One Rust binary. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
        "line": 45,
        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
       },
       {
-       "quote": "🦀 One Rust binary. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
        "line": 45,
        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
       }
@@ -1942,8 +1933,8 @@
       "evidence": [
        {
         "quote": "When decompiled functions are recompiled and run against the original machine code, 1,203 of 1,600 of Zword's agree on every input, against Ghidra's 988, Borer's 922 and Kuna's 779. On each binary but",
-        "line": 71,
-        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L71"
+        "line": 73,
+        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L73"
        }
       ]
      }
@@ -1965,17 +1956,77 @@
    "flags": []
   },
   {
+   "id": "mrnote-ai/MRNote",
+   "url": "https://github.com/mrnote-ai/MRNote",
+   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on G",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "app",
+    "crdt",
+    "docx",
+    "editor",
+    "electron",
+    "knowledge-base",
+    "markdown",
+    "mcp",
+    "miro"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 2962,
+   "forks": 252,
+   "created_at": "2026-12-02T12:46:30Z",
+   "pushed_at": "2026-12-12T22:49:07Z",
+   "stars_per_day": 237.6,
+   "readme": "https://github.com/mrnote-ai/MRNote/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Files as windows",
+       "line": 22,
+       "source": "https://github.com/mrnote-ai/MRNote/blob/main/README.md#L22"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npm install",
+     "npm run fonts     # the open substitutes for Office's fonts",
+     "npm run build",
+     "npm run preview   # http://localhost:5178"
+    ],
+    "kinds": [
+     "mcp_server",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "xikhar/pixelcore",
    "url": "https://github.com/xikhar/pixelcore",
    "description": "An Agent Skill for making pixel art games and animations",
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2923,
-   "forks": 228,
+   "stars": 2958,
+   "forks": 234,
    "created_at": "2026-12-04T00:52:37Z",
    "pushed_at": "2026-12-05T21:00:14Z",
-   "stars_per_day": 276.1,
+   "stars_per_day": 269.9,
    "readme": "https://github.com/xikhar/pixelcore/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2015,66 +2066,6 @@
    "flags": []
   },
   {
-   "id": "mrnote-ai/MRNote",
-   "url": "https://github.com/mrnote-ai/MRNote",
-   "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on G",
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "app",
-    "crdt",
-    "docx",
-    "editor",
-    "electron",
-    "knowledge-base",
-    "markdown",
-    "mcp",
-    "miro"
-   ],
-   "license": "AGPL-3.0",
-   "stars": 2879,
-   "forks": 252,
-   "created_at": "2026-12-02T12:46:30Z",
-   "pushed_at": "2026-12-12T22:49:07Z",
-   "stars_per_day": 238.1,
-   "readme": "https://github.com/mrnote-ai/MRNote/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Files as windows",
-       "line": 22,
-       "source": "https://github.com/mrnote-ai/MRNote/blob/main/README.md#L22"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "npm install",
-     "npm run fonts     # the open substitutes for Office's fonts",
-     "npm run build",
-     "npm run preview   # http://localhost:5178"
-    ],
-    "kinds": [
-     "mcp_server",
-     "library"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
@@ -2084,11 +2075,11 @@
     "free-llm-api"
    ],
    "license": "NOASSERTION",
-   "stars": 2805,
-   "forks": 342,
+   "stars": 2848,
+   "forks": 343,
    "created_at": "2026-12-10T15:21:20Z",
    "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 704.0,
+   "stars_per_day": 653.6,
    "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2155,11 +2146,11 @@
     "yt-dlp"
    ],
    "license": "AGPL-3.0",
-   "stars": 2445,
-   "forks": 293,
+   "stars": 2450,
+   "forks": 294,
    "created_at": "2026-11-26T17:28:47Z",
    "pushed_at": "2026-12-03T00:24:39Z",
-   "stars_per_day": 136.6,
+   "stars_per_day": 134.1,
    "readme": "https://github.com/sol1560/Captae/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2240,11 +2231,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 2293,
-   "forks": 184,
+   "stars": 2412,
+   "forks": 197,
    "created_at": "2026-12-11T04:21:45Z",
    "pushed_at": "2026-12-14T13:21:22Z",
-   "stars_per_day": 666.1,
+   "stars_per_day": 632.1,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2320,11 +2311,11 @@
    "language": "Rust",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 2281,
+   "stars": 2283,
    "forks": 536,
    "created_at": "2026-11-28T02:16:43Z",
-   "pushed_at": "2026-12-13T17:03:22Z",
-   "stars_per_day": 138.0,
+   "pushed_at": "2026-12-14T21:43:29Z",
+   "stars_per_day": 135.1,
    "readme": "https://github.com/lobomfz/VIctory-xmem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2420,11 +2411,11 @@
     "solver"
    ],
    "license": "Apache-2.0",
-   "stars": 2235,
-   "forks": 237,
+   "stars": 2256,
+   "forks": 239,
    "created_at": "2026-11-27T10:40:59Z",
    "pushed_at": "2026-12-14T13:23:39Z",
-   "stars_per_day": 130.1,
+   "stars_per_day": 128.5,
    "readme": "https://github.com/zhojyu/nedo/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2480,58 +2471,6 @@
    "flags": []
   },
   {
-   "id": "QwinkleTee/fastsh",
-   "url": "https://github.com/QwinkleTee/fastsh",
-   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-   "language": "Rust",
-   "topics": [],
-   "license": "MIT",
-   "stars": 2182,
-   "forks": 145,
-   "created_at": "2026-12-06T10:15:16Z",
-   "pushed_at": "2026-12-10T22:21:22Z",
-   "stars_per_day": 266.2,
-   "readme": "https://github.com/QwinkleTee/fastsh/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Run AI coding agents on Windows at Linux speed — in one standalone .exe .",
-       "line": 3,
-       "source": "https://github.com/QwinkleTee/fastsh/blob/main/README.md#L3"
-      },
-      {
-       "quote": "Run AI coding agents on Windows at Linux speed — in one standalone .exe .",
-       "line": 3,
-       "source": "https://github.com/QwinkleTee/fastsh/blob/main/README.md#L3"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "cargo test --locked",
-     "cargo build --release --locked"
-    ],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "atomsprout/vphone-windows",
    "url": "https://github.com/atomsprout/vphone-windows",
    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
@@ -2549,11 +2488,11 @@
     "vphone"
    ],
    "license": "NOASSERTION",
-   "stars": 2180,
-   "forks": 254,
+   "stars": 2196,
+   "forks": 256,
    "created_at": "2026-12-06T02:37:02Z",
    "pushed_at": "2026-12-14T06:17:55Z",
-   "stars_per_day": 256.0,
+   "stars_per_day": 247.1,
    "readme": "https://github.com/atomsprout/vphone-windows/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2624,17 +2563,69 @@
    ]
   },
   {
+   "id": "QwinkleTee/fastsh",
+   "url": "https://github.com/QwinkleTee/fastsh",
+   "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+   "language": "Rust",
+   "topics": [],
+   "license": "MIT",
+   "stars": 2195,
+   "forks": 146,
+   "created_at": "2026-12-06T10:15:16Z",
+   "pushed_at": "2026-12-14T15:25:26Z",
+   "stars_per_day": 256.1,
+   "readme": "https://github.com/QwinkleTee/fastsh/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Run AI coding agents on Windows at Linux speed — in one standalone .exe .",
+       "line": 3,
+       "source": "https://github.com/QwinkleTee/fastsh/blob/main/README.md#L3"
+      },
+      {
+       "quote": "Run AI coding agents on Windows at Linux speed — in one standalone .exe .",
+       "line": 3,
+       "source": "https://github.com/QwinkleTee/fastsh/blob/main/README.md#L3"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "cargo test --locked",
+     "cargo build --release --locked"
+    ],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "LumineResearch/Lumine2",
    "url": "https://github.com/LumineResearch/Lumine2",
    "description": "",
    "language": "Python",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 2163,
+   "stars": 2169,
    "forks": 271,
    "created_at": "2026-11-30T13:16:58Z",
    "pushed_at": "2026-12-10T04:40:58Z",
-   "stars_per_day": 153.7,
+   "stars_per_day": 150.2,
    "readme": "https://github.com/LumineResearch/Lumine2/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2724,11 +2715,11 @@
     "ui"
    ],
    "license": "Apache-2.0",
-   "stars": 2127,
-   "forks": 119,
+   "stars": 2143,
+   "forks": 126,
    "created_at": "2026-11-28T09:44:59Z",
-   "pushed_at": "2026-12-14T14:53:54Z",
-   "stars_per_day": 131.1,
+   "pushed_at": "2026-12-14T18:27:43Z",
+   "stars_per_day": 129.2,
    "readme": "https://github.com/DEEIX-AI/cpui/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -2788,11 +2779,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 2091,
-   "forks": 250,
+   "stars": 2094,
+   "forks": 251,
    "created_at": "2026-11-25T00:06:55Z",
-   "pushed_at": "2026-12-14T00:00:08Z",
-   "stars_per_day": 106.6,
+   "pushed_at": "2026-12-14T23:40:12Z",
+   "stars_per_day": 104.7,
    "readme": "https://github.com/tyr0nsur/Darner/blob/main/README.md",
    "requirements": {
     "gpu": {
