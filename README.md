@@ -13,7 +13,7 @@ Fresh Catch is an open agentic website for the Open Agentic Web Challenge (Cogni
 
 ## How it stays fresh
 
-`.github/workflows/pages.yml` runs daily: `pipeline/build_feed.py` reads the GitHub search API and READMEs by rules (no LLM, no cost), commits `data/feed.json`, and republishes GitHub Pages.
+`.github/workflows/refresh.yml` runs daily: `pipeline/build_feed.py` reads the GitHub search API and READMEs by rules (no LLM, no cost), commits `data/feed.json`, and republishes GitHub Pages.
 
 ## Develop
 

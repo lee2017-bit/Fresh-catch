@@ -1,0 +1,51 @@
+# Checks the live site after each publish, in a real headless browser:
+# the board renders with tags, machine matching works, the agent files load
+# cross-origin, the chat runs end to end against a mocked model, and the MCP
+# server answers using the live feed.
+name: Live check
+on:
+  workflow_run:
+    workflows: ["Refresh catch and publish"]
+    types: [completed]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Wait until Pages serves today's catch
+        run: |
+          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          WANT=$(python3 -c "import json;print(json.load(open('data/feed.json'))['generated_at'])")
+          for i in $(seq 1 40); do
+            GOT=$(curl -fsS "${SITE}data/feed.json?nocache=$i" | python3 -c "import json,sys;print(json.load(sys.stdin)['generated_at'])" || true)
+            echo "try $i: live=$GOT want=$WANT"
+            [ "$GOT" = "$WANT" ] && exit 0
+            sleep 15
+          done
+          echo "Pages did not serve the new catch in time; checking what is live."
+      - name: CORS headers on the agent files
+        run: |
+          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          for f in "" agent-manifest.json fresh_catch.network.json links.json agent-mcp.json .well-known/nsdeploy.json data/feed.json js/fit.js bridge/action-bridge.html; do
+            CODE=$(curl -s -o /dev/null -w "%{http_code}" "${SITE}${f}")
+            ACAO=$(curl -sI "${SITE}${f}" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')
+            echo "${f:-index.html}: HTTP $CODE, Access-Control-Allow-Origin: ${ACAO:-none}"
+            [ "$CODE" = "200" ] || exit 1
+          done
+      - name: Install a headless browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Browser checks on the live site
+        run: PW_DIR=/tmp/pw node tests/live/live-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+      - name: MCP server answers with the live feed
+        run: node tests/live/mcp-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"

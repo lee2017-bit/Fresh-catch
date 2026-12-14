@@ -1,0 +1,155 @@
+// Checks the live Fresh Catch site in a real headless browser (Playwright, Chromium).
+// Usage: PW_DIR=/tmp/pw node tests/live/live-check.mjs <site URL ending in />
+// The LLM is mocked: requests to the default router are answered by a scripted model,
+// so the chat runs end to end with no real key and no cost.
+import assert from "node:assert/strict";
+import { createRequire } from "node:module";
+
+const SITE = process.argv[2];
+const require = createRequire(`${process.env.PW_DIR || "/tmp/pw"}/`);
+const { chromium } = require("playwright");
+
+/** A scripted model: picks a tool from the ones offered, then answers from the tool result. */
+class MockModel {
+  static calls = [];
+
+  static sse(delta, finish) {
+    const chunk = (d, f) => `data: ${JSON.stringify({id: "mock", object: "chat.completion.chunk", model: "mock-model", choices: [{index: 0, delta: d, finish_reason: f}]})}\n\n`;
+    return chunk(delta, null) + chunk({}, finish) + "data: [DONE]\n\n";
+  }
+
+  static toolCall(name, args) {
+    return MockModel.sse({role: "assistant", tool_calls: [{index: 0, id: `call_${MockModel.calls.length}`, type: "function", function: {name, arguments: JSON.stringify(args)}}]}, "tool_calls");
+  }
+
+  static reply(body) {
+    MockModel.calls.push(body);
+    const tools = (body.tools || []).map((t) => t.function.name);
+    const last = body.messages[body.messages.length - 1];
+    if (last.role === "tool") {
+      return MockModel.sse({role: "assistant", content: `MOCK RESULT: ${String(last.content).slice(0, 600)}`}, "stop");
+    }
+    const user = body.messages.filter((m) => m.role === "user").map((m) => (typeof m.content === "string" ? m.content : JSON.stringify(m.content))).join(" ");
+    if (tools.includes("website_check_fit")) {
+      return MockModel.toolCall("website_check_fit", {ids: ["__TOP__"], profile: {os: "windows", gpu: "none", vram_gb: 0, ram_gb: 16}});
+    }
+    const fitAgent = tools.find((t) => t.includes("fit_checker"));
+    if (fitAgent && /fit|run on/i.test(user)) {
+      return MockModel.toolCall(fitAgent, {request: "Check __TOP__ for a Windows laptop with no GPU and 16 GB RAM."});
+    }
+    if (tools.includes("website_search_new_repos")) {
+      return MockModel.toolCall("website_search_new_repos", {query: "", limit: 3});
+    }
+    return MockModel.sse({role: "assistant", content: "MOCK RESULT: no tool"}, "stop");
+  }
+}
+
+async function main() {
+  assert.ok(SITE && SITE.endsWith("/"), "Pass the site URL, ending in /.");
+  const browser = await chromium.launch();
+  const context = await browser.newContext();
+  const errors = [];
+  let top = "";
+  await context.route("https://api.otari.ai/**", async (route) => {
+    const cors = {"access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "POST, OPTIONS"};
+    if (route.request().method() === "OPTIONS") return route.fulfill({status: 204, headers: cors});
+    const body = JSON.parse(route.request().postData() || "{}");
+    let text = MockModel.reply(body);
+    text = text.replaceAll("__TOP__", top);
+    await route.fulfill({status: 200, headers: {"content-type": "text/event-stream", ...cors}, body: text});
+  });
+
+  // 1. The board renders, with requirement tags.
+  const page = await context.newPage();
+  page.on("pageerror", (e) => errors.push(String(e)));
+  await page.goto(SITE, {waitUntil: "networkidle"});
+  await page.waitForSelector("#repo-list li.catch");
+  const cards = await page.locator("#repo-list li.catch").count();
+  const tags = await page.locator("#repo-list li.catch .tag").count();
+  assert.equal(await page.locator("h1").innerText().then((t) => t.replace(/\s+/g, " ").trim().toUpperCase()), "FRESH CATCH");
+  assert.ok(cards >= 10, `only ${cards} catches on the board`);
+  assert.ok(tags >= cards, `only ${tags} tags for ${cards} catches`);
+  top = (await page.locator("#repo-list li.catch h3 a").first().innerText()).trim();
+  console.log(`OK board: ${cards} catches, ${tags} tags, top catch ${top}`);
+
+  // 2. Machine matching: save a profile and every catch gets a verdict stamp.
+  await page.selectOption("#profile-form select[name=os]", "windows");
+  await page.selectOption("#profile-form select[name=gpu]", "none");
+  await page.fill("#profile-form input[name=ram_gb]", "16");
+  await page.click("#profile-form button[type=submit]");
+  await page.waitForSelector("#repo-list li.catch .stamp");
+  const stamps = await page.locator("#repo-list li.catch .stamp").count();
+  const verdicts = await page.locator("#repo-list li.catch .stamp").allInnerTexts();
+  const counts = {};
+  for (const v of verdicts) counts[v] = (counts[v] || 0) + 1;
+  assert.equal(stamps, cards);
+  assert.ok(Object.keys(counts).length >= 2, "every catch got the same verdict");
+  const saved = await page.evaluate(() => localStorage.getItem("fresh-catch.profile.v1"));
+  assert.ok(saved && saved.includes("windows"));
+  console.log(`OK matching: ${JSON.stringify(counts)}`);
+  await page.click("#profile-clear");
+  await page.waitForFunction(() => !document.querySelector("#repo-list .stamp"));
+  console.log("OK matching: forgetting the machine removes the verdicts");
+
+  // 3. The agent files load cross-origin, as another site would read them.
+  const other = await context.newPage();
+  await other.goto("https://example.com/");
+  const cross = await other.evaluate(async (site) => {
+    const out = {};
+    for (const f of ["agent-manifest.json", "fresh_catch.network.json", "links.json", "agent-mcp.json", ".well-known/nsdeploy.json", "data/feed.json"]) {
+      try {
+        const r = await fetch(site + f);
+        const j = await r.json();
+        out[f] = r.ok ? `ok (${Object.keys(j).slice(0, 3).join(", ")})` : `HTTP ${r.status}`;
+      } catch (e) {
+        out[f] = `blocked: ${e.message}`;
+      }
+    }
+    return out;
+  }, SITE);
+  for (const [f, v] of Object.entries(cross)) {
+    console.log(`${v.startsWith("ok") ? "OK" : "FAIL"} cross-origin ${f}: ${v}`);
+    assert.ok(v.startsWith("ok"), `${f} did not load cross-origin`);
+  }
+
+  // 4. The assistant boots, asks for a key with none set.
+  await page.waitForFunction(() => /needs your AI provider key|connected/i.test(document.querySelector("#assistant-status")?.textContent || ""), null, {timeout: 30000});
+  console.log(`OK assistant without a key: "${await page.locator("#assistant-status").innerText()}"`);
+
+  // 5. With a key (a fake one; the model is mocked), the chat runs end to end.
+  const chat = await context.newPage();
+  chat.on("pageerror", (e) => errors.push(String(e)));
+  await chat.addInitScript(() => {
+    sessionStorage.setItem("nsweb-byok-tab-key", "sk-mock-not-a-real-key");
+    sessionStorage.setItem("nsweb-byok-model", "");
+    sessionStorage.setItem("nsweb-byok-router", "");
+  });
+  await chat.goto(SITE, {waitUntil: "networkidle"});
+  await chat.waitForFunction(() => /connected/i.test(document.querySelector("#assistant-status")?.textContent || ""), null, {timeout: 30000});
+  const ask = async (text) => {
+    const before = MockModel.calls.length;
+    await chat.fill("#ns-input", text);
+    await chat.click("#ns-send");
+    await chat.waitForFunction((n) => [...document.querySelectorAll("#ns-msgs .ns-msg.bot")].filter((m) => m.textContent.includes("MOCK RESULT")).length >= n, before === 0 ? 1 : 2, {timeout: 60000});
+    const bots = await chat.locator("#ns-msgs .ns-msg.bot").allInnerTexts();
+    return bots.filter((b) => b.includes("MOCK RESULT")).pop();
+  };
+  const first = await ask("What landed today?");
+  assert.ok(first.includes(top), `the chat answer does not name the top catch: ${first.slice(0, 200)}`);
+  console.log(`OK chat search: the scripted model called website_search_new_repos and got ${top}`);
+  const second = await ask(`Will ${top} run on my laptop? Check the fit.`);
+  assert.match(second, /can_use|check_first|cannot_use/);
+  const toolNames = MockModel.calls.flatMap((c) => (c.tools || []).map((t) => t.function.name));
+  assert.ok(toolNames.includes("website_check_fit"), "fit_checker never got its tools");
+  console.log(`OK chat fit: fishmonger asked fit_checker, which ran website_check_fit: ${second.match(/can_use|check_first|cannot_use/)[0]}`);
+  console.log(`OK model calls: ${MockModel.calls.length}, key sent only to the mocked router`);
+
+  assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);
+  await browser.close();
+  console.log("ALL LIVE CHECKS PASSED");
+}
+
+main().catch((e) => {
+  console.error("LIVE CHECK FAILED:", e);
+  process.exit(1);
+});

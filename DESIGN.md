@@ -21,7 +21,7 @@ Agents don't find new GitHub tools on their own; a person has to tell them. And 
 3. **MCP server** (`mcp/worker.js`, Cloudflare Workers free plan): keyless, CORS-open, stateless Streamable HTTP. Tools: `search_new_repos`, `get_repo_requirements`, `get_fit_rules`. Lets Claude Code and other agents use the feed directly; `mcp/server.json` is ready for the official MCP registry.
 
 ## Data pipeline
-`pipeline/build_feed.py` (stdlib, no LLM): GitHub search API (created in last 21 days, >150 stars, sorted by stars) → README from raw.githubusercontent.com → regex rules with negation handling → JSON. `.github/workflows/feed.yml` runs it daily on GitHub Actions (free for public repos, built-in token). Ran here on 2026-12-14: 40 repos.
+`pipeline/build_feed.py` (stdlib, no LLM): GitHub search API (created in last 21 days, >150 stars, sorted by stars) → README from raw.githubusercontent.com → regex rules with negation handling → JSON. `.github/workflows/refresh.yml` runs it daily on GitHub Actions (free for public repos, built-in token), commits the feed and republishes the gh-pages branch; `live-check.yml` then tests the live site in headless Chromium. Ran here on 2026-12-14: 40 repos.
 
 Known rule limits: README wording varies, so some values are wrong (e.g. disk size near "GPU memory"). Evidence quotes make errors visible. Flags: `no_clear_license`, `star_spike_low_forks` (stars rising very fast with few forks).
 
