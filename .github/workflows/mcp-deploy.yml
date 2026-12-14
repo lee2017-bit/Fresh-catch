@@ -1,0 +1,55 @@
+# Publishes the MCP server (mcp/worker.js) to Cloudflare Workers, free plan.
+# Needs two repository secrets that the owner adds: CLOUDFLARE_API_TOKEN (Workers edit only)
+# and CLOUDFLARE_ACCOUNT_ID. Without them the job says so and ends green.
+name: Deploy MCP server
+on:
+  push:
+    branches: [main]
+    paths: ["mcp/**", ".github/workflows/mcp-deploy.yml"]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: mcp-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Check the Cloudflare secrets
+        id: secrets
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Skipped: add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID as repository secrets to publish the MCP server."
+          fi
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ready == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.secrets.outputs.ready == 'true'
+        with:
+          node-version: "22"
+      - name: Deploy to Cloudflare Workers
+        id: deploy
+        if: steps.secrets.outputs.ready == 'true'
+        working-directory: mcp
+        run: |
+          npx --yes wrangler@4 deploy 2>&1 | tee /tmp/deploy.log
+          URL=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' /tmp/deploy.log | head -1)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "MCP server: ${URL}/mcp"
+      - name: Check the deployed MCP server
+        if: steps.secrets.outputs.ready == 'true' && steps.deploy.outputs.url != ''
+        env:
+          MCP_URL: ${{ steps.deploy.outputs.url }}/mcp
+        run: |
+          sleep 10
+          curl -fsS -o /dev/null -w "preflight HTTP %{http_code}\n" -X OPTIONS -H "Origin: https://example.com" "$MCP_URL"
+          curl -fsS -X POST "$MCP_URL" -H "content-type: application/json" -H "accept: application/json, text/event-stream" \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_new_repos","arguments":{"limit":2}}}' | head -c 600; echo
