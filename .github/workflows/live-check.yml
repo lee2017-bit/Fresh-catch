@@ -54,5 +54,8 @@ jobs:
           name: live-screenshots
           path: /tmp/shots
           retention-days: 7
+      - name: Print screenshots for review (base64)
+        if: github.event_name == 'workflow_dispatch'
+        run: for f in /tmp/shots/*.jpg; do echo "SHOT-BEGIN $(basename $f)"; base64 -w0 "$f"; echo; echo "SHOT-END"; done
       - name: MCP server answers with the live feed
         run: node tests/live/mcp-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"

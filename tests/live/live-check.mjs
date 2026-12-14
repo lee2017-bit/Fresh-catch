@@ -70,7 +70,7 @@ async function main() {
   assert.ok(cards >= 10, `only ${cards} catches on the board`);
   assert.ok(tags >= cards, `only ${tags} tags for ${cards} catches`);
   top = (await page.locator("#repo-list li.catch h3 a").first().innerText()).trim();
-  if (process.env.SHOT_DIR) await page.screenshot({path: `${process.env.SHOT_DIR}/board.png`, fullPage: false});
+  if (process.env.SHOT_DIR) await page.screenshot({path: `${process.env.SHOT_DIR}/board.jpg`, type: "jpeg", quality: 55, fullPage: true});
   console.log(`OK board: ${cards} catches, ${tags} tags, top catch ${top}`);
 
   // 2. Machine matching: save a profile and every catch gets a verdict stamp.
@@ -90,7 +90,7 @@ async function main() {
   console.log(`OK matching: ${JSON.stringify(counts)}`);
   if (process.env.SHOT_DIR) {
     await page.setViewportSize({width: 390, height: 844});
-    await page.screenshot({path: `${process.env.SHOT_DIR}/phone-verdicts.png`});
+    await page.screenshot({path: `${process.env.SHOT_DIR}/phone-verdicts.jpg`, type: "jpeg", quality: 55});
     await page.setViewportSize({width: 1280, height: 720});
   }
   await page.click("#profile-clear");
