@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-14T14:48:20+00:00",
+ "generated_at": "2026-12-14T14:50:40+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -21,11 +21,11 @@
     "step"
    ],
    "license": "GPL-3.0",
-   "stars": 25511,
+   "stars": 25516,
    "forks": 1987,
    "created_at": "2026-12-02T18:09:07Z",
    "pushed_at": "2026-12-14T09:00:39Z",
-   "stars_per_day": 2150.9,
+   "stars_per_day": 2151.0,
    "readme": "https://github.com/wrong-nebula/sculta/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -99,11 +99,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 16888,
+   "stars": 16889,
    "forks": 2672,
    "created_at": "2026-12-05T11:09:19Z",
-   "pushed_at": "2026-12-14T14:41:26Z",
-   "stars_per_day": 1845.3,
+   "pushed_at": "2026-12-14T14:48:31Z",
+   "stars_per_day": 1845.0,
    "readme": "https://github.com/larpcity/larp/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -179,11 +179,11 @@
     "virtual-machine"
    ],
    "license": "GPL-3.0",
-   "stars": 12605,
+   "stars": 12606,
    "forks": 1368,
    "created_at": "2026-12-09T12:52:57Z",
    "pushed_at": "2026-12-14T13:43:06Z",
-   "stars_per_day": 2481.2,
+   "stars_per_day": 2480.6,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -263,7 +263,7 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 9224,
+   "stars": 9226,
    "forks": 949,
    "created_at": "2026-12-06T21:12:44Z",
    "pushed_at": "2026-12-14T14:32:49Z",
@@ -451,7 +451,7 @@
     "qwen"
    ],
    "license": "MIT",
-   "stars": 7944,
+   "stars": 7945,
    "forks": 1193,
    "created_at": "2026-11-25T07:28:51Z",
    "pushed_at": "2026-12-14T12:37:51Z",
@@ -535,7 +535,7 @@
    "forks": 479,
    "created_at": "2026-12-02T08:36:55Z",
    "pushed_at": "2026-12-11T22:16:23Z",
-   "stars_per_day": 604.5,
+   "stars_per_day": 604.4,
    "readme": "https://github.com/mxhm11cr/WSM/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -623,7 +623,7 @@
    "forks": 689,
    "created_at": "2026-12-06T05:12:35Z",
    "pushed_at": "2026-12-14T13:39:17Z",
-   "stars_per_day": 866.7,
+   "stars_per_day": 866.5,
    "readme": "https://github.com/HKUDS/Game-Anything/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -691,11 +691,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 7123,
+   "stars": 7130,
    "forks": 396,
    "created_at": "2026-11-25T10:08:13Z",
    "pushed_at": "2026-12-14T14:40:41Z",
-   "stars_per_day": 371.1,
+   "stars_per_day": 371.4,
    "readme": "https://github.com/rokartur/rscode/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -772,11 +772,11 @@
     "personal-data"
    ],
    "license": "MIT",
-   "stars": 7015,
+   "stars": 7021,
    "forks": 597,
    "created_at": "2026-11-26T17:53:07Z",
    "pushed_at": "2026-12-13T21:17:06Z",
-   "stars_per_day": 392.5,
+   "stars_per_day": 392.8,
    "readme": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -855,7 +855,7 @@
    "stars": 6888,
    "forks": 1032,
    "created_at": "2026-11-25T10:35:45Z",
-   "pushed_at": "2026-12-14T14:47:25Z",
+   "pushed_at": "2026-12-14T14:49:32Z",
    "stars_per_day": 359.2,
    "readme": "https://github.com/nexu-io/opengame/blob/main/README.md",
    "requirements": {
@@ -910,7 +910,7 @@
    "forks": 1620,
    "created_at": "2026-11-25T17:29:48Z",
    "pushed_at": "2026-11-30T07:42:12Z",
-   "stars_per_day": 289.9,
+   "stars_per_day": 289.8,
    "readme": "https://github.com/Reukix/Reloc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -962,7 +962,7 @@
    "forks": 413,
    "created_at": "2026-11-25T03:33:15Z",
    "pushed_at": "2026-12-12T17:07:58Z",
-   "stars_per_day": 265.8,
+   "stars_per_day": 265.7,
    "readme": "https://github.com/baidu/Unlimited-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1088,7 +1088,7 @@
    "forks": 678,
    "created_at": "2026-12-08T10:52:45Z",
    "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 738.2,
+   "stars_per_day": 738.0,
    "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1234,11 +1234,11 @@
     "tailscale"
    ],
    "license": "AGPL-3.0",
-   "stars": 3959,
+   "stars": 3965,
    "forks": 308,
    "created_at": "2026-12-02T11:33:28Z",
    "pushed_at": "2026-12-14T06:55:56Z",
-   "stars_per_day": 326.2,
+   "stars_per_day": 326.7,
    "readme": "https://github.com/LewisOrton/tailremote/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1297,7 +1297,7 @@
    "forks": 221,
    "created_at": "2026-12-01T22:52:12Z",
    "pushed_at": "2026-12-01T22:52:24Z",
-   "stars_per_day": 311.4,
+   "stars_per_day": 311.3,
    "readme": "https://github.com/openai/mcpfs/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1364,7 +1364,7 @@
    "forks": 859,
    "created_at": "2026-12-09T22:03:13Z",
    "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 824.0,
+   "stars_per_day": 823.7,
    "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1414,7 +1414,7 @@
    "forks": 1804,
    "created_at": "2026-12-05T14:06:06Z",
    "pushed_at": "2026-12-14T04:01:32Z",
-   "stars_per_day": 384.2,
+   "stars_per_day": 384.1,
    "readme": "https://github.com/Covex-Code/covex-neuron/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1467,11 +1467,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 3289,
+   "stars": 3290,
    "forks": 304,
    "created_at": "2026-12-08T11:49:20Z",
    "pushed_at": "2026-12-14T14:44:24Z",
-   "stars_per_day": 537.0,
+   "stars_per_day": 537.1,
    "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1555,10 +1555,10 @@
     "xbox"
    ],
    "license": "GPL-3.0",
-   "stars": 3253,
+   "stars": 3254,
    "forks": 275,
    "created_at": "2026-11-25T11:02:41Z",
-   "pushed_at": "2026-12-14T14:45:49Z",
+   "pushed_at": "2026-12-14T14:49:06Z",
    "stars_per_day": 169.8,
    "readme": "https://github.com/isaac-btw/AmericasLauncher/blob/main/README.md",
    "requirements": {
@@ -1639,7 +1639,7 @@
    "forks": 370,
    "created_at": "2026-12-09T12:17:22Z",
    "pushed_at": "2026-12-14T14:30:48Z",
-   "stars_per_day": 633.5,
+   "stars_per_day": 633.3,
    "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1727,7 +1727,7 @@
    "forks": 134,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 532.0,
+   "stars_per_day": 531.8,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1900,11 +1900,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 2927,
+   "stars": 2929,
    "forks": 370,
    "created_at": "2026-12-07T06:58:03Z",
    "pushed_at": "2026-12-13T04:06:52Z",
-   "stars_per_day": 399.5,
+   "stars_per_day": 399.7,
    "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1975,7 +1975,7 @@
    "forks": 228,
    "created_at": "2026-12-04T00:52:37Z",
    "pushed_at": "2026-12-05T21:00:14Z",
-   "stars_per_day": 276.2,
+   "stars_per_day": 276.1,
    "readme": "https://github.com/xikhar/pixelcore/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2036,7 +2036,7 @@
    "forks": 252,
    "created_at": "2026-12-02T12:46:30Z",
    "pushed_at": "2026-12-12T22:49:07Z",
-   "stars_per_day": 238.2,
+   "stars_per_day": 238.1,
    "readme": "https://github.com/mrnote-ai/MRNote/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2088,7 +2088,7 @@
    "forks": 342,
    "created_at": "2026-12-10T15:21:20Z",
    "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 705.0,
+   "stars_per_day": 704.8,
    "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2240,11 +2240,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 2288,
+   "stars": 2290,
    "forks": 184,
    "created_at": "2026-12-11T04:21:45Z",
    "pushed_at": "2026-12-14T13:21:22Z",
-   "stars_per_day": 666.1,
+   "stars_per_day": 666.3,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2324,7 +2324,7 @@
    "forks": 536,
    "created_at": "2026-11-28T02:16:43Z",
    "pushed_at": "2026-12-13T17:03:22Z",
-   "stars_per_day": 138.1,
+   "stars_per_day": 138.0,
    "readme": "https://github.com/lobomfz/VIctory-xmem/blob/main/README.md",
    "requirements": {
     "gpu": {
