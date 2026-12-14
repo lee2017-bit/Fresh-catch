@@ -46,6 +46,13 @@ jobs:
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 >/dev/null
           npx playwright install --with-deps chromium
       - name: Browser checks on the live site
-        run: PW_DIR=/tmp/pw node tests/live/live-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+        run: mkdir -p /tmp/shots && PW_DIR=/tmp/pw SHOT_DIR=/tmp/shots node tests/live/live-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+      - name: Keep screenshots of the live site
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-screenshots
+          path: /tmp/shots
+          retention-days: 7
       - name: MCP server answers with the live feed
         run: node tests/live/mcp-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"

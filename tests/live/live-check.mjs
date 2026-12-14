@@ -70,6 +70,7 @@ async function main() {
   assert.ok(cards >= 10, `only ${cards} catches on the board`);
   assert.ok(tags >= cards, `only ${tags} tags for ${cards} catches`);
   top = (await page.locator("#repo-list li.catch h3 a").first().innerText()).trim();
+  if (process.env.SHOT_DIR) await page.screenshot({path: `${process.env.SHOT_DIR}/board.png`, fullPage: false});
   console.log(`OK board: ${cards} catches, ${tags} tags, top catch ${top}`);
 
   // 2. Machine matching: save a profile and every catch gets a verdict stamp.
@@ -87,6 +88,11 @@ async function main() {
   const saved = await page.evaluate(() => localStorage.getItem("fresh-catch.profile.v1"));
   assert.ok(saved && saved.includes("windows"));
   console.log(`OK matching: ${JSON.stringify(counts)}`);
+  if (process.env.SHOT_DIR) {
+    await page.setViewportSize({width: 390, height: 844});
+    await page.screenshot({path: `${process.env.SHOT_DIR}/phone-verdicts.png`});
+    await page.setViewportSize({width: 1280, height: 720});
+  }
   await page.click("#profile-clear");
   await page.waitForFunction(() => !document.querySelector("#repo-list .stamp"));
   console.log("OK matching: forgetting the machine removes the verdicts");
