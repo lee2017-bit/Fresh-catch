@@ -1,0 +1,9 @@
+# Cloudflare Workers, free plan (100,000 requests a day). Deploy with: npx wrangler deploy
+name = "fresh-catch-mcp"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Replace with the static site's public address once it is hosted.
+SITE_URL = "https://lee2017-bit.github.io/Fresh-catch/"
+FEED_URL = "https://lee2017-bit.github.io/Fresh-catch/data/feed.json"

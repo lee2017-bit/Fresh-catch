@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "fresh_catch"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresh Catch · today's GitHub catch, tagged for your machine</title>
+  <meta name="description" content="Today's fresh GitHub catch, tagged so your agent knows what your machine can run. Every tag is quoted from the project's own README.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="sign">
+    <p class="kicker">Open agentic website · est. 2026</p>
+    <h1>Fresh <span>Catch</span></h1>
+    <p class="tagline">Today's fresh GitHub catch, tagged so your agent knows what your machine can run.</p>
+    <p class="pitch">New projects that are taking off, laid out on ice. Every tag (GPU, memory, OS, runtimes, keys, license) is quoted from the project's own README, so you can check it in one click.</p>
+  </header>
+
+  <main>
+    <section id="profile" class="slip" aria-labelledby="profile-heading">
+      <h2 id="profile-heading">Your machine</h2>
+      <p id="profile-status" role="status"></p>
+      <form id="profile-form">
+        <label>OS <select name="os"><option value="windows">Windows</option><option value="macos">macOS</option><option value="linux">Linux</option></select></label>
+        <label>GPU <select name="gpu"><option value="none">None</option><option value="nvidia">NVIDIA</option><option value="amd">AMD</option><option value="apple">Apple Silicon</option></select></label>
+        <label>GPU memory (GB) <input name="vram_gb" type="number" min="0" max="512" step="1"></label>
+        <label>RAM (GB) <input name="ram_gb" type="number" min="0" max="4096" step="1"></label>
+        <label>Python <input name="python" placeholder="3.11"></label>
+        <label>Node <input name="node" type="number" min="0" max="40" placeholder="22"></label>
+        <label class="check"><input name="docker" type="checkbox"> Docker installed</label>
+        <label>API keys I have <input name="api_keys" placeholder="OPENAI_API_KEY, ANTHROPIC_API_KEY"></label>
+        <label>Licenses to avoid <input name="avoid_licenses" placeholder="AGPL-3.0"></label>
+        <button type="submit">Tag the board for me</button>
+        <button type="button" id="profile-clear" class="quiet">Forget my machine</button>
+      </form>
+      <p class="assistant-note">Your machine stays in this browser's storage. It is never sent to this site.</p>
+    </section>
+
+    <section id="feed" class="board" aria-labelledby="feed-heading">
+      <h2 id="feed-heading">Today's catch</h2>
+      <p id="feed-info"></p>
+      <ul class="legend" aria-label="Tag colors">
+        <li class="tag t-stop">needs hardware or a license check</li>
+        <li class="tag t-maybe">read before you run</li>
+        <li class="tag t-go">runs without a GPU</li>
+        <li class="tag t-info">runtime</li>
+        <li class="tag t-kind">what it is</li>
+      </ul>
+      <ol id="repo-list"></ol>
+    </section>
+
+    <section id="agents" class="slip" aria-labelledby="agents-heading">
+      <h2 id="agents-heading">Sending your agent?</h2>
+      <p>The agent network is published at <code>agent-manifest.json</code>, the raw catch at <code>data/feed.json</code>, and the matching rules at <code>js/fit.js</code>. Match against your owner's machine on your side: this site never asks for it.</p>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask the fishmonger</h2>
+      <p>Ask what landed today for a topic, what a project needs, or whether it runs on your machine. It can also look up published MCP servers in the official MCP registry.</p>
+      <p class="assistant-note">Your messages and the data this page reads go to the LLM provider you choose in the settings below. Your saved machine is matched in this browser; the assistant sees the match results.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the board directly.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+  <footer><p>Caught daily from the GitHub public API and README files. Tags are read by rules and can be wrong: each one links to the README line it came from.</p></footer>
+</body>
+</html>

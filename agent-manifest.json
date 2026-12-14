@@ -1,0 +1,82 @@
+{
+  "brand": "Fresh Catch Assistant",
+  "networks": [
+    {
+      "name": "fresh_catch",
+      "front_man": "fishmonger",
+      "hocon": "./fresh_catch.network.json",
+      "description": "New, fast-rising GitHub projects with what each needs to run, quoted from its README, matched against your machine in your browser.",
+      "tags": [
+        "agentified-website",
+        "github",
+        "developer-tools",
+        "requirements"
+      ],
+      "sample_queries": [
+        "What new agent skills or MCP servers appeared on GitHub in the last few weeks?",
+        "What does ACE-Music/ACE-Music-V1-Flash need to run? Quote the README.",
+        "I have a Windows laptop with no GPU and 16 GB of RAM. Which of the new projects can I run?",
+        "Are there published MCP servers for weather?",
+        "Install the top project on my computer for me."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only. Other sites may call this network."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "fresh_catch",
+    "front_man": "fishmonger",
+    "available": false,
+    "reason": "This static bundle has no MCP facade for the agent network. A separate read-only MCP server for the feed is described in mcp/README.md."
+  },
+  "theme": {
+    "primary": "#0b5563"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "fresh_catch",
+        "front_man": "fishmonger",
+        "aliases": [
+          "fresh_catch",
+          "fishmonger"
+        ],
+        "url": "fresh_catch"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_new_repos",
+      "get_repo_requirements",
+      "check_fit",
+      "find_mcp_servers"
+    ]
+  }
+}

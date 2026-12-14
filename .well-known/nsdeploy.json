@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "fresh_catch",
+      "front_man": "fishmonger",
+      "aliases": [
+        "fresh_catch",
+        "fishmonger"
+      ],
+      "url": "fresh_catch"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

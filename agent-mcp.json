@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "fresh_catch",
+  "front_man": "fishmonger",
+  "available": false,
+  "reason": "This static bundle has no MCP facade for the agent network. A separate read-only MCP server for the feed is described in mcp/README.md."
+}

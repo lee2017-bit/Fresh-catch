@@ -1,0 +1,51 @@
+# Publishes the site on GitHub Pages and keeps the catch fresh, at no cost.
+# - On every push to main: publish the site as it is.
+# - Once a day (and on demand): refresh data/feed.json from GitHub, commit it, then publish.
+# The refresh reads only public GitHub data and uses no LLM.
+name: Refresh catch and publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 21 * * *"   # 21:17 UTC daily, 05:17 in Manila
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh data/feed.json
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I pipeline/build_feed.py --days 21 --min-stars 150 --limit 40
+      - name: Commit the new catch
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "fresh-catch-bot"
+          git config user.email "fresh-catch-bot@users.noreply.github.com"
+          git add data/feed.json
+          git diff --cached --quiet || git commit -m "Refresh today's catch"
+          git push
+      - uses: actions/configure-pages@v5
+      # v3 keeps dot-folders such as .well-known in the published site.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
