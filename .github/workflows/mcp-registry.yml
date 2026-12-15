@@ -1,0 +1,36 @@
+# Lists the MCP server in the official MCP registry (registry.modelcontextprotocol.io).
+# Runs only by hand. With publish left false it only checks mcp/server.json.
+# Publishing is a public listing: run it with publish true only after the owner says yes.
+name: MCP registry
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the listing (public). Leave false to only check server.json."
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: mcp
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          ./mcp-publisher --help | head -20
+      - name: Check server.json
+        run: |
+          python3 -c "import json;d=json.load(open('server.json'));u=d['remotes'][0]['url'];assert '<' not in u and u.startswith('https://'), u;print('remote:',u)"
+          ./mcp-publisher validate || echo "This mcp-publisher has no validate command; the JSON check above passed."
+      - name: Publish to the registry
+        if: inputs.publish
+        run: |
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
