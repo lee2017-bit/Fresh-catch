@@ -9,7 +9,7 @@ Fresh Catch is an open agentic website for the Open Agentic Web Challenge (Cogni
 - **People** tell the board their machine once; it stays in their browser and every catch gets a verdict: fits, check first, or won't fit.
 - **The assistant** (the "fishmonger" agent network, Neuro SAN HOCON run in the browser with the visitor's own key) answers what's new, what a project needs, and whether it fits.
 - **Other agents** read `agent-manifest.json`, `fresh_catch.network.json`, `data/feed.json` and `js/fit.js`, and match their owner's machine on their own side. Other agentic sites can call the network through its action bridge.
-- **MCP**: a read-only, keyless MCP server lives in `mcp/` (Cloudflare Worker, free plan).
+- **MCP**: a read-only, keyless MCP server lives in `mcp/` (Cloudflare Worker, free plan), live at https://fresh-catch-mcp.jaewon-lee2017.workers.dev/mcp. `.github/workflows/mcp-deploy.yml` republishes it when `mcp/` changes.
 
 ## How it stays fresh
 

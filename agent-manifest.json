@@ -37,7 +37,7 @@
     "network": "fresh_catch",
     "front_man": "fishmonger",
     "available": false,
-    "reason": "This static bundle has no MCP facade for the agent network. A separate read-only MCP server for the feed is described in mcp/README.md."
+    "reason": "This static bundle has no MCP facade for the agent network. A separate read-only, keyless MCP server for the feed runs at https://fresh-catch-mcp.jaewon-lee2017.workers.dev/mcp (see mcp/README.md)."
   },
   "theme": {
     "primary": "#0b5563"

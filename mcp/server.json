@@ -7,6 +7,6 @@
   "websiteUrl": "https://lee2017-bit.github.io/Fresh-catch/",
   "repository": { "url": "https://github.com/lee2017-bit/Fresh-catch", "source": "github" },
   "remotes": [
-    { "type": "streamable-http", "url": "https://fresh-catch-mcp.<your-workers-subdomain>.workers.dev/mcp" }
+    { "type": "streamable-http", "url": "https://fresh-catch-mcp.jaewon-lee2017.workers.dev/mcp" }
   ]
 }

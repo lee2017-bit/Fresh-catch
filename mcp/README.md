@@ -1,5 +1,7 @@
 # Fresh Catch MCP server
 
+Live endpoint: https://fresh-catch-mcp.jaewon-lee2017.workers.dev/mcp (Streamable HTTP, no key, CORS open).
+
 A read-only MCP server (Streamable HTTP, stateless JSON-RPC) for the Fresh Catch feed, as a Cloudflare Worker on the free plan.
 No key is needed, and CORS is open, so agents and browser pages can call it.
 

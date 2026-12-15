@@ -59,3 +59,10 @@ jobs:
         run: for f in /tmp/shots/*.jpg; do echo "SHOT-BEGIN $(basename $f)"; base64 -w0 "$f"; echo; echo "SHOT-END"; done
       - name: MCP server answers with the live feed
         run: node tests/live/mcp-check.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+      - name: Deployed MCP server answers (Cloudflare)
+        run: |
+          MCP_URL=$(python3 -c "import json;print(json.load(open('mcp/server.json'))['remotes'][0]['url'])")
+          case "$MCP_URL" in *"<"*) echo "No deployed MCP server yet."; exit 0;; esac
+          curl -fsS -o /dev/null -w "preflight HTTP %{http_code}\n" -X OPTIONS -H "Origin: https://example.com" "$MCP_URL"
+          curl -fsS -X POST "$MCP_URL" -H "content-type: application/json" -H "accept: application/json, text/event-stream" \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 -c "import json,sys;t=[x['name'] for x in json.load(sys.stdin)['result']['tools']];print('MCP tools:',t);assert 'search_new_repos' in t"

@@ -37,7 +37,7 @@ Static hosting (GitHub Pages / Cloudflare Pages) + GitHub Actions + Cloudflare W
 - Works (checked here, 2026-12-14): pipeline on live GitHub data; organizers' `build_network.mjs` and `--check` pass with no errors or warnings; organizers' test suite, trimmed to a read-only site, plus 6 site tests: 15 of 15 pass (`node --test "tests/*.test.mjs"`); `check_partner.mjs` says other sites can call the network; MCP worker logic in Node.
 - Fixed while building: the runtime rejects `pattern` in action schemas, so the actions would not have registered in the browser; reads no longer change the page (skill rule).
 - Not run yet: the chat in a real browser with an LLM key (this machine's browser cannot open local pages).
-- Stubbed / to fill: hosting addresses in `mcp/wrangler.toml` and `mcp/server.json`; GitHub username for the registry name.
+- MCP server live at https://fresh-catch-mcp.jaewon-lee2017.workers.dev/mcp (deployed 2026-12-15 by mcp-deploy.yml). Registry entry ready in `mcp/server.json`, not published.
 
 ## Hosting headers
 - GitHub Pages: `.nojekyll` is included so `.well-known/` is published; Pages already sends `Access-Control-Allow-Origin: *`.
