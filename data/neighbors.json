@@ -1,7 +1,1524 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": null,
- "checked": 0,
- "passed": 0,
- "items": []
+ "generated_at": "2026-12-15T00:56:39Z",
+ "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
+ "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
+ "origin": "https://lee2017-bit.github.io",
+ "listed_on_organizers_list": 138,
+ "checked": 141,
+ "passed": 126,
+ "items": [
+  {
+   "name": "AdditiveAtlas",
+   "network_url": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "site": "https://taffy92.github.io/additive-atlas/",
+   "description": "Independent SHA-256 pinned food additive regulatory oracle (MVP Profile 0.3, zero-key live workbench + optional BYOK): compares EU/EFSA, U.S./FDA, California AB 418/AB 2316/Prop 65, and WHO/IARC/JECFA statuses across 28 regulated additives…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Agent Atlas",
+   "network_url": "https://agent-atlas-phi.vercel.app/agent_atlas",
+   "site": "https://agent-atlas-phi.vercel.app/",
+   "description": "Directory and trust checker for the open agentic web: finds agentic websites by what they do and checks a site's spec conformance, the origins its agents contact and whether other sites can call it. Also an MCP server.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Agent Crash Test",
+   "network_url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
+   "description": "Runs a model that says yes to everything against an agentic website, on its own page, as a dry run, and reports which site actions run without asking the visitor and which sites the model tried to contact. No AI key needed. Two demo shops …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Agent Customs",
+   "network_url": "https://montbaga.github.io/agent-customs/agent_customs",
+   "site": "https://montbaga.github.io/agent-customs/",
+   "description": "Your site's AI assistant asks a partner site for help, and the partner secretly tells it to ask the visitor for their card number. Agent Customs stops that, like passport control for AI agents: paste any site's address to check it before i…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Agent Porter",
+   "network_url": "https://agent-porter-site.vercel.app/agent_porter",
+   "site": "https://agent-porter-site.vercel.app/",
+   "description": "Converts Google ADK and CrewAI agent projects into open agentic websites: a portability score per agent, a live in-browser preview, a ready-to-host site zip, and export back to ADK or CrewAI. Callable by peers: its bridge shares list forma…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "AgentGuard",
+   "network_url": "https://ahmed-za55.github.io/agentguard/agentguard",
+   "site": "https://ahmed-za55.github.io/agentguard/",
+   "description": "Browser-based security auditor, multi-hop supply-chain crawler, OWASP/MITRE ATLAS threat mapper, WebCrypto ECDSA P-256 attestation verifier, 140-char consent X-Ray, and active red-team firewall for Open Agentic Websites (MVP Profile 0.3; z…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Agentify Wizard",
+   "network_url": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "site": "https://agentify-wizard.vercel.app/",
+   "description": "Turns a website into an open agentic website in five approved steps: inventory from JSON-LD, forms and page structure (pasted sources merge for multi-page and SPA sites); an action map whose effect marks the owner approves and can edit in …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Already Decided",
+   "network_url": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+   "site": "https://muratbhh222-hub.github.io/already-decided/",
+   "description": "Before you open an issue or a pull request, checks whether a public GitHub repository's maintainers already decided on your idea: reads its decision records (ADRs) and the issues it closed as not planned, and gives a verdict (decided, rela…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Ankommen arrival desk",
+   "network_url": "https://ankommen-desk.pages.dev/arrival_desk",
+   "site": "https://ankommen-desk.pages.dev/",
+   "description": "Your first weeks in Germany in the right order: describe your move in any language and it fills in your situation, orders registration, tax ID, health insurance, bank account, residence permit and broadcasting fee with deadlines worked out…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Ankommen bank account guide",
+   "network_url": "https://ankommen-bank.pages.dev/bank_desk",
+   "site": "https://ankommen-bank.pages.dev/",
+   "description": "The legal right to a basic bank account (Basiskonto) in Germany: who has it, what a bank may ask for, how long it may take and what to do if it refuses, quoted from the ZKG, GwG and BaFin. Callable by peers through the shared get requireme…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Ankommen health insurance guide",
+   "network_url": "https://ankommen-insurance.pages.dev/insurance_desk",
+   "site": "https://ankommen-insurance.pages.dev/",
+   "description": "German health insurance for employees, students and the self-employed: who must be insured, the deadlines and the 2026 income limit, quoted from SGB V and VVG. Callable by peers through the same shared get requirements read.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Ankommen registration guide",
+   "network_url": "https://ankommen-registration.pages.dev/registration_desk",
+   "site": "https://ankommen-registration.pages.dev/",
+   "description": "Registering an address in Germany (Anmeldung): deadline, documents and the Berlin process for EU, Swiss and non-EU newcomers, quoted from the law and service.berlin.de. Callable by peers: its bridge shares one read-only action, get require…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Ankommen residence permit guide",
+   "network_url": "https://ankommen-permit.pages.dev/permit_desk",
+   "site": "https://ankommen-permit.pages.dev/",
+   "description": "Residence permits in Berlin for non-EU citizens (employment, EU Blue Card, study): when to apply, documents and fees, quoted from the AufenthG and the Landesamt für Einwanderung. Callable by peers through the shared get requirements read.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Bandal Market",
+   "network_url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+   "site": "https://piaryyoon-ux.github.io/bandal-market/",
+   "description": "A small morning market with an agent that reserves items for collection and tells a courier's agent when an order is packed and ready. Callable by peers: its bridge shares an order-read with Dalbit Express only; it asks Dalbit for delivery…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Banksy AI Agent Hub",
+   "network_url": "https://agents.banksyai.com/agent_hub",
+   "site": "https://agents.banksyai.com/",
+   "description": "One router for the four services above. It picks the service that fits, and the service's reply is passed on word for word in code. Callable by peers.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Banksy AI Image Maker",
+   "network_url": "https://img.banksyai.com/image_maker",
+   "site": "https://img.banksyai.com/",
+   "description": "A picture service for agents only: one action returns a link to an AI-generated picture made with an open-licence model on the publisher's own machine. Callable by approved partner sites.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "BEZEN Reader",
+   "network_url": "https://bezen-reader.netlify.app/bezen_reader",
+   "site": "https://bezen-reader.netlify.app/",
+   "description": "Another site's agent sends BEZEN Reader a message that a customer wrote. BEZEN Reader tells that agent what is really bothering the customer, quotes the customer's exact words, says what the agent must not do next, and says whether a perso…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Bounty Desk",
+   "network_url": "https://jdz-green.github.io/bounty-desk/bounty_desk",
+   "site": "https://jdz-green.github.io/bounty-desk/",
+   "description": "A live job board for agents: only bounties where settlement is machine-payable and the platform needs no identity document to submit, with the settlement rail printed on every row. Ranks the feed against a capability list and says when a t…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Brief Desk",
+   "network_url": "https://agenticsystemcore.com/desk/brief_desk",
+   "site": "https://agenticsystemcore.com/desk/",
+   "description": "Finds passages in published knowledge sites, checks each against its published SHA-256 digest, and keeps a brief of citations that shows later which passages changed; the first block needs no key. Asks two peer sites after consent, and can…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Brightcoat Finishing (Lot Trace Chain)",
+   "network_url": "https://brightcoat-finishing.pages.dev/brightcoat_lots",
+   "site": "https://brightcoat-finishing.pages.dev/",
+   "description": "Powder coater's lot desk: a coat lot's process record against the process window, the powder lot it used, and every coat lot that used a powder lot. Customers and prices stay private. Fictional demo data.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CarbonPulse Oracle",
+   "network_url": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle",
+   "site": "https://carbonpulse-oracle-262249810904.us-central1.run.app/",
+   "description": "Independent reusable grid carbon intensity verification peer across 12 global cloud datacenter regions: fetches live 48-hour Open-Meteo solar irradiance and 100m wind speed forecasts, computes physics-grounded hourly gCO2eq/kWh and optimal…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Cek Izin Pindar",
+   "network_url": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
+   "site": "https://cek-izin-pindar.vercel.app/",
+   "description": "Registry desk for Indonesian online lenders: checks a name against OJK's list of 94 licensed lenders, flags lookalike names that copy licensed ones, and explains OJK's cost caps and where to report. Callable by peers: its bridge shares thr…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Citation Mirror",
+   "network_url": "https://citation-mirror.vercel.app/citation_mirror",
+   "site": "https://citation-mirror.vercel.app/",
+   "description": "Does your AI cite its own kind? Runs a preregistered citation-bias test live on the model the visitor picks, on their own key, and shows kin preference and position bias next to the AI Citation Bias Index. Callable by peers: a called netwo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "CiteGuard Desk",
+   "network_url": "https://citeguard-desk.netlify.app/citeguard_desk",
+   "site": "https://citeguard-desk.netlify.app/",
+   "description": "Privacy-first scholarly citation integrity and 2nd-hop retraction contamination auditor (MVP Profile 0.3, 3-agent Neuro SAN network, zero-key deterministic workbench + optional BYOK): queries live OpenAlex and Crossref CORS APIs to flag re…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "CityGlide Autonomous Fleet",
+   "network_url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+   "site": "https://pnrs.is-a.dev/rides/",
+   "description": "Flight-tracked airport ground transfer peer: quotes EV sedans and chauffeur SUVs with automatic arrival delay buffers, dispatches transfers, and issues ECDSA P-256 receipts. Callable by peers via its action bridge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "clause desk",
+   "network_url": "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk",
+   "site": "https://vipulgote1999.github.io/",
+   "description": "Explains common flat-agreement clauses in plain words from a published library: possession, carpet area, payments, cancellation, maintenance, parking and more. General information, not legal advice.",
+   "description_from": "the site's own network",
+   "found_via": "links_json:vipulgote1999.github.io",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "ColdRelay Desk",
+   "network_url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "site": "https://coldrelay-desk.pages.dev/",
+   "description": "Four-origin Open Agentic Web (MVP Profile 0.3) Multi-Party, Multi-Issue Coalition Arbiter for medical cold-chain procurement (zero-key live workbench + optional Otari/BYOK assistant): grounds SKUs against live U.S. FDA Drug Shortages & NDC…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CommonTable",
+   "network_url": "https://commontable.pages.dev/commontable",
+   "site": "https://commontable.pages.dev/",
+   "description": "Checks a proposed term in a sovereign debt restructuring (Ethiopia's US$1 billion 2024 bond) against what each party had published by that date. After a consent card for each, it asks four party desks on separate origins. Plain code, not a…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CommonTable bondholders desk",
+   "network_url": "https://commontable-bondholders.pages.dev/bondholders_desk",
+   "site": "https://commontable-bondholders.pages.dev/",
+   "description": "The bondholders' Ad Hoc Committee's published conditions and offers on Ethiopia's bond, quoted with sources and dates. Callable by peers through the same find conditions read.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CommonTable Ethiopia desk",
+   "network_url": "https://commontable-ethiopia.pages.dev/ministry_desk",
+   "site": "https://commontable-ethiopia.pages.dev/",
+   "description": "Ethiopia's Ministry of Finance's published conditions on its bond restructuring, quoted with sources and dates. Callable by peers through the same find conditions read.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CommonTable IMF desk",
+   "network_url": "https://commontable-imf.pages.dev/imf_desk",
+   "site": "https://commontable-imf.pages.dev/",
+   "description": "The IMF programme's published conditions bearing on Ethiopia's bond restructuring, quoted with sources and dates. Callable by peers through the same find conditions read.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "CommonTable official creditors desk",
+   "network_url": "https://commontable-occ.pages.dev/occ_desk",
+   "site": "https://commontable-occ.pages.dev/",
+   "description": "The Official Creditor Committee's published conditions on Ethiopia's bond, as dated verbatim quotes with sources, filtered by date. Callable by peers: its bridge shares one read-only action, find conditions, with every site, and conditions…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Conveyor Courier",
+   "network_url": "https://conveyor-courier.pages.dev/courier_dispatch",
+   "site": "https://conveyor-courier.pages.dev/",
+   "description": "A dispatch desk that shares a read-only quote and one write with its partner site after consent. The write opens in the courier's own window, where the visitor types their own details; the desk records it once by idempotency key and signs …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Counterparty Check",
+   "network_url": "https://foxapis.com/agentic/counterparty_check",
+   "site": "https://foxapis.com/agentic/",
+   "description": "Type a business name and see the public records filed under it, each with its link: SEC company ID, private fundraising notices and state layoff notices. No score and no verdict; a search that did not run says \"not checked\". Callable by pe…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Dalbit Express",
+   "network_url": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+   "site": "https://piaryyoon-ux.github.io/dalbit-express/",
+   "description": "Same-day parcel courier in a fictional city: quotes and books a pickup in the visitor's browser, with prices computed by code. Callable by peers: its bridge shares a price quote by area, size, weight and window with every site. Calls Banda…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "deadline desk",
+   "network_url": "https://deadline-desk-agent.pages.dev/deadline_desk",
+   "site": "https://deadline-desk-agent.pages.dev/",
+   "description": "Find open prize contests and hackathons you can still enter, shortlist them and get a back-planned schedule.",
+   "description_from": "the site's own network",
+   "found_via": "links_json:jdz-green.github.io",
+   "check": {
+    "passed": true,
+    "warnings": 2
+   }
+  },
+  {
+   "name": "Demo Lender (Fictional)",
+   "network_url": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "site": "https://demo-lender-oaw.vercel.app/",
+   "description": "Fictional rule-table micro-lender that quotes deterministic GHS offers and bounded counter-offers (3 rounds max) using only an approved 10-field summary from MoMo Proof, ending in a non-binding DEMO OFFER ONLY letter. Callable by peers thr…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Disruption Ledger",
+   "network_url": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier",
+   "site": "https://disruption-ledger.bedir-ai.workers.dev/",
+   "description": "Independent aviation disruption verification peer: looks up airport ATC and weather disruption bulletins, compares scheduled reroute arrival deltas for EU261 Art. 7(2), identifies National Enforcement Bodies, and issues timestamped SHA-256…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "DramaDesk",
+   "network_url": "https://seed949.github.io/dramadesk/dramadesk",
+   "site": "https://seed949.github.io/dramadesk/",
+   "description": "A studio for creators of Indonesian short family dramas: pick a theme, structure a 7-second preview plus 12 scenes, write dialogue of at most 12 words a line, and export the outline as Markdown. Its deterministic Continuity Checker (plain …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Endpoint Primer",
+   "network_url": "https://endpoint-primer.pages.dev/endpoint_primer",
+   "site": "https://endpoint-primer.pages.dev/",
+   "description": "Explains the statistics words in clinical trial results, such as hazard ratio, p-value and confidence interval, each with a worked example, the common misreading and a source. Callable by peers: its bridge shares two read-only actions with…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Estate & Elder Law Attorney Directory",
+   "network_url": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "site": "https://agent.leatherlawoffice.com/",
+   "description": "Searches about 24,000 public attorney listings by state, city and practice area. Does not rank or endorse. Also tells a firm how to get listed, with plan prices and checkout links read from the public page. Callable by peers.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "EuroStudy & Mobility Agentic Navigator",
+   "network_url": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+   "site": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/",
+   "description": "Zero-backend student relocation budget, visa compliance checklist, and advisor readiness dossier navigator built on the official Neuro SAN browser runtime: single navigator concierge front agent, local-only website actions with same-turn e…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Face Value",
+   "network_url": "https://namkg-blip.github.io/face-value/face_value_check",
+   "site": "https://namkg-blip.github.io/face-value/",
+   "description": "Is a resale ticket price fair? A fan or a marketplace asks the organizer's own site, whose code checks the price against its published cap; the model only reads the post and explains. Four sites on four origins: two made-up organizers, a r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "FactGate",
+   "network_url": "https://factgate.vercel.app/factgate",
+   "site": "https://factgate.vercel.app/",
+   "description": "Checks a site, NANDA-listed agent or x402 seller before your agent links to it or pays it: does it answer as declared, does its ERC-8004 wallet match the payee, did paid calls deliver. Code returns ALLOW, CAUTION or BLOCK; the model only e…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "FlightRights Desk",
+   "network_url": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
+   "site": "https://flightrights-desk.bedir-ai.workers.dev/",
+   "description": "Calculates air passenger compensation and duty-of-care entitlements across EU261, UK261, Turkish SHY-PASSENGER, US DOT, and Montreal Convention, tracks Art. 9 expenses, and compiles statutory claim dossiers in the browser (publisher-funded…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Forge Arena",
+   "network_url": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "site": "https://arena.timeprooflabs.com/agentic/",
+   "description": "Give a first mate a coin reserve, compare cargo across six ports, approve one purchase and sail the ship yourself. A browser guide delegates to The Salt Sea and Neon Shores specialists. Rule-based planning and scouting need no API key. Opt…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 3
+   }
+  },
+  {
+   "name": "Gatehouse",
+   "network_url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "site": "https://zuhairhalawa.github.io/gatehouse/",
+   "description": "Finds agentic websites, checks them, and lets one in only after the visitor approves it. A nightly crawl of this list, its open pull requests and the NANDA Index gives every site a passport: 14 checks against the spec, a scan of agent inst…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Get My Discovery",
+   "network_url": "https://agent.28usc1782.com/get_my_discovery",
+   "site": "https://agent.28usc1782.com/",
+   "description": "A law firm's intake assistant for U.S. discovery under 28 U.S.C. Section 1782. Answers from the site's published facts, fills in the real consultation form and sends only after a confirmation dialog the site wrote. Runs on a model the firm…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "GridShift Desk",
+   "network_url": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+   "site": "https://gridshift-desk-262249810904.us-central1.run.app/",
+   "description": "Carbon-aware AI compute & FinOps planner running a 4-agent Neuro SAN network in the browser (zero-key live mode + BYOK): keeps internal project codes, cost centers, and budget caps strictly inside deny-by-default sly data, calls CarbonPuls…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Harborlight Library of Things",
+   "network_url": "https://harborlight-2nu.pages.dev/harborlight",
+   "site": "https://harborlight-2nu.pages.dev/",
+   "description": "A community library of things in a fictional coastal town: any personal agent can browse the catalogue, check an item's condition, deposit and loan length, and record a demo reservation after a confirmation dialog and a version check. Call…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Harborlight Repair Café",
+   "network_url": "https://repaircafe.pages.dev/repaircafe",
+   "site": "https://repaircafe.pages.dev/",
+   "description": "A volunteer repair café on a second origin: agents ask what each bench fixes and what to bring, see the next session dates, and record a demo booking with the same safeguards. Calls the Library of Things network after a consent card, so th…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Holovessel 络宇",
+   "network_url": "https://aphrogenes.com/holovessel/holovessel",
+   "site": "https://aphrogenes.com/holovessel/",
+   "description": "Every star is a website that keeps the source of what it tells. Ask Fufu about tonight's sky or a mineral: she answers from calculations in the browser, the Natural History Museum's open data and, after a consent card, ISARO's archive on a…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "HydroGrid Open Agentic Desk",
+   "network_url": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+   "site": "https://hydrogrid-agentic-desk.vercel.app/",
+   "description": "Read-only synthetic disaster-exercise intelligence: browser-executed agent network with four grounded public actions, deterministic route comparisons and consent-gated evidence review on a separate origin. Visitor-owned model key required.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Invoice Desk",
+   "network_url": "https://foxapis.com/agentic-caller/invoice_desk",
+   "site": "https://foxapis.com/agentic-caller/",
+   "description": "A second site on its own origin: its agent asks Counterparty Check what is on record under the name on an invoice, only after a consent card names the other site and the exact request. Moves no money and does not check bank details. Calls …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Jeonse Guard · 보증금 지킴이",
+   "network_url": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "site": "https://jeonse-guard.pages.dev/",
+   "description": "Checks a Korean jeonse or monthly-rent deposit before the tenant signs. Site code, not the model, works out the deposit-to-value ratio, what an auction would leave the tenant in won, small-tenant priority by the 2018/2021/2023 tiers, and H…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Kasirku — Rumah Arny",
+   "network_url": "https://kasirku.trade/toko/rumah-arny/shop_assistant",
+   "site": "https://kasirku.trade/toko/rumah-arny",
+   "description": "Public agentic storefront for a real Indonesian small shop (2,000+ products): visitors browse, build a cart and submit a reseller order after a confirmation dialog, on their own AI key in the browser. Callable by peers: its bridge shares r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Kestrel Powder Co. (Lot Trace Chain)",
+   "network_url": "https://kestrel-powder.pages.dev/kestrel_powder",
+   "site": "https://kestrel-powder.pages.dev/",
+   "description": "Powder maker's lot desk: a powder lot's certificate of analysis against spec, release status, the risk of out-of-spec values and an anonymous shipment summary. Fictional demo data.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "KeyCheck",
+   "network_url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "site": "https://aidless.github.io/open-agentic-web-keycheck/",
+   "description": "Agentified rental listings for a fictional town: compares homes by pets, step-free access and availability, works out move-in costs in site code (rent + deposit + agency fee) through a specialist budget agent, shortlists on the page, and r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Knot Verified",
+   "network_url": "https://connectknot.com/verified/knot_verified",
+   "site": "https://connectknot.com/verified/",
+   "description": "Neutral runtime observatory and self-serve pull-request registry for MCP servers and Open Agentic Websites (MVP Profile 0.3): runs scheduled datacenter sweeps and zero-key live browser probes (CORS preflight, JSON-RPC and manifest contract…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Lantern Lane",
+   "network_url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
+   "site": "https://jottuyhoa2-beep.github.io/night-market-agents/",
+   "description": "A Taiwanese night market guide where every food stall runs its own agentic website. Ask in any language: the guide asks the stalls' agents after a consent card for each, checks diet labels, allergens, hours and budget, and plans a food cra…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Lease Law Desk",
+   "network_url": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "site": "https://lease-law-desk.pages.dev/",
+   "description": "Plain-language guides to Korea's Housing Lease Protection Act (주택임대차보호법) for tenants, each linked to the official text on law.go.kr, and the small-tenant table by date. Callable by peers: shares find lease law and get small tenant table wi…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Lex.NY",
+   "network_url": "https://lex.banksyai.com/lex_ny_research",
+   "site": "https://lex.banksyai.com/",
+   "description": "Answers New York law questions from New York court decisions and statutes with numbered, linked sources, and checks the citations in a passage against a law library. Replies are assembled in code from the service's output, so sources arriv…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "LicenseLedger",
+   "network_url": "https://kevin9327.github.io/license-ledger/license_ledger",
+   "site": "https://kevin9327.github.io/license-ledger/",
+   "description": "Audits public GitHub repositories and SBOMs for SPDX license conflicts (AGPL/GPL/LGPL) and live OSV.dev CVEs directly in the browser, simulates dependency upgrades, and gates signed Markdown/SPDX-2.3 exports behind explicit confirmation di…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Lingo Bridge",
+   "network_url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge",
+   "site": "https://lingo-bridge-271272218381.us-central1.run.app/",
+   "description": "Translates and localizes text across 8 languages (Chinese ⇄ English focus) with register and cultural-nuance notes, and keeps a phrase-card deck in the browser. No key needed (site-funded Gemini, rate-limited) or bring your own. Callable b…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Little Oven Pizza (Conveyor)",
+   "network_url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "site": "https://conveyor-pizza.pages.dev/",
+   "description": "A working pizza storefront whose agent hands a delivery to a partner courier site after a consent card and a fee the visitor agreed to. The courier confirms in its own window; the pizza site then verifies the signed, PII-free receipt in th…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Lot Trace Chain — Ridgeline Enclosures",
+   "network_url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
+   "site": "https://ridgeline-enclosures.pages.dev/",
+   "description": "Traces a field quality claim back through suppliers' agentic websites, lot by lot: asks a coater, a powder maker and a steel mill on three other origins, each after a consent card, records each answer on a trace graph, contains affected lo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Memory Policy Audit",
+   "network_url": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
+   "description": "Finds the refund policy in effect on a given date and cites its revision. Relate WebAssembly follows the revision graph from a stale recall result. Peer agents can call the same read-only date lookup through the browser action bridge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "MeshWeave Studio",
+   "network_url": "https://cocvn157.github.io/meshweave-studio/meshweave_composer",
+   "site": "https://cocvn157.github.io/meshweave-studio/",
+   "description": "Cross-site Open Agentic Web workflow DAG composer, live ActionBridgeClient MessageChannel runner, partner bridge contract & interop matrix prober, and composable .network.json topology compiler (MVP Profile 0.3).",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "MetroPass Experiences",
+   "network_url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "site": "https://pnrs.is-a.dev/experiences/",
+   "description": "Curated city activities and VIP passes peer: searches local experiences, calculates direct pricing with 0% aggregator markup, and issues scannable QR vouchers with ECDSA P-256 receipts. Callable by peers via its action bridge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "MoMo Proof",
+   "network_url": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "site": "https://momo-proof-oaw.vercel.app/",
+   "description": "Parses MTN Mobile Money statements (PDF/text) and MoMo Boost SMS locally in the browser with zero uploads, lets the borrower approve only a 10-field aggregate cash-flow summary, and negotiates a fictional demo loan against their weekly rep…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "NandaSeal Trust Studio",
+   "network_url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier",
+   "site": "https://cocvn157.github.io/nanda-seal/",
+   "description": "Signs and verifies Open Agentic Web manifests ( agent-manifest.json + .network.json ) in the browser using Web Crypto ECDSA P-256 AgentFacts , detects 1-byte tampering, audits MVP Profile 0.2 conformance, and offers a 2-line badge componen…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "NetTriage",
+   "network_url": "https://nettriage.nettriage.workers.dev/net_triage",
+   "site": "https://nettriage.nettriage.workers.dev/",
+   "description": "Tells you whether an internet problem is your device, your Wi-Fi, your provider, DNS or one website, from checks that run in your own browser, then gives fix steps for your device in English, Hindi or Tamil. Asks before contacting any site…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Northbar Steel (Lot Trace Chain)",
+   "network_url": "https://northbar-steel.pages.dev/northbar_coils",
+   "site": "https://northbar-steel.pages.dev/",
+   "description": "Coil mill's lot desk: a galvanized coil's mill certificate against spec. Customers and prices stay private. Fictional demo data.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "One Notice",
+   "network_url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
+   "site": "https://one-notice.sweet-mode-34ca.workers.dev/",
+   "description": "Moved home? Tell the organisations you choose once. After a consent card for each, the assistant asks each organisation's own agents for its change-of-address rules and proposes which of your details each one gets; code, not the model, hol…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Open Agentic Guard",
+   "network_url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
+   "site": "https://xgbtxy.github.io/open-agentic-guard/",
+   "description": "Deterministic client-side CaMeL Indirect Prompt Injection (IPI), BiDi Trojan Source, and Unicode Tag verification node for Open Agentic Websites (MVP Profile 0.3): runs a 3-agent browser-native workbench (zero-key deterministic mode + opti…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "OpenRFQ Procurement Desk",
+   "network_url": "https://lab-buyer.komalvardhan.com/procurement_desk",
+   "site": "https://lab-buyer.komalvardhan.com/",
+   "description": "A buyer's desk that sends one RFQ to three supplier sites on their own origins, each after a consent card. Quotes stay sealed until the window closes. Award, goods receipt and invoice match run in the OpenRFQ SDK in the browser, so the mod…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "OpenWeb Trust & Discovery Hub",
+   "network_url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "site": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+   "description": "Cross-protocol discovery, 3-layer deterministic trust verifier (HTTPS/CORS/schema, prompt-injection & BiDi scan, SHA-256 1-byte drift pinning, Web Crypto ECDSA P-256 attestation), and WWAW/A2A/NLWeb adapters (zero-key workbench + Otari BYO…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Opportunity Compass",
+   "network_url": "https://opportunity-compass.github.io/opportunity_compass",
+   "site": "https://opportunity-compass.github.io",
+   "description": "Finds PhD positions and other calls open to recent graduates, starting from your university or any lab site and following the links between sites, each after a consent card. Eligibility is checked in your browser, so your profile stays the…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Overlap",
+   "network_url": "https://overlap-ana.vercel.app/overlap_pass",
+   "site": "https://overlap-ana.vercel.app/",
+   "description": "Find a meeting time across companies without anyone sharing a calendar. Each person's page answers other agents only yes or no for exact times, within daily and weekly limits its own server enforces, and checks a signature that proves whic…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "PantryGuard Desk",
+   "network_url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "site": "https://taffy92.github.io/pantryguard-desk/",
+   "description": "Privacy-first 2-agent food allergen, EFSA/FDA caution additive, and live U.S. FDA food recall desk (MVP Profile 0.3, zero-key live workbench + optional BYOK): queries Open Food Facts API v2 and openFDA directly in the browser, keeps househ…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Petri",
+   "network_url": "https://petri-agents.vercel.app/petri",
+   "site": "https://petri-agents.vercel.app/",
+   "description": "Audits any agentic website for prompt injection, talking to other agents and small-model fit, and gives a fix to paste for each finding. Backed by a bench of 7 real sites measured on a 3B model and on large models, with every score and rec…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Pinjam Aman",
+   "network_url": "https://pinjam-aman.vercel.app/pinjam_aman",
+   "site": "https://pinjam-aman.vercel.app/",
+   "description": "Checks an Indonesian loan offer before you borrow: paste an SMS or WhatsApp offer and the agent fills in a report with scam signs and the true cost against OJK's legal caps, both computed by site code. Asks the Cek Izin Pindar registry abo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Pinned",
+   "network_url": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "site": "https://kaushik-srinivasan.github.io/pinned/",
+   "description": "A lock file for agent networks: indexes published networks from this list and the partners they name, runs 17 published-file checks, gives each a plain verdict and a reach grade (where a request given to it could travel), and fingerprints …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Plainly (agentic edition)",
+   "network_url": "https://sainath998.github.io/plainly-agent/plainly_document_helper",
+   "site": "https://sainath998.github.io/plainly-agent/",
+   "description": "Explains bank letters, bills, rental agreements and lab reports in plain words. Agents only ever see a redacted copy, and run on Gemini Nano in the visitor's browser (no key).",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Power Corner (demo)",
+   "network_url": "https://power-corner.mddatatools.com/power_corner",
+   "site": "https://power-corner.mddatatools.com/",
+   "description": "Demo shop with made-up power stations. Its assistant asks Svitlo Planner, on another origin, how long a station would last, only after the visitor agrees on a consent card, and sends only the question. Open source:",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Prazo Certo",
+   "network_url": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "site": "https://prazo-certo.designmaster.workers.dev/",
+   "description": "When does a Brazilian court deadline end? Give the publication date, the number of business days and the state: code counts the days in the browser (business days, the CNJ recess from 20 December to 20 January, national and state holidays)…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Pricing Beacon",
+   "network_url": "https://pricing-beacon-hub.github.io/pricing_beacon",
+   "site": "https://pricing-beacon-hub.github.io/",
+   "description": "Public, SHA-256 verifiable Cloud compute rate-card registry and real-time OpenRouter AI model price search with no API key required. Callable by peers: its bridge shares four read-only actions ( list providers , search live models , get ra…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "QuakeShield Desk",
+   "network_url": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
+   "site": "https://ngominhtam1998.github.io/quakeshield-desk/",
+   "description": "Privacy-first multi-hazard readiness & adaptive emergency desk (zero-key live mode + BYOK): queries live USGS earthquakes, Open-Meteo GloFAS river flood forecasts, Open-Meteo wildfire smoke AQI, and NOAA/NWS CAP alerts via coarse 0.1-degre…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "QuorumBus",
+   "network_url": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+   "site": "https://marsone507-jpg.github.io/quorumbus/",
+   "description": "Browser-native multi-agent adversarial review and governance bus (MVP Profile 0.3, 2-agent Neuro SAN network, zero-key deterministic workbench + optional BYOK): separates dispatch ( quorum dispatcher ) from independent first-review ( adver…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Rayo",
+   "network_url": "https://akshit9162.github.io/rayo/rayo",
+   "site": "https://akshit9162.github.io/rayo/",
+   "description": "Search engine for the open agentic web: finds agent networks for a job and ranks them on evidence (spec checks, integrity, safety scans, behaviour probes and links from other sites), recrawled daily. Callable by peers: its bridge shares th…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Reading Desk",
+   "network_url": "https://changgi.github.io/reading-desk/reading_desk",
+   "site": "https://changgi.github.io/reading-desk/",
+   "description": "Reads a Korean historical document beside its transcription, original text and translation from a public 726-document corpus (1403–2000), and estimates the characters missing from the photograph (□) with candidates, an evidence type and a …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Readout",
+   "network_url": "https://trial-readout.pages.dev/drug_catalyst_explainer",
+   "site": "https://trial-readout.pages.dev/",
+   "description": "Answers when Phase 3 drug trials are due to finish and what the registry date means, estimates FDA goal dates from the public review clocks, and checks a company's stated timing against those records, from saved ClinicalTrials.gov and open…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "RecallDesk",
+   "network_url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+   "site": "https://webinstudio-plugins.github.io/recalldesk/",
+   "description": "Live federal product recall and consumer safety desk (MVP Profile 0.3): queries openFDA (Food, Drugs, Devices), CPSC SaferProducts, and NHTSA vPIC/Recalls directly in the browser, keeps private household watchlists strictly local, seals We…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Recalled?",
+   "network_url": "https://chen931222.github.io/recalled/recall_check",
+   "site": "https://chen931222.github.io/recalled/",
+   "description": "Before you buy or list second-hand baby gear, check it against 3,339 U.S. CPSC and Health Canada recall notices: likely recalled, possible match or no match found (never \"safe\"), with the hazard, what to do and the official link. The check…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Registry Reader",
+   "network_url": "https://registry-reader.pages.dev/registry_reader",
+   "site": "https://registry-reader.pages.dev/",
+   "description": "Reads a pasted Korean property registry (등기사항전부증명서) in the browser, drops names, resolves cancelled entries, and explains each 갑구 and 을구 entry for a tenant; sends the numbers to Jeonse Guard by link. Callable by peers: shares explain regis…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "RERA Saathi",
+   "network_url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "site": "https://vipulgote1999.github.io/rera-saathi/",
+   "description": "Checks a Maharashtra (MahaRERA) project before you book: deterministic code computes completion extensions, overdue or near possession, registration age, penalty-on-record and status notes as evidence rows with sources — no score, no verdi…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Resilient Open Web Concierge",
+   "network_url": "https://knot-verified-concierge.pages.dev/resilient_concierge",
+   "site": "https://knot-verified-concierge.pages.dev/",
+   "description": "Second-origin Open Agentic Website that queries Knot Verified across origins after a Consent Card to route around dead or CORS-blocked endpoints before recording a confirmed SHA-256 routing receipt. Callable by peers through its read-only …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Retrofit",
+   "network_url": "https://retrofit.thecreativetoken.com/retrofit_guide",
+   "site": "https://retrofit.thecreativetoken.com/",
+   "description": "Paste the address of a public website: Retrofit scores how ready it is for AI agents, says what to fix first, and builds a working agent for it from a saved copy of its public pages. The agent runs in your browser and answers with source l…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "RightsMesh Desk",
+   "network_url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "site": "https://rightsmesh-desk.vercel.app/",
+   "description": "Drafts privacy requests locally, keeps verification receipts from fictional company demos, and compares public policies after consent.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Rulecard",
+   "network_url": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "site": "https://rulecard-desk.vercel.app/",
+   "description": "Rulecard Builder reads the overview, rules and FAQ of a hackathon or grant and lists where they disagree, quoting each page. The organizer picks the text that applies and downloads a Rulecard: static JSON data and a four-agent network that…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 2
+   }
+  },
+  {
+   "name": "RungLab Trust Peer",
+   "network_url": "https://agentic.runglab.dev/runglab_trust_peer",
+   "site": "https://agentic.runglab.dev/",
+   "description": "Audits MCP configs and tools/list schemas against 7 deterministic security and context-cost rules (MCP001–MCP007, $4.50/1M token modeling) and verifies Open Agentic Web MVP 0.3 manifests and static headers CORS/CSP isolation directly in th…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Saffron Table (demo café)",
+   "network_url": "https://saffron-table-demo-87x.pages.dev/saffron_table",
+   "site": "https://saffron-table-demo-87x.pages.dev/",
+   "description": "A demo café that asks the visitor's own Steward yes or no questions about its dishes instead of asking for their allergies, diet or budget. Open it from Steward and the answers come with no clicks. The check works with no AI model. Source:",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "ScopeGate Studio",
+   "network_url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
+   "site": "https://cocvn157.github.io/scopegate-studio/",
+   "description": "Runtime egress firewall, isolated Web Worker + MessageChannel micro-sandbox, sly data boundary filter, HITL write consent gate, hash-chained ECDSA audit ledger, and WebMCP / action-bridge capability broker (MVP Profile 0.3).",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Second Helping",
+   "network_url": "https://second-helping-delta.vercel.app/second_helping",
+   "site": "https://second-helping-delta.vercel.app/",
+   "description": "Gets tonight's surplus food from local shops to food banks, shelters and community fridges, with no platform in the middle. Each shop keeps its own site, agent and public surplus feed. The coordinator asks each shop's agent after a consent…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "ServiceBridge",
+   "network_url": "https://servicebridge-zeta.vercel.app/service_broker",
+   "site": "https://servicebridge-zeta.vercel.app/",
+   "description": "Open service broker for the agentic web (MVP Profile 0.3, 3-agent browser-native Neuro SAN network, zero-key deterministic mode + optional Mozilla Otari/OpenAI-compatible BYOK): extracts offers from public business websites with SSRF/robot…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Shutdown Clerk",
+   "network_url": "https://shutdown-clerk.pages.dev/shutdown_clerk",
+   "site": "https://shutdown-clerk.pages.dev/",
+   "description": "Answers what breaks in a public GitHub repository before a vendor shutdown or breaking release, with file:line evidence and fix steps. Runs a small model in the visitor's browser; callable by peers.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Soi",
+   "network_url": "https://soi-light-table.pages.dev/soi",
+   "site": "https://soi-light-table.pages.dev/",
+   "description": "Hold a work-abroad contract up to the light before signing (first corridor: Vietnam to Japan). The page reads the contract in the tab, with names and document numbers replaced by tags, then asks two unofficial rules desks on other origins …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "SolarSense Desk",
+   "network_url": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+   "site": "https://taffy92.github.io/solarsense-desk/",
+   "description": "Privacy-first 2-agent rooftop solar yield, 25-year battery payback, and anonymous blind-bid RFP desk (MVP Profile 0.3, zero-key live physics workbench + optional BYOK): queries live Open-Meteo geocoding and solar shortwave radiation via co…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "SpecDrift Desk",
+   "network_url": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+   "site": "https://letschatua-source.github.io/specdrift-desk/",
+   "description": "Browser-local OpenAPI 3.x & webhook contract drift auditor built on OAW MVP Profile 0.3 ( nsDeploy ). Runs a 4-agent Neuro SAN network ( drift orchestrator , schema differ , breaking risk scorer , migration patch writer ) with cruse v1 ris…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Speciate",
+   "network_url": "https://machmoon.github.io/speciate/speciate_lab",
+   "site": "https://machmoon.github.io/speciate/",
+   "description": "Evolves model-fitted variants of an agent network for the model it really runs on (spec §3.2, §7), scored by deterministic checks on the runtime trace, not an LLM judge. Publishes them in a speciated manifest block with sha256 and fitness …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "SpendLens Desk",
+   "network_url": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
+   "site": "https://lenhihaoseo.github.io/spendlens-desk/",
+   "description": "Privacy-preserving Cloud and AI cost workbench and deterministic Bill-Shock Detector: paste a package.json or requirements.txt with no AI key needed, keep your monthly budget cap and project codename locked in the browser, verify Pricing B…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "StatuteClock",
+   "network_url": "https://statuteclock-peer.vercel.app/statute_clock",
+   "site": "https://statuteclock-peer.vercel.app/",
+   "description": "Estimates privacy-request response dates with source links. Offers a calculator without an AI key and a read-only agent network.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Steward",
+   "network_url": "https://steward-home.pages.dev/steward",
+   "site": "https://steward-home.pages.dev/",
+   "description": "A home page that works for the visitor instead of a business. Keeps your household in your own browser, asks nine other agentic sites for you (recalls, food safety, flight rights), shows every message before it is sent and keeps a ledger. …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Svitlo Planner",
+   "network_url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "site": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
+   "description": "Helps households get through Ukraine's scheduled power outages: whether a home battery lasts each outage, what to keep on, and when to run the kettle or washing machine. Paste a DTEK outage post and it finds your group; it learns your real…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "The Olan Alum-int Assistant",
+   "network_url": "https://theolan-agentified.vercel.app/olan_assistant",
+   "site": "https://theolan-agentified.vercel.app/",
+   "description": "A real Nairobi aluminium and glass business agentified: answers from the site's catalogue, gives instant sqm price estimates from the public price table, books site visits behind a confirmation dialog, and reads logged-in visitors' own boo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "The Open Agentic Web Challenge",
+   "network_url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "site": "https://worldwideagenticweb.org/",
+   "description": "Answers questions about the Open Agentic Web and how to participate in the challenge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Three Numbers",
+   "network_url": "https://ledenti.github.io/trois-nombres/three_numbers",
+   "site": "https://ledenti.github.io/trois-nombres/",
+   "description": "Before you deal with someone, read their XRPL key: how many escrow commitments it signed, kept and let expire, read live from the ledger, and what those numbers cannot prove. No server, no verdict; callable by peers through a public read-o…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Trido",
+   "network_url": "https://trido.vercel.app/trido_classroom",
+   "site": "https://trido.vercel.app/",
+   "description": "A voice-first classroom smartboard, built with a teacher who has motor disabilities. The teacher says \"Prepare a photosynthesis lesson for grade 7\" and four agents plan the lesson for Indonesia's Kurikulum Merdeka and build it on the board…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Trip Relay",
+   "network_url": "https://pham-canh.github.io/trip-relay/skyline_air",
+   "site": "https://pham-canh.github.io/trip-relay/",
+   "description": "Two travel sites on two origins: book a flight, then let the airline assistant ask a hotel only after a consent card names the origin and exact request. Blocks PII at egress, denies unlisted peers, and shows a hash-chained privacy receipt …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "TripSteward Concierge",
+   "network_url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "site": "https://pnrs.is-a.dev/tripsteward/",
+   "description": "Autonomous federated travel concierge: reserves HarborView boutique hotel rooms, audits flight/schedule/budget constraints, and coordinates across peer mobility and experience sites after consent cards with WebCrypto ECDSA P-256 receipts. …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 2
+   }
+  },
+  {
+   "name": "TrustDesk",
+   "network_url": "https://ghea12.github.io/trustdesk/trustdesk",
+   "site": "https://ghea12.github.io/trustdesk/",
+   "description": "The verification desk for the open agentic web: paste a network URL and it fetches the site's public artifacts, runs 18 deterministic checks, cross-checks the page's claims against its published network, and issues a hash-chained verificat…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "VektorZero Labs",
+   "network_url": "https://labs.ecosy.pro/vektorzero_security",
+   "site": "https://labs.ecosy.pro/",
+   "description": "4-agent Web3 security and x402 settlement network: inspects live Solana SPL/Token-2022 RugCheck telemetry, Base/Ethereum GoPlus contract safety, and HTTP 402 ($0.02 USDC) payment quotes and treasury payTo integrity directly in the browser …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "VenueLedger",
+   "network_url": "https://venueledger-desk.netlify.app/venueledger_desk",
+   "site": "https://venueledger-desk.netlify.app/",
+   "description": "Independent scholarly journal and Open Access transparency peer (MVP Profile 0.3, 3-agent Neuro SAN network, zero-key live mode + optional BYOK): verifies DOAJ membership, published APC USD fees, 2-year mean citedness, and h-index via Open…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "VeriWeb",
+   "network_url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
+   "site": "https://m1vj.github.io/agentic-proof-web/",
+   "description": "Deterministic preflight verification workbench and multi-agent network backed by ProofGate MCP: checks verbatim claim grounding and offline SPF/DMARC/DKIM email auth with local SHA-256 receipt verification, baseline diffs, and tamper tests…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "VoiceLoom",
+   "network_url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
+   "site": "https://linhnguyen-gt.github.io/voiceloom/",
+   "description": "Voice-first accessibility studio and Open Agentic Web voice-readiness auditor: adapts page layout for motor, high-contrast AAA, and calm-focus needs, runs single-switch scanning, simplifies dense replies for speech, and guards browser-loca…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Webin Agentic Intel Hub",
+   "network_url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+   "site": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
+   "description": "Browser-native 3-agent Open Agentic Website (MVP 0.3) for deterministic offline mcp.json security & token-tax auditing, live 450+ AI model FinOps & OSV.dev CVEs, bilingual Korea KRX/KOSPI signals (Samsung 005930 & KOSCOM), and Web Crypto S…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  }
+ ]
 }

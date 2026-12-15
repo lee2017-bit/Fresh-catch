@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-15T00:51:09+00:00",
+ "generated_at": "2026-12-15T00:55:58+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -13,8 +13,8 @@
    "repository": "https://github.com/exa-labs/exa-mcp-server",
    "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
    "version": "3.5.1",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 5332,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
    "readme": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md",
    "call": [
@@ -109,7 +109,6 @@
     ]
    },
    "flags": [
-    "no_clear_license",
     "registry_declares_no_key"
    ]
   },
@@ -122,8 +121,8 @@
    "repository": "https://github.com/tavily-ai/tavily-mcp",
    "description": "MCP server for advanced web search using Tavily",
    "version": "0.2.15",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 2522,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
    "readme": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md",
    "call": [
@@ -240,9 +239,7 @@
      "cli"
     ]
    },
-   "flags": [
-    "no_clear_license"
-   ]
+   "flags": []
   },
   {
    "id": "api:io.github.firecrawl/firecrawl-mcp-server",
@@ -253,8 +250,8 @@
    "repository": "https://github.com/firecrawl/firecrawl-mcp-server.git",
    "description": "Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.",
    "version": "3.43.1",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 8063,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
    "readme": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md",
    "call": [
@@ -424,9 +421,7 @@
      "library"
     ]
    },
-   "flags": [
-    "no_clear_license"
-   ]
+   "flags": []
   },
   {
    "id": "api:io.github.brave/brave-search-mcp-server",
@@ -437,8 +432,8 @@
    "repository": "https://github.com/brave/brave-search-mcp-server",
    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
    "version": "2.2.0",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 1635,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
    "readme": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md",
    "call": [
@@ -554,9 +549,7 @@
      "library"
     ]
    },
-   "flags": [
-    "no_clear_license"
-   ]
+   "flags": []
   },
   {
    "id": "api:io.github.upstash/context7",
@@ -567,10 +560,10 @@
    "repository": "https://github.com/upstash/context7",
    "description": "Up-to-date docs for AI agents",
    "version": "4.9.9",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 66419,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
-   "readme": null,
+   "readme": "https://github.com/upstash/context7/blob/master/README.md",
    "call": [
     {
      "type": "remote",
@@ -623,21 +616,78 @@
      "evidence": []
     },
     "signup": {
-     "value": "unknown",
-     "evidence": []
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "API Key Recommended : Get a free API key at context7.com/dashboard for higher rate limits.",
+       "line": 47,
+       "source": "https://github.com/upstash/context7/blob/master/README.md#L47"
+      }
+     ]
     },
     "rate_limit": {
-     "value": "unknown",
-     "evidence": []
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… I key at context7.com/dashboard for higher rate limits.",
+       "line": 47,
+       "source": "https://github.com/upstash/context7/blob/master/README.md#L47"
+      }
+     ]
     }
    },
    "runtimes_from_registry": {
     "node": true
    },
-   "requirements": null,
-   "flags": [
-    "no_clear_license"
-   ]
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "Set up Context7 for your coding agents with a single command. The ctx7 CLI requires Node.js 22.13 or newer.",
+        "line": 49,
+        "source": "https://github.com/upstash/context7/blob/master/README.md#L49"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [
+      "YOUR_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "API Key Recommended : Get a free API key at context7.com/dashboard for higher rate limits.",
+       "line": 47,
+       "source": "https://github.com/upstash/context7/blob/master/README.md#L47"
+      },
+      {
+       "quote": "Authenticates via OAuth, generates an API key, and installs the appropriate skill. You can choose between CLI + Skills or MCP mode. Use --cursor , --claude , or --opencode to target a specific agent.",
+       "line": 55,
+       "source": "https://github.com/upstash/context7/blob/master/README.md#L55"
+      }
+     ]
+    },
+    "install": [
+     "npx ctx7 setup"
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": []
   },
   {
    "id": "api:com.apify/apify-mcp-server",
@@ -648,10 +698,10 @@
    "repository": "https://github.com/apify/apify-mcp-server",
    "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
    "version": "0.25.0",
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 20852,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
-   "readme": null,
+   "readme": "https://github.com/apify/apify-mcp-server/blob/master/README.md",
    "call": [
     {
      "type": "remote",
@@ -677,27 +727,86 @@
      "evidence": []
     },
     "free_tier": {
-     "value": "unknown",
-     "evidence": []
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… rding to each Actor's pricing, which fetch-actor-details shows before a run. The Apify free plan includes $5 of monthly platform usage.",
+       "line": 395,
+       "source": "https://github.com/apify/apify-mcp-server/blob/master/README.md#L395"
+      },
+      {
+       "quote": "… without an account. Actor runs bill to your Apify account at each Actor's price, and the free plan includes $5 of monthly platform usage.",
+       "line": 463,
+       "source": "https://github.com/apify/apify-mcp-server/blob/master/README.md#L463"
+      }
+     ]
     },
     "paid": {
-     "value": "unknown",
-     "evidence": []
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Search and read the web \"Compare the current pricing plans of Notion, Coda, and Airtable and tell me which is cheapest for a 10-person team.\" [Web Search](https://api",
+       "line": 380,
+       "source": "https://github.com/apify/apify-mcp-server/blob/master/README.md#L380"
+      }
+     ]
     },
     "signup": {
      "value": "unknown",
      "evidence": []
     },
     "rate_limit": {
-     "value": "unknown",
-     "evidence": []
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "- The hosted server accepts up to 20 requests per second per account.",
+       "line": 397,
+       "source": "https://github.com/apify/apify-mcp-server/blob/master/README.md#L397"
+      }
+     ]
     }
    },
    "runtimes_from_registry": {},
-   "requirements": null,
-   "flags": [
-    "no_clear_license"
-   ]
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "Requires Node.js 22 or later.",
+        "line": 160,
+        "source": "https://github.com/apify/apify-mcp-server/blob/master/README.md#L160"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx @apify/actors-mcp-server --tools actors,docs,apify/web-search,apify/web-fetch",
+     "npx @apify/actors-mcp-server --ui true",
+     "npx @apify/actors-mcp-server --telemetry-enabled=false",
+     "pnpm install"
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": []
   },
   {
    "id": "api:io.github.browserbase/mcp-server-browserbase",
@@ -805,6 +914,3803 @@
    "flags": [
     "no_clear_license"
    ]
+  },
+  {
+   "id": "api:ai.mroffice/office",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "MR Office",
+   "url": "https://mroffice.ai/developers/mcp",
+   "repository": "https://github.com/XinaTian/MROffice",
+   "description": "Create, open and edit documents, spreadsheets and PDFs in MR Office's editor, inline in chat.",
+   "version": "0.2.0",
+   "license": "AGPL-3.0",
+   "stars": 5032,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.mroffice%2Foffice/versions/latest",
+   "readme": "https://github.com/XinaTian/MROffice/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://mcp.mroffice.ai/mcp"
+    },
+    {
+     "type": "npm",
+     "identifier": "mroffice-mcp",
+     "version": "0.2.0",
+     "runtime_hint": "npx",
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… os, plugins) and saves sent back to your server in a signed callback. All of it is in the Free plan: 1,000 sessions a month on localhost, 100 on your own domains, up to 2 apps, no card needed. As a ",
+       "line": 78,
+       "source": "https://github.com/XinaTian/MROffice/blob/main/README.md#L78"
+      },
+      {
+       "quote": "… TML, Markdown and PDF; Word, Excel and PowerPoint files come with the hosted embed above, Free plan included. A commercial license is available from support@mr-note.com. [Open-source guide →](https:",
+       "line": 112,
+       "source": "https://github.com/XinaTian/MROffice/blob/main/README.md#L112"
+      }
+     ]
+    },
+    "paid": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… on your computer. The AI comes with a free daily allowance; heavier AI use is an optional paid plan.",
+       "line": 35,
+       "source": "https://github.com/XinaTian/MROffice/blob/main/README.md#L35"
+      }
+     ]
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npm install",
+     "npm run fonts     # the open substitutes for Office's fonts",
+     "npm run build",
+     "npm run preview   # http://localhost:5178"
+    ],
+    "kinds": [
+     "mcp_server",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "id": "api:ai.ankimcp/anki-mcp-server",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "Anki MCP Server",
+   "url": "https://ankimcp.ai",
+   "repository": "https://github.com/ankimcp/anki-mcp-server",
+   "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
+   "version": "0.28.0",
+   "license": "MIT",
+   "stars": 609,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.ankimcp%2Fanki-mcp-server/versions/latest",
+   "readme": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md",
+   "call": [
+    {
+     "type": "npm",
+     "identifier": "@ankimcp/anki-mcp-server",
+     "version": "0.28.0",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Cursor IDE : ~/.cursor/mcp.json (macOS/Linux) or %USERPROFILE%\\.cursor\\mcp.json (Windows)",
+       "line": 271,
+       "source": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md#L271"
+      },
+      {
+       "quote": "- Cursor IDE : ~/.cursor/mcp.json (macOS/Linux) or %USERPROFILE%\\.cursor\\mcp.json (Windows)",
+       "line": 271,
+       "source": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md#L271"
+      },
+      {
+       "quote": "- Cursor IDE : ~/.cursor/mcp.json (macOS/Linux) or %USERPROFILE%\\.cursor\\mcp.json (Windows)",
+       "line": 271,
+       "source": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md#L271"
+      }
+     ]
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "- Node.js 22.12.0+",
+        "line": 142,
+        "source": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md#L142"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "ANKI CONNECT API KEY API key if configured in AnkiConnect -",
+       "line": 532,
+       "source": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md#L532"
+      }
+     ]
+    },
+    "install": [
+     "npm install -g @ankimcp/anki-mcp-server",
+     "npx @ankimcp/anki-mcp-server",
+     "npm install",
+     "npm run build"
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "id": "api:ai.botdirectory/botdirectory",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "botdirectory.ai",
+   "url": "https://botdirectory.ai/developers/",
+   "repository": "https://github.com/elie222/botdirectory.ai",
+   "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+   "version": "1.0.0",
+   "license": "MIT",
+   "stars": 380,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.botdirectory%2Fbotdirectory/versions/latest",
+   "readme": "https://github.com/elie222/botdirectory.ai/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://api.botdirectory.ai/mcp"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "none_declared",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "The endpoint is keyless and safely deduplicates addresses.",
+       "line": 84,
+       "source": "https://github.com/elie222/botdirectory.ai/blob/main/README.md#L84"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Writes need an account. POST /api/signup with { \"username\": \"…\" } returns",
+       "line": 72,
+       "source": "https://github.com/elie222/botdirectory.ai/blob/main/README.md#L72"
+      },
+      {
+       "quote": "… ( submit bot , submit bot review ) accept a Bearer token or X-API-Key from POST /api/signup .",
+       "line": 94,
+       "source": "https://github.com/elie222/botdirectory.ai/blob/main/README.md#L94"
+      }
+     ]
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {},
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "Public read tools ( search bots , get bot , list categories , get updates , get bot reviews ) work with no API key. Write tools ( submit bot , submit bot review ) accept a Bearer token or X-API-Key fr",
+       "line": 94,
+       "source": "https://github.com/elie222/botdirectory.ai/blob/main/README.md#L94"
+      }
+     ]
+    },
+    "install": [
+     "pnpm install",
+     "pnpm dev        # http://localhost:4321",
+     "pnpm build      # static build in dist/",
+     "pnpm validate   # check every file in bots/"
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "library"
+    ]
+   },
+   "flags": [
+    "registry_declares_no_key"
+   ]
+  },
+  {
+   "id": "api:ai.maximem/synap",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "Synap Memory",
+   "url": "https://docs.maximem.ai/integrations/mcp",
+   "repository": "https://github.com/maximem-ai/maximem_synap_sdk",
+   "description": "Persistent memory for AI agents: store, retrieve and recall long-term user context across sessions.",
+   "version": "0.1.2",
+   "license": "Apache-2.0",
+   "stars": 83,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.maximem%2Fsynap/versions/latest",
+   "readme": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://synap-mcp.maximem.ai/mcp"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "Authorization"
+     ],
+     "evidence": [
+      {
+       "quote": "Authorization: Bearer token for your Synap API key (Bearer ).",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.maximem%2Fsynap/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… What you need pip install maximem-synap an API key. Free Trial plan: 12,500 credits/month, 1 agent, no card required (pricing)",
+       "line": 66,
+       "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L66"
+      }
+     ]
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {},
+   "requirements": {
+    "gpu": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "NVIDIA NeMo Agent Toolkit maximem-synap-nemo-agent-toolkit pip install maximem-synap-nemo-agent-toolkit",
+       "line": 326,
+       "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L326"
+      }
+     ],
+     "vendors": [
+      "nvidia"
+     ]
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.11",
+      "evidence": [
+       {
+        "quote": "- Python SDK : Python 3.11+",
+        "line": 370,
+        "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L370"
+       }
+      ]
+     },
+     "node_min": {
+      "value": 20,
+      "evidence": [
+       {
+        "quote": "- JavaScript SDK : Node 20+ (Python 3.11+ for the bridge layer)",
+        "line": 371,
+        "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L371"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "What you need pip install maximem-synap an API key. Free Trial plan: 12,500 credits/month, 1 agent, no card required (pricing)",
+       "line": 66,
+       "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L66"
+      },
+      {
+       "quote": "Add the Synap MCP server URL and your API key from the dashboard. See packages/mcps/synap-mcp-server/ .",
+       "line": 132,
+       "source": "https://github.com/maximem-ai/maximem_synap_sdk/blob/main/README.md#L132"
+      }
+     ]
+    },
+    "install": [
+     "pip install maximem-synap",
+     "npm install @maximem/synap-js-sdk",
+     "npx skills add maximem-ai/maximem_synap_sdk --skill synap -y",
+     "pip install maximem-synap maximem-synap-langchain"
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "library"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "id": "api:ai.joxo/joxo",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "Joxo",
+   "url": "https://joxo.ai",
+   "repository": "https://github.com/JoxoAI/joxo",
+   "description": "Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat.",
+   "version": "1.0.26",
+   "license": null,
+   "stars": 53,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.joxo%2Fjoxo/versions/latest",
+   "readme": "https://github.com/JoxoAI/joxo/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://joxo.ai/api/mcp"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "none_declared",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {},
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": [],
+     "vendors": [
+      "nvidia"
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Download for Mac, Windows and Linux, or the latest release",
+       "line": 65,
+       "source": "https://github.com/JoxoAI/joxo/blob/main/README.md#L65"
+      },
+      {
+       "quote": "- Download for Mac, Windows and Linux, or the latest release",
+       "line": 65,
+       "source": "https://github.com/JoxoAI/joxo/blob/main/README.md#L65"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx skills add JoxoAI/joxo                                                     # Cursor, OpenCode and others"
+    ],
+    "kinds": [
+     "agent_skill",
+     "cli"
+    ]
+   },
+   "flags": [
+    "no_clear_license",
+    "registry_declares_no_key"
+   ]
+  },
+  {
+   "id": "api:ai.glassflow/tares",
+   "type": "api",
+   "listed_as": "fresh",
+   "name": "Tares",
+   "url": "https://docs.glassflow.ai/tares",
+   "repository": "https://github.com/glassflow/tares",
+   "description": "Open-source software factory for Claude Code and Codex: from a spec to pull requests merged on main.",
+   "version": "2.1.5",
+   "license": null,
+   "stars": 51,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.glassflow%2Ftares/versions/latest",
+   "readme": "https://github.com/glassflow/tares/blob/main/README.md",
+   "call": [
+    {
+     "type": "pypi",
+     "identifier": "tares",
+     "version": "2.1.5",
+     "runtime_hint": "uvx",
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "optional",
+     "names": [
+      "TARES_AUTH_TOKEN"
+     ],
+     "evidence": [
+      {
+       "quote": "TARES_AUTH_TOKEN: Token or API key for a Tares that has auth on. Leave empty for a local Tares without auth.",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.glassflow%2Ftares/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "python": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Prefer an app? Tares Desktop for Mac, Windows and Linux: sign in, run your crew and answer what waits for you, all from one app on your computer.",
+       "line": 35,
+       "source": "https://github.com/glassflow/tares/blob/main/README.md#L35"
+      },
+      {
+       "quote": "Prefer an app? Tares Desktop for Mac, Windows and Linux: sign in, run your crew and answer what waits for you, all from one app on your computer.",
+       "line": 35,
+       "source": "https://github.com/glassflow/tares/blob/main/README.md#L35"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "uv tool install tares                         # or: brew install glassflow/tap/tares"
+    ],
+    "kinds": []
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "skill:anthropics/skills/skills/academy-guide",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "academy-guide",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
+   "repository": "https://github.com/anthropics/skills",
+   "description": ">",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/academy-guide"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 20
+  },
+  {
+   "id": "skill:anthropics/skills/skills/algorithmic-art",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "algorithmic-art",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "model"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/brand-guidelines",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "brand-guidelines",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines"
+   },
+   "compatibility": null,
+   "uses": [
+    "python"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/canvas-design",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "canvas-design",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/claude-api",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "claude-api",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "|-",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/claude-api"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "ANTHROPIC_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. The SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the profile",
+       "line": 236,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L236"
+      },
+      {
+       "quote": "When you need to call the API and ANTHROPIC API KEY is unset, don't ask the user for a key. First run ant auth status and read its Credentials block, not the Active profile: line. If the block has an ",
+       "line": 238,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L238"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… s get 400 invalid request error ; no Priority Tier; fast mode as in § Fast Mode; its own rate limit (Claude Mythos 5.2 shares one with the earlier Mythos models). See shared/model-migration.md - Mig",
+       "line": 214,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L214"
+      },
+      {
+       "quote": "response.usage.speed reports which speed was used. Fast mode has its own rate limit separate from standard rate limits; on 429, either retry after the retry-after delay or drop speed and fa",
+       "line": 332,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L332"
+      }
+     ]
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.10",
+      "evidence": [
+       {
+        "quote": "Upgrading the Anthropic SDK package itself across a major version ( anthropic 0.x - 1.x: httpx2 , awaited async .with raw response , removed deprecated parameters / aliases / Text Completions, Python ",
+        "line": 543,
+        "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L543"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [
+      "ANTHROPIC_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. The SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the profile",
+       "line": 236,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L236"
+      },
+      {
+       "quote": "When you need to call the API and ANTHROPIC API KEY is unset, don't ask the user for a key. First run ant auth status and read its Credentials block, not the Active profile: line. If the block has an ",
+       "line": 238,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L238"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 9
+  },
+  {
+   "id": "skill:anthropics/skills/skills/discernment-nudge",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "discernment-nudge",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
+   "repository": "https://github.com/anthropics/skills",
+   "description": ">",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 21
+  },
+  {
+   "id": "skill:anthropics/skills/skills/doc-coauthoring",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "doc-coauthoring",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
+   "license": null,
+   "license_note": null,
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [
+    "no_clear_license"
+   ],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:anthropics/skills/skills/docx",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "docx",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of conte",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/docx"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/frontend-design",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "frontend-design",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "model"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/internal-comms",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "internal-comms",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/internal-comms"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/mcp-builder",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "mcp-builder",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "node"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "mcp_server"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:anthropics/skills/skills/pdf",
+   "type": "skill",
+   "listed_as": "official",
+   "name": "pdf",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+   "repository": "https://github.com/anthropics/skills",
+   "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext",
+   "license": null,
+   "license_note": "Complete terms in LICENSE.txt",
+   "stars": 208098,
+   "source": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:morluto/rea/.agents/skills/rea-analysis-optimization",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "rea-analysis-optimization",
+   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization",
+   "repository": "https://github.com/morluto/rea",
+   "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 499560,
+   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:morluto/rea/.agents/skills/rea-artifact-format",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "rea-artifact-format",
+   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format",
+   "repository": "https://github.com/morluto/rea",
+   "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 499560,
+   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:morluto/rea/.agents/skills/rea-bug-fix",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "rea-bug-fix",
+   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-bug-fix",
+   "repository": "https://github.com/morluto/rea",
+   "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 499560,
+   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-bug-fix"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:morluto/rea/.agents/skills/rea-changelog-update",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "rea-changelog-update",
+   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-changelog-update",
+   "repository": "https://github.com/morluto/rea",
+   "description": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 499560,
+   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-changelog-update"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npm run release:notes -- inventory \\",
+     "npm run release:notes -- record \\",
+     "npm run release:notes -- check \\",
+     "npm run release:notes -- render \\"
+    ],
+    "kinds": [
+     "model"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:DietrichGebert/ponytail/benchmarks/arms",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "caveman",
+   "url": "https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/arms",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 213181,
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/arms/caveman-SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/arms"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 10
+  },
+  {
+   "id": "skill:DietrichGebert/ponytail/skills/ponytail-audit",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "ponytail-audit",
+   "url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 213181,
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit"
+   },
+   "compatibility": null,
+   "uses": [
+    "python"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 10
+  },
+  {
+   "id": "skill:DietrichGebert/ponytail/skills/ponytail-debt",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "ponytail-debt",
+   "url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 213181,
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 8
+  },
+  {
+   "id": "skill:DietrichGebert/ponytail/skills/ponytail-gain",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "ponytail-gain",
+   "url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 213181,
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 8
+  },
+  {
+   "id": "skill:garrytan/gstack",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "repository": "https://github.com/garrytan/gstack",
+   "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 144044,
+   "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": null
+   },
+   "compatibility": null,
+   "uses": [
+    "bash",
+    "docker"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Windows, or Aside closed); on Aside there is nothing to open or import.",
+       "line": 77,
+       "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md#L77"
+      },
+      {
+       "quote": "fallback-browser skills below only when the user is clearly on that path (Linux,",
+       "line": 76,
+       "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md#L76"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill",
+     "cli",
+     "model"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 16
+  },
+  {
+   "id": "skill:garrytan/gstack/autoplan",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "autoplan",
+   "url": "https://github.com/garrytan/gstack/tree/main/autoplan",
+   "repository": "https://github.com/garrytan/gstack",
+   "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 144044,
+   "source": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/garrytan/gstack/tree/main/autoplan"
+   },
+   "compatibility": null,
+   "uses": [
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 32
+  },
+  {
+   "id": "skill:garrytan/gstack/benchmark-models",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "benchmark-models",
+   "url": "https://github.com/garrytan/gstack/tree/main/benchmark-models",
+   "repository": "https://github.com/garrytan/gstack",
+   "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 144044,
+   "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/garrytan/gstack/tree/main/benchmark-models"
+   },
+   "compatibility": null,
+   "uses": [
+    "bash",
+    "docker"
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "ANTHROPIC_API_KEY",
+      "GOOGLE_API_KEY",
+      "OPENROUTER_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "If every provider shows NOT READY: stop with a clear message — benchmark can't run without at least one authed provider. Suggest claude login , codex login , gemini login / export GOOGLE API KEY , or ",
+       "line": 117,
+       "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md#L117"
+      },
+      {
+       "quote": "[ -n \"$ANTHROPIC API KEY\" ] grep -q 'ANTHROPIC' \"$HOME/.claude/.credentials.json\" 2 /dev/null && echo \"JUDGE AVAILABLE\" echo \"JUDGE UNAVAILABLE\"",
+       "line": 134,
+       "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md#L134"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "ANTHROPIC_API_KEY",
+      "GOOGLE_API_KEY",
+      "OPENROUTER_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "If every provider shows NOT READY: stop with a clear message — benchmark can't run without at least one authed provider. Suggest claude login , codex login , gemini login / export GOOGLE API KEY , or ",
+       "line": 117,
+       "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md#L117"
+      },
+      {
+       "quote": "[ -n \"$ANTHROPIC API KEY\" ] grep -q 'ANTHROPIC' \"$HOME/.claude/.credentials.json\" 2 /dev/null && echo \"JUDGE AVAILABLE\" echo \"JUDGE UNAVAILABLE\"",
+       "line": 134,
+       "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md#L134"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill",
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 16
+  },
+  {
+   "id": "skill:garrytan/gstack/benchmark",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "benchmark",
+   "url": "https://github.com/garrytan/gstack/tree/main/benchmark",
+   "repository": "https://github.com/garrytan/gstack",
+   "description": "Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 144044,
+   "source": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/garrytan/gstack/tree/main/benchmark"
+   },
+   "compatibility": null,
+   "uses": [
+    "bash",
+    "docker"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "macos"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "1. NEEDS ASIDE: Darwin (trust it; don't re-probe): say once: \"Download Aside (macOS 15+) at aside.com; open, sign in, re-run.\" Off macOS, do not pitch it. NEVER run an installer, brew formula, or down",
+       "line": 86,
+       "source": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md#L86"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 17
+  },
+  {
+   "id": "skill:Leonxlnx/taste-skill/skills/taste-skill",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "design-taste-frontend",
+   "url": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill",
+   "repository": "https://github.com/Leonxlnx/taste-skill",
+   "description": ">-",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 129323,
+   "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "action (the transaction: Book a room, Order a cake, Start a free trial; a place with neither:",
+       "line": 167,
+       "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md#L167"
+      }
+     ]
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "is this folder. It needs Node 22+ and Chrome, Edge or Chromium (ffmpeg optional).",
+        "line": 28,
+        "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md#L28"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 21
+  },
+  {
+   "id": "skill:thedotmack/claude-mem/openclaw",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "openclaw",
+   "url": "https://github.com/thedotmack/claude-mem/tree/main/openclaw",
+   "repository": "https://github.com/thedotmack/claude-mem",
+   "description": "",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 122928,
+   "source": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/thedotmack/claude-mem/tree/main/openclaw"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": [
+      {
+       "quote": "Pre-select your AI provider and API key to skip interactive prompts:",
+       "line": 17,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/SKILL.md#L17"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "Pre-select your AI provider and API key to skip interactive prompts:",
+       "line": 17,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/SKILL.md#L17"
+      }
+     ]
+    },
+    "install": [
+     "curl -fsSL https://install.cmem.ai/openclaw.sh | bash",
+     "curl -fsSL https://install.cmem.ai/openclaw.sh | bash -s -- --provider=gemini --api-key=YOUR_KEY",
+     "curl -fsSL https://install.cmem.ai/openclaw.sh | bash -s -- --non-interactive",
+     "curl -fsSL https://install.cmem.ai/openclaw.sh | bash -s -- --upgrade"
+    ],
+    "kinds": [
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 0
+  },
+  {
+   "id": "skill:thedotmack/claude-mem/.claude/skills/community-sweep",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "community-sweep",
+   "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep",
+   "repository": "https://github.com/thedotmack/claude-mem",
+   "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai hosted-s",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 122928,
+   "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… L. Poll CI no faster than every 60 seconds, batch fields into one --json call, and on a rate-limit error wait for the reset ( gh api rate limit ) instead of retrying.",
+       "line": 329,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L329"
+      }
+     ]
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Onboarding is the path a new user takes from npx claude-mem install to a started trial: the installer, provider choice, sign-in, the browser setup page, checkout, and the code that opens the browser. ",
+       "line": 156,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L156"
+      },
+      {
+       "quote": "Install with bun install , one per worktree. On macOS, Bun copies packages from its global cache as copy-on-write clones, so a worktree's node modules takes about 60 MB of real disk instead of about 1",
+       "line": 181,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L181"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "bun install && npm run build"
+    ],
+    "kinds": [
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:thedotmack/claude-mem/claude-mem-cursor/skills/agent-cost-report",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "agent-cost-report",
+   "url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/agent-cost-report",
+   "repository": "https://github.com/thedotmack/claude-mem",
+   "description": ">-",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 122928,
+   "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/agent-cost-report"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "OPENROUTER_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "A second pass over the same transcripts tags every user turn human / bot / unknown (relayed agent prompts are not the report owner's own words), finds frustration episodes, and runs the pattern detect",
+       "line": 130,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L130"
+      },
+      {
+       "quote": "7. Optional, needs the user's approval, measured OpenRouter spend : with a regular inference key in the environment, OPENROUTER API KEY=… python3 scripts/acr.py measure-openrouter --out $OUT before st",
+       "line": 217,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L217"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… rices --out $OUT (OpenRouter list prices; --prices to run offline; no key needed).",
+       "line": 211,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L211"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… ory-wide activity, not just PRs authored by you. When gh is missing, unauthenticated or rate-limited, that source reads \"unavailable\" in Details and the report still completes; it is never a zero. -",
+       "line": 228,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L228"
+      }
+     ]
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Resolve the absolute directory containing this SKILL.md ; all helper paths are relative to that directory. ${CLAUDE SKILL DIR} is the shortcut: python3 \"${CLAUDE SKILL DIR}/scripts/acr.py\" … . The exa",
+       "line": 22,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L22"
+      },
+      {
+       "quote": "Resolve the absolute directory containing this SKILL.md ; all helper paths are relative to that directory. ${CLAUDE SKILL DIR} is the shortcut: python3 \"${CLAUDE SKILL DIR}/scripts/acr.py\" … . The exa",
+       "line": 22,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L22"
+      },
+      {
+       "quote": "Resolve the absolute directory containing this SKILL.md ; all helper paths are relative to that directory. ${CLAUDE SKILL DIR} is the shortcut: python3 \"${CLAUDE SKILL DIR}/scripts/acr.py\" … . The exa",
+       "line": 22,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L22"
+      }
+     ]
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.9",
+      "evidence": [
+       {
+        "quote": "Resolve the absolute directory containing this SKILL.md ; all helper paths are relative to that directory. ${CLAUDE SKILL DIR} is the shortcut: python3 \"${CLAUDE SKILL DIR}/scripts/acr.py\" … . The exa",
+        "line": 22,
+        "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L22"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [
+      "OPENROUTER_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "A second pass over the same transcripts tags every user turn human / bot / unknown (relayed agent prompts are not the report owner's own words), finds frustration episodes, and runs the pattern detect",
+       "line": 130,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L130"
+      },
+      {
+       "quote": "7. Optional, needs the user's approval, measured OpenRouter spend : with a regular inference key in the environment, OPENROUTER API KEY=… python3 scripts/acr.py measure-openrouter --out $OUT before st",
+       "line": 217,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md#L217"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill",
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 17
+  },
+  {
+   "id": "skill:thedotmack/claude-mem/claude-mem-cursor/skills/install",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "claude-mem-install",
+   "url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/install",
+   "repository": "https://github.com/thedotmack/claude-mem",
+   "description": ">-",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 122928,
+   "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/install"
+   },
+   "compatibility": null,
+   "uses": [
+    "node"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "macos"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Local host-login: --provider host (loopback shim; never bind the worker port — on macOS the worker is often 37777, so the shim uses 37778)",
+       "line": 22,
+       "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md#L22"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx claude-mem install --ide cursor",
+     "npx claude-mem install --ide cursor --runtime server --server-url https://YOUR_HOST"
+    ],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/agentmail",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "agentmail",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 121927,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/complain",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "complain",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/complain",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 121927,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/complain"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… s company, agent, run, and task attribution automatically. This is internal feedback, not anonymous feedback.",
+       "line": 36,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md#L36"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/paperclip-board",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "paperclip-board",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 121927,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
+       "line": 19,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
+      },
+      {
+       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
+       "line": 21,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 587,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L587"
+      },
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 587,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L587"
+      },
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 587,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L587"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
+       "line": 19,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
+      },
+      {
+       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
+       "line": 21,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
+      }
+     ]
+    },
+    "install": [
+     "curl -sS \"$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/dashboard\"",
+     "curl -sS \"$PAPERCLIP_API_URL/api/companies\"",
+     "curl -sS -X POST \"$PAPERCLIP_API_URL/api/companies\" \\",
+     "curl -sS -X PATCH \"$PAPERCLIP_API_URL/api/companies/{companyId}\" \\"
+    ],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 8
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/paperclip-converting-plans-to-tasks",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "paperclip-converting-plans-to-tasks",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 121927,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 7
+  },
+  {
+   "id": "skill:tt-a1i/archify/archify-pr",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "archify-pr",
+   "url": "https://github.com/tt-a1i/archify/tree/main/archify-pr",
+   "repository": "https://github.com/tt-a1i/archify",
+   "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and ",
+   "license": "Apache-2.0",
+   "license_note": "Apache-2.0",
+   "stars": 110343,
+   "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/tt-a1i/archify/tree/main/archify-pr"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Prerequisite: This Skill requires the core archify Skill ( archify/bin/archify.mjs ). Install both together for your target agent with npx -y skills@latest add https://archify.si --skill archify --ski",
+       "line": 12,
+       "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md#L12"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 9
+  },
+  {
+   "id": "skill:tt-a1i/archify/archify",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "archify",
+   "url": "https://github.com/tt-a1i/archify/tree/main/archify",
+   "repository": "https://github.com/tt-a1i/archify",
+   "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid and trace repository evidence for code-backed diagr",
+   "license": "Apache-2.0",
+   "license_note": "Apache-2.0",
+   "stars": 110343,
+   "source": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/tt-a1i/archify/tree/main/archify"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 9
+  },
+  {
+   "id": "skill:tt-a1i/archify/.agents/skills/archify-review",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "archify-review",
+   "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",
+   "repository": "https://github.com/tt-a1i/archify",
+   "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 110343,
+   "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-review/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 7
+  },
+  {
+   "id": "skill:tt-a1i/archify/.agents/skills/archify-tuning",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "archify-tuning",
+   "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-tuning",
+   "repository": "https://github.com/tt-a1i/archify",
+   "description": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or evaluating changes to layout, routing, diagnostics, authoring instructions and acceptance rules against actual diagrams and agent traces.",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 110343,
+   "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-tuning"
+   },
+   "compatibility": null,
+   "uses": [
+    "node"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "- Tools : Node 22.13 or later and Chrome or Chromium for shots.mjs ( ARCHIFY CHROME overrides discovery). The collector accepts Devin CLI history or a normalized trace export from another agent. It do",
+        "line": 43,
+        "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md#L43"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli",
+     "model"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 7
+  },
+  {
+   "id": "skill:Egonex-AI/Understand-Anything/understand-anything-plugin/skills/understand-chat",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "understand-chat",
+   "url": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
+   "repository": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 96418,
+   "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:Egonex-AI/Understand-Anything/understand-anything-plugin/skills/understand-dashboard",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "understand-dashboard",
+   "url": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
+   "repository": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 96418,
+   "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx --yes \"$VIEWER_URL\" \"$PROJECT_DIR\""
+    ],
+    "kinds": [
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
+   "id": "skill:Egonex-AI/Understand-Anything/understand-anything-plugin/skills/understand-diff",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "understand-diff",
+   "url": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
+   "repository": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 96418,
+   "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:Egonex-AI/Understand-Anything/understand-anything-plugin/skills/understand-domain",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "understand-domain",
+   "url": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-domain",
+   "repository": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 96418,
+   "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-domain"
+   },
+   "compatibility": null,
+   "uses": [
+    "python",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 6
   }
  ]
 }
