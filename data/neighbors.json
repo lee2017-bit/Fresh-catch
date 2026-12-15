@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-15T01:12:41Z",
+ "generated_at": "2026-12-15T15:29:09Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 138,
- "checked": 141,
- "passed": 126,
+ "listed_on_organizers_list": 139,
+ "checked": 142,
+ "passed": 127,
  "items": [
   {
    "name": "AdditiveAtlas",
@@ -61,6 +61,18 @@
    "network_url": "https://agent-porter-site.vercel.app/agent_porter",
    "site": "https://agent-porter-site.vercel.app/",
    "description": "Converts Google ADK and CrewAI agent projects into open agentic websites: a portability score per agent, a live in-browser preview, a ready-to-host site zip, and export back to ADK or CrewAI. Callable by peers: its bridge shares list forma…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "AgentContract",
+   "network_url": "https://agentcontract-judge-79059d8.pages.dev/probe",
+   "site": "https://agentcontract-judge-79059d8.pages.dev/",
+   "description": "Checks whether deadlines and prices change between two releases through live browser reads of synthetic ticket data. The no-key demo simulates tool selection, is limited to its paired demo sites, and exports comparison receipts.",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
