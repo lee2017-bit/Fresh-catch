@@ -47,3 +47,10 @@ Serve `agent-manifest.json`, `fresh_catch.network.json`, `links.json`, `data/fee
 1. Deploy the worker (`npx wrangler deploy`, Cloudflare account) and the static site.
 2. Fill the addresses and GitHub username in `mcp/server.json`.
 3. `mcp-publisher login github` then `mcp-publisher publish` (namespace `io.github.<username>`). This is a public listing.
+
+## APIs, skills and neighbors (added 2026-12-15)
+
+- `data/tools.json` (schema fresh-catch/tools/v1): staple APIs (Exa, Tavily, Firecrawl, Brave Search, Context7, Apify, Browserbase) and up to 13 recently updated MCP registry servers with 50+ stars; skills from anthropics/skills and topic search (agent-skills, claude-skills). Access tags come from registry headers and env vars (key required, optional, none declared) and windowed README quotes (keyless, free tier, paid, sign-up, rate limit). No prices are stated.
+- `data/neighbors.json` (schema fresh-catch/neighbors/v1): sites from the organizers' list and one hop of passing sites' `links.json`, each run through the organizers' `check_partner.mjs` at a pinned commit. Only passing sites are listed. Their bindings in `links.json` are inert (unused by any tool, not in `allowed_peers`).
+- New read-only actions: `search_agent_tools`, `list_neighbors` (site, bridge, MCP server).
+- Adding Fresh Catch to the organizers' list is a pull request on their repository; prepared, waits for the owner's yes.
