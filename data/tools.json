@@ -1,0 +1,810 @@
+{
+ "schema": "fresh-catch/tools/v1",
+ "generated_at": "2026-12-15T00:51:09+00:00",
+ "window_days": 21,
+ "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
+ "items": [
+  {
+   "id": "api:ai.exa/exa",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "Exa",
+   "url": "https://exa.ai",
+   "repository": "https://github.com/exa-labs/exa-mcp-server",
+   "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
+   "version": "3.5.1",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
+   "readme": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://mcp.exa.ai/mcp"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "none_declared",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "The hosted MCP server works anonymously with rate limits. For higher limits and access to Exa Agent, use either OAuth or an API key.",
+       "line": 136,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L136"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Get your API key",
+       "line": 21,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L21"
+      },
+      {
+       "quote": "If you prefer, you can get an API key from the dashboard and pass it on the URL as ?exaApiKey=… . You can als",
+       "line": 140,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L140"
+      }
+     ]
+    },
+    "rate_limit": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "The hosted MCP server works anonymously with rate limits. For higher limits and access to Exa Agent, use either OAuth or an API key.",
+       "line": 136,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L136"
+      }
+     ]
+    }
+   },
+   "runtimes_from_registry": {},
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "Get your API key",
+       "line": 21,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L21"
+      },
+      {
+       "quote": "Exa Agent requires authentication (OAuth or an API key).",
+       "line": 113,
+       "source": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md#L113"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "cli"
+    ]
+   },
+   "flags": [
+    "no_clear_license",
+    "registry_declares_no_key"
+   ]
+  },
+  {
+   "id": "api:io.github.tavily-ai/tavily-mcp",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "io.github.tavily-ai/tavily-mcp",
+   "url": "https://github.com/tavily-ai/tavily-mcp",
+   "repository": "https://github.com/tavily-ai/tavily-mcp",
+   "description": "MCP server for advanced web search using Tavily",
+   "version": "0.2.15",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
+   "readme": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md",
+   "call": [
+    {
+     "type": "npm",
+     "identifier": "tavily-mcp",
+     "version": "0.2.15",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "TAVILY_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "TAVILY_API_KEY: Your Tavily API key from tavily.com",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Add the server without an API key in the URL:",
+       "line": 55,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L55"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "- If you don't have a Tavily API key, you can sign up for a free account here",
+       "line": 165,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L165"
+      }
+     ]
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- On Windows: Download Git for Windows",
+       "line": 175,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L175"
+      },
+      {
+       "quote": "- On macOS: brew install git",
+       "line": 171,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L171"
+      },
+      {
+       "quote": "- On Linux:",
+       "line": 172,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L172"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "TAVILY_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Simply use the remote MCP server URL with your Tavily API key:",
+       "line": 22,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L22"
+      },
+      {
+       "quote": "Get your Tavily API key from tavily.com.",
+       "line": 27,
+       "source": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md#L27"
+      }
+     ]
+    },
+    "install": [
+     "npx -y tavily-mcp@latest"
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "api:io.github.firecrawl/firecrawl-mcp-server",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "Firecrawl MCP Server",
+   "url": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+   "repository": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+   "description": "Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.",
+   "version": "3.43.1",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
+   "readme": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md",
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://mcp.firecrawl.dev/v2/mcp"
+    },
+    {
+     "type": "npm",
+     "identifier": "firecrawl-mcp",
+     "version": "3.43.1",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "optional",
+     "names": [
+      "Authorization",
+      "FIRECRAWL_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Authorization: Optional. Bearer . Get a key at https://firecrawl.dev/app/api-keys",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest"
+      },
+      {
+       "quote": "FIRECRAWL_API_KEY: Your API key for Firecrawl",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… ll profile registers with default settings (feedback tools included, not running in local-keyless mode). Setting FIRECRAWL NO SEARCH FEEDBACK=1 and/or FIRECRAWL NO ENDPOINT FEEDBACK=1 removes the co",
+       "line": 46,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L46"
+      },
+      {
+       "quote": "Hosted MCP (keyless free tier)",
+       "line": 50,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L50"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Hosted MCP (keyless free tier)",
+       "line": 50,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L50"
+      },
+      {
+       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl , map ,",
+       "line": 58,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L58"
+      }
+     ]
+    },
+    "paid": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… e desktop app and Claude Code, run this in your terminal (requires a claude.ai login on a paid plan; see Anthropic's docs):",
+       "line": 110,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L110"
+      }
+     ]
+    },
+    "signup": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Prefer OAuth or an API key whenever the human can sign up. It unlocks the full tool set and higher limits.",
+       "line": 60,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L60"
+      },
+      {
+       "quote": "Replace your-api-key with your Firecrawl API key. If you don't have one yet, you can create an account and get it from https://www.firecrawl.dev/app/api-keys",
+       "line": 157,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L157"
+      }
+     ]
+    },
+    "rate_limit": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "- Automatic retries and rate limiting",
+       "line": 29,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L29"
+      },
+      {
+       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl , map , and agent still need a key.",
+       "line": 58,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L58"
+      }
+     ]
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "If you are using Windows and are running into issues, try cmd /c \"set FIRECRAWL API KEY=your-api-key && npx -y firecrawl-mcp@latest\"",
+       "line": 155,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L155"
+      }
+     ]
+    },
+    "runtimes": {
+     "docker": {
+      "value": true,
+      "evidence": [
+       {
+        "quote": "docker run -i --rm -e FIRECRAWL API KEY=fc-YOUR API KEY ghcr.io/firecrawl/firecrawl-mcp-server:latest",
+        "line": 214,
+        "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L214"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [
+      "FIRECRAWL_API_KEY",
+      "YOUR_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read an",
+       "line": 11,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L11"
+      },
+      {
+       "quote": "- Use firecrawl credit usage to check credits left or what credits were spent on, by month or day, optionally broken down by endpoint or API key.",
+       "line": 43,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L43"
+      }
+     ]
+    },
+    "install": [
+     "npm install -g firecrawl-mcp",
+     "docker run -i --rm -e FIRECRAWL_API_KEY=fc-YOUR_API_KEY ghcr.io/firecrawl/firecrawl-mcp-server:latest",
+     "docker run --rm -p 127.0.0.1:3000:3000 \\",
+     "npm install --save-exact firecrawl-mcp zod"
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "api:io.github.brave/brave-search-mcp-server",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "io.github.brave/brave-search-mcp-server",
+   "url": "https://github.com/brave/brave-search-mcp-server",
+   "repository": "https://github.com/brave/brave-search-mcp-server",
+   "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
+   "version": "2.2.0",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
+   "readme": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md",
+   "call": [
+    {
+     "type": "npm",
+     "identifier": "@brave/brave-search-mcp-server",
+     "version": "2.2.0",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "BRAVE_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "BRAVE_API_KEY: Your API key for the service",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "1. Sign up for a Brave Search API account",
+       "line": 224,
+       "source": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md#L224"
+      }
+     ]
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "- Node.js 22.x or higher",
+        "line": 419,
+        "source": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md#L419"
+       }
+      ]
+     },
+     "docker": {
+      "value": true,
+      "evidence": [
+       {
+        "quote": "Docker Compose",
+        "line": 496,
+        "source": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md#L496"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [
+      "BRAVE_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Getting an API Key",
+       "line": 222,
+       "source": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md#L222"
+      },
+      {
+       "quote": "3. Generate your API key from the developer dashboard",
+       "line": 228,
+       "source": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md#L228"
+      }
+     ]
+    },
+    "install": [
+     "docker build -t mcp/brave-search:latest .",
+     "npm install",
+     "npm run build",
+     "npx @modelcontextprotocol/inspector node dist/index.js"
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "api:io.github.upstash/context7",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "Context7",
+   "url": "https://context7.com",
+   "repository": "https://github.com/upstash/context7",
+   "description": "Up-to-date docs for AI agents",
+   "version": "4.9.9",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
+   "readme": null,
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://mcp.context7.com/mcp"
+    },
+    {
+     "type": "npm",
+     "identifier": "@upstash/context7-mcp",
+     "version": "4.9.9",
+     "runtime_hint": null,
+     "transport": "stdio"
+    },
+    {
+     "type": "mcpb",
+     "identifier": "https://github.com/upstash/context7/releases/download/mcpb-v4.9.9/context7.mcpb",
+     "version": "4.9.9",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "optional",
+     "names": [
+      "Authorization",
+      "CONTEXT7_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Authorization: API key for authentication. Accepts \"Bearer \" or the raw key.",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest"
+      },
+      {
+       "quote": "CONTEXT7_API_KEY: API key for authentication",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": null,
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "api:com.apify/apify-mcp-server",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "Apify",
+   "url": "https://mcp.apify.com",
+   "repository": "https://github.com/apify/apify-mcp-server",
+   "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
+   "version": "0.25.0",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
+   "readme": null,
+   "call": [
+    {
+     "type": "remote",
+     "transport": "streamable-http",
+     "url": "https://mcp.apify.com/"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "Authorization"
+     ],
+     "evidence": [
+      {
+       "quote": "Authorization: Apify API token, for example 'Bearer '. An account with a subscription is the recommended way to authenticate. Agents without an account can instead buy a prepaid, spend-capped token wi",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {},
+   "requirements": null,
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "api:io.github.browserbase/mcp-server-browserbase",
+   "type": "api",
+   "listed_as": "staple",
+   "name": "io.github.browserbase/mcp-server-browserbase",
+   "url": "https://github.com/browserbase/mcp-server-browserbase",
+   "repository": "https://github.com/browserbase/mcp-server-browserbase",
+   "description": "MCP server for AI web browser automation using Browserbase and Stagehand",
+   "version": "2.1.1",
+   "license": null,
+   "stars": null,
+   "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.browserbase%2Fmcp-server-browserbase/versions/latest",
+   "readme": "https://github.com/browserbase/mcp-server-browserbase/blob/main/README.md",
+   "call": [
+    {
+     "type": "npm",
+     "identifier": "@browserbasehq/mcp-server-browserbase",
+     "version": "2.1.1",
+     "runtime_hint": null,
+     "transport": "stdio"
+    }
+   ],
+   "access": {
+    "key": {
+     "value": "required",
+     "names": [
+      "BROWSERBASE_API_KEY",
+      "GEMINI_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "BROWSERBASE_API_KEY: Your Browserbase API key",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.browserbase%2Fmcp-server-browserbase/versions/latest"
+      },
+      {
+       "quote": "GEMINI_API_KEY: Your Gemini API key (default model)",
+       "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.browserbase%2Fmcp-server-browserbase/versions/latest"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "runtimes_from_registry": {
+    "node": true
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "BROWSERBASE_API_KEY",
+      "GEMINI_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "\"BROWSERBASE API KEY\": \"\",",
+       "line": 83,
+       "source": "https://github.com/browserbase/mcp-server-browserbase/blob/main/README.md#L83"
+      },
+      {
+       "quote": "\"GEMINI API KEY\": \"\"",
+       "line": 85,
+       "source": "https://github.com/browserbase/mcp-server-browserbase/blob/main/README.md#L85"
+      }
+     ]
+    },
+    "install": [
+     "npm install && npm run build",
+     "docker build -t mcp-browserbase ."
+    ],
+    "kinds": [
+     "mcp_server",
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  }
+ ]
+}

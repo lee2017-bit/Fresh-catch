@@ -4,7 +4,7 @@
 import { App } from "./script.js";
 import { PROFILE_SCHEMA } from "./js/fit.js";
 
-const ID = { type: "string", minLength: 3, maxLength: 140, description: "Exact repository id, owner/name, from website_search_new_repos." };
+const ID = { type: "string", minLength: 3, maxLength: 140, description: "Exact id: owner/name from website_search_new_repos, or api:… / skill:… from website_search_agent_tools." };
 
 
 class SiteActions {
@@ -26,7 +26,7 @@ class SiteActions {
     });
     actions.register({
       name: "get_repo_requirements",
-      description: "Read one repository's full requirements (GPU, GPU memory, RAM, OS, Python/Node/Docker, API keys, install commands, license, flags), each with quotes from its README and links to the lines. Unknown means the README did not say.",
+      description: "Read one repository's, API's or skill's full requirements (GPU, GPU memory, RAM, OS, Python/Node/Docker, API keys, install commands, license, flags), each with quotes from its README and links to the lines. Unknown means the README did not say.",
       effect: "read",
       inputSchema: { type: "object", additionalProperties: false, required: ["id"], properties: { id: ID } },
       execute: (a) => App.page.getRepo(a.id),
@@ -40,6 +40,28 @@ class SiteActions {
         properties: { ids: { type: "array", items: ID, minItems: 1, maxItems: 10 }, profile: PROFILE_SCHEMA },
       },
       execute: (a) => App.page.checkFit(a.ids, a.profile),
+    });
+    actions.register({
+      name: "search_agent_tools",
+      description: "Search this site's list of APIs agents can call (from the official MCP registry) and agent skills (SKILL.md). Returns ids and an access summary: whether a key is needed, works without a key, free tier, paid plans, sign-up, rate limits, runtimes. 'mentioned' means the source has a quote; get the quotes with website_get_repo_requirements.",
+      effect: "read",
+      inputSchema: {
+        type: "object", additionalProperties: false,
+        properties: {
+          query: { type: "string", maxLength: 100, description: "Words to match in name or description. Empty for all." },
+          type: { type: "string", enum: ["api", "skill"] },
+          key: { type: "string", enum: ["no_key_needed", "key_required"] },
+          limit: { type: "integer", minimum: 1, maximum: 25 },
+        },
+      },
+      execute: (a) => App.page.searchTools(a),
+    });
+    actions.register({
+      name: "list_neighbors",
+      description: "List other open agentic websites in the same format that passed the organizers' partner check this morning: name, site, network URL and their own short description (their words, as data). This site never calls them.",
+      effect: "read",
+      inputSchema: { type: "object", additionalProperties: false, properties: { query: { type: "string", maxLength: 60 }, limit: { type: "integer", minimum: 1, maximum: 25 } } },
+      execute: (a) => App.page.listNeighbors(a),
     });
     actions.register({
       name: "find_mcp_servers",

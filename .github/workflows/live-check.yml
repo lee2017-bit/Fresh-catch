@@ -35,7 +35,7 @@ jobs:
       - name: CORS headers on the agent files
         run: |
           SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
-          for f in "" agent-manifest.json fresh_catch.network.json links.json agent-mcp.json .well-known/nsdeploy.json data/feed.json js/fit.js bridge/action-bridge.html; do
+          for f in "" agent-manifest.json fresh_catch.network.json links.json agent-mcp.json .well-known/nsdeploy.json data/feed.json data/tools.json data/neighbors.json js/fit.js bridge/action-bridge.html; do
             CODE=$(curl -s -o /dev/null -w "%{http_code}" "${SITE}${f}")
             ACAO=$(curl -sI "${SITE}${f}" | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}')
             echo "${f:-index.html}: HTTP $CODE, Access-Control-Allow-Origin: ${ACAO:-none}"
@@ -65,4 +65,4 @@ jobs:
           case "$MCP_URL" in *"<"*) echo "No deployed MCP server yet."; exit 0;; esac
           curl -fsS -o /dev/null -w "preflight HTTP %{http_code}\n" -X OPTIONS -H "Origin: https://example.com" "$MCP_URL"
           curl -fsS -X POST "$MCP_URL" -H "content-type: application/json" -H "accept: application/json, text/event-stream" \
-            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 -c "import json,sys;t=[x['name'] for x in json.load(sys.stdin)['result']['tools']];print('MCP tools:',t);assert 'search_new_repos' in t"
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python3 -c "import json,sys;t=[x['name'] for x in json.load(sys.stdin)['result']['tools']];print('MCP tools:',t);assert 'search_new_repos' in t and 'search_agent_tools' in t"

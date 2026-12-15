@@ -87,10 +87,11 @@ export function checkFit(repo, profile = {}) {
     if (rt.docker) {
       add("docker", profile.docker === false ? "unknown" : "ok", profile.docker === false ? "The README uses Docker and the profile has none; another install path may exist." : "The README uses Docker.", rt.docker.evidence);
     }
-    const keys = (r.api_keys && r.api_keys.names) || [];
+    const keys = repo.access ? [] : (r.api_keys && r.api_keys.names) || [];
     const missing = keys.filter((k) => !(profile.api_keys || []).includes(k));
     if (missing.length) add("api_keys", "unknown", `Mentions ${missing.join(", ")}, which the profile does not list.`, r.api_keys.evidence);
   }
+  if (repo.access) accessChecks(repo, profile, add);
   if (!repo.license) add("license", "unknown", "No clear license on GitHub.");
   else if ((profile.avoid_licenses || []).includes(repo.license)) add("license", "blocker", `License ${repo.license} is on the owner's avoid list.`);
   for (const f of repo.flags || []) if (f === "star_spike_low_forks") add("popularity", "unknown", "Stars rose very fast with few forks; check the project before trusting it.");
@@ -98,8 +99,41 @@ export function checkFit(repo, profile = {}) {
   return { id: repo.id, verdict: ["can_use", "check_first", "cannot_use"][worst], checks };
 }
 
+/**
+ * Checks for an API or an agent skill from data/tools.json: the key it needs and the
+ * runtime its install path uses. A missing key is "check first", not a blocker: the
+ * owner can often sign up, and the quotes say what the source said about that.
+ */
+function accessChecks(item, profile, add) {
+  const a = item.access;
+  const key = a.key || { value: "unknown", names: [], evidence: [] };
+  const have = profile.api_keys || [];
+  const names = key.names || [];
+  const keyless = a.keyless && a.keyless.value === "mentioned";
+  if (key.value === "required") {
+    const held = names.filter((n) => have.includes(n));
+    if (held.length) add("key", "ok", `Needs a key (${held.join(", ")}), and the profile lists it.`, key.evidence);
+    else add("key", "unknown", `Needs a key${names.length ? ` (${names.join(", ")})` : ""} that the profile does not list.${a.signup && a.signup.value === "mentioned" ? " The source mentions signing up for one." : ""}`, key.evidence.length ? key.evidence : (a.signup || {}).evidence || []);
+  } else if (key.value === "optional") {
+    add("key", "ok", "A key is optional; it unlocks more.", key.evidence);
+  } else if (keyless) {
+    add("key", "ok", "The source says it works without a key.", a.keyless.evidence);
+  } else if (key.value === "none_declared") {
+    add("key", "unknown", "The registry declares no key; the source does not say whether it works without one.", []);
+  } else if (names.length) {
+    add("key", "unknown", `Mentions ${names.join(", ")}, which the profile may not have.`, key.evidence);
+  }
+  const rt = { ...(item.runtimes_from_registry || {}) };
+  for (const u of item.uses || []) rt[u] = true;
+  const pinned = (item.requirements && item.requirements.runtimes) || {};
+  if (rt.node && !pinned.node_min && profile.node == null) add("node", "unknown", "Its install path uses Node; the profile does not say whether Node is installed.");
+  if (rt.python && !pinned.python_min && !profile.python) add("python", "unknown", "It uses Python; the profile does not say whether Python is installed.");
+  if (rt.docker && !pinned.docker && profile.docker === false) add("docker", "unknown", "Its install path uses Docker and the profile has none; another path may exist.");
+}
+
 /** Short one-line requirement summary for lists. */
 export function summarize(repo) {
+  if (repo.access) return summarizeAccess(repo);
   const r = repo.requirements;
   if (!r) return "no README";
   const parts = [`GPU: ${r.gpu ? r.gpu.value : "unknown"}`];
@@ -108,5 +142,18 @@ export function summarize(repo) {
   if (r.runtimes && r.runtimes.node_min) parts.push(`Node ${r.runtimes.node_min.value}+`);
   if (r.runtimes && r.runtimes.docker) parts.push("Docker");
   if (r.api_keys && r.api_keys.names.length) parts.push(`keys: ${r.api_keys.names.join(", ")}`);
+  return parts.join(" · ");
+}
+
+/** One-line summary for an API or a skill: key, keyless, free tier, sign-up, limits, runtimes. */
+export function summarizeAccess(item) {
+  const a = item.access || {};
+  const key = a.key || {};
+  const parts = [`key: ${key.value || "unknown"}${key.names && key.names.length ? ` (${key.names.join(", ")})` : ""}`];
+  for (const [k, label] of [["keyless", "works without a key"], ["free_tier", "free tier"], ["paid", "paid plans"], ["signup", "sign-up"], ["rate_limit", "rate limits"]]) {
+    if (a[k] && a[k].value === "mentioned") parts.push(`${label}: mentioned`);
+  }
+  const rt = Object.keys({ ...(item.runtimes_from_registry || {}), ...Object.fromEntries((item.uses || []).map((u) => [u, true])) });
+  if (rt.length) parts.push(`uses ${rt.join(", ")}`);
   return parts.join(" · ");
 }

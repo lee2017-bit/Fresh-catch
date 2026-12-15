@@ -1,6 +1,6 @@
 // Page script for Fresh Catch. Exports App.page, which the page's own controls,
 // site-actions.js and site.js share, so people and agents use one set of rules.
-import { checkFit, summarize } from "./js/fit.js";
+import { checkFit, summarize, summarizeAccess } from "./js/fit.js";
 
 const PROFILE_KEY = "fresh-catch.profile.v1";
 const REGISTRY = "https://registry.modelcontextprotocol.io/v0/servers";
@@ -8,6 +8,11 @@ const REGISTRY = "https://registry.modelcontextprotocol.io/v0/servers";
 class Page {
   constructor() {
     this.feed = null;
+    this.tools = null;
+    this.neighbors = null;
+    // APIs, skills and neighbors load on their own, so a missing file never hides the board.
+    this.toolsReady = Page.load("./data/tools.json", { items: [] }).then((d) => { this.tools = d; this.renderTools(); return d; });
+    this.neighborsReady = Page.load("./data/neighbors.json", { items: [] }).then((d) => { this.neighbors = d; this.renderNeighbors(); return d; });
     this.ready = fetch(new URL("./data/feed.json", import.meta.url)).then((r) => r.json()).then((f) => {
       this.feed = f;
       this.render();
@@ -18,9 +23,46 @@ class Page {
     });
   }
 
+  static load(path, empty) {
+    return fetch(new URL(path, import.meta.url)).then((r) => (r.ok ? r.json() : { ...empty, error: `answered ${r.status}` })).catch((e) => ({ ...empty, error: e.message }));
+  }
+
   async items() {
     await this.ready;
     return this.feed.items;
+  }
+
+  /** Repositories, APIs and skills together, for lookups by exact id. */
+  async everything() {
+    await Promise.all([this.ready, this.toolsReady]);
+    return [...this.feed.items, ...(this.tools.items || [])];
+  }
+
+  /** Search the APIs and agent skills. Every filter is optional. */
+  async searchTools({ query = "", type, key, limit = 10 } = {}) {
+    await this.toolsReady;
+    const q = query.trim().toLowerCase();
+    const list = (this.tools.items || []).filter((it) => {
+      if (type && it.type !== type) return false;
+      if (key === "no_key_needed" && (it.access?.key?.value === "required" || !(it.access?.keyless?.value === "mentioned" || it.access?.key?.value === "optional"))) return false;
+      if (key === "key_required" && it.access?.key?.value !== "required") return false;
+      return !q || [it.id, it.name, it.description].join(" ").toLowerCase().includes(q);
+    }).slice(0, Math.min(Math.max(limit, 1), 25)).map((it) => ({
+      id: it.id, type: it.type, name: it.name, url: it.url, description: it.description, license: it.license,
+      stars: it.stars, listed_as: it.listed_as, access_summary: summarizeAccess(it), flags: it.flags,
+    }));
+    return { ok: true, generated_at: this.tools.generated_at || null, count: list.length, results: list };
+  }
+
+  /** Other sites in the same format that passed the organizers' partner check. */
+  async listNeighbors({ query = "", limit = 10 } = {}) {
+    await this.neighborsReady;
+    const q = query.trim().toLowerCase();
+    const list = (this.neighbors.items || []).filter((n) => !q || [n.name, n.description, n.site].join(" ").toLowerCase().includes(q))
+      .slice(0, Math.min(Math.max(limit, 1), 25))
+      .map((n) => ({ name: n.name, site: n.site, network_url: n.network_url, description: n.description, description_from: n.description_from, found_via: n.found_via }));
+    return { ok: true, checked_at: this.neighbors.generated_at || null, passed: this.neighbors.passed || 0, checked: this.neighbors.checked || 0,
+      note: "Listed because their public files pass the organizers' partner check. Not an endorsement, and this site never calls them.", count: list.length, results: list };
   }
 
   /** Plain JSON snapshot of the feed facts. No profile here. */
@@ -54,7 +96,7 @@ class Page {
   }
 
   async getRepo(id) {
-    const it = (await this.items()).find((x) => x.id.toLowerCase() === String(id).toLowerCase());
+    const it = (await this.everything()).find((x) => x.id.toLowerCase() === String(id).toLowerCase());
     if (!it) return { ok: false, reason: `${id} is not in this feed. Search the feed for an exact id.`, field: "id" };
     return { ok: true, repo: it };
   }
@@ -63,7 +105,7 @@ class Page {
   async checkFit(ids, profile) {
     const p = profile || this.loadProfile();
     if (!p) return { ok: false, reason: "No machine profile. Ask the visitor to fill in 'My machine' on this page, or ask them for their OS, GPU and memory.", field: "profile" };
-    const all = await this.items();
+    const all = await this.everything();
     const out = [];
     for (const id of ids) {
       const it = all.find((x) => x.id.toLowerCase() === String(id).toLowerCase());
@@ -107,6 +149,36 @@ class Page {
     this.render();
   }
 
+  renderTools() {
+    if (typeof document === "undefined" || !this.tools) return;
+    const list = document.querySelector("#tool-list");
+    const info = document.querySelector("#tools-info");
+    const items = this.tools.items || [];
+    if (info) {
+      const apis = items.filter((t) => t.type === "api").length;
+      info.textContent = items.length ? `${apis} APIs and ${items.length - apis} skills · tagged ${String(this.tools.generated_at || "").slice(0, 10)}` : "The APIs and skills could not load.";
+    }
+    if (!list) return;
+    const p = this.loadProfile();
+    list.replaceChildren(...items.map((it) => Board.toolCard(it, p ? checkFit(it, p) : null)));
+  }
+
+  renderNeighbors() {
+    if (typeof document === "undefined" || !this.neighbors) return;
+    const list = document.querySelector("#neighbor-list");
+    const info = document.querySelector("#neighbors-info");
+    const items = this.neighbors.items || [];
+    if (info) info.textContent = items.length ? `${items.length} of ${this.neighbors.checked} sites passed the organizers' partner check on ${String(this.neighbors.generated_at || "").slice(0, 10)}.` : "No neighbors checked yet.";
+    if (!list) return;
+    list.replaceChildren(...items.map((n) => {
+      const li = Board.el("li", "neighbor");
+      const a = Board.el("a", null, n.name);
+      a.href = /^https:\/\//.test(n.site) ? n.site : "#"; a.rel = "noopener nofollow"; a.target = "_blank";
+      li.append(a, Board.el("span", "desc", n.description ? ` · ${n.description}` : ""));
+      return li;
+    }));
+  }
+
   // ---- rendering (textContent only: README quotes are untrusted text) ----
   render() {
     if (typeof document === "undefined" || !this.feed) return;
@@ -119,6 +191,7 @@ class Page {
     if (!list) return;
     const p = this.loadProfile();
     list.replaceChildren(...this.feed.items.map((it) => Board.card(it, p ? checkFit(it, p) : null)));
+    this.renderTools();
     const status = document.querySelector("#profile-status");
     if (status) status.textContent = p ? "Saved in this browser only. Every catch below now says whether it fits your machine." : "Nothing saved yet. Tell the board your machine and every catch gets a verdict.";
   }
@@ -156,6 +229,55 @@ class Board {
     for (const k of r.kinds || []) out.push([Board.KIND[k] || k, "kind"]);
     if (!it.license) out.push(["No license", "stop"]);
     return out;
+  }
+
+  /** Tags for an API or a skill, as [label, tone]. */
+  static toolTags(it) {
+    const a = it.access || {};
+    const key = a.key || {};
+    const out = [[it.type === "api" ? "API" : "Agent skill", "kind"]];
+    if (it.listed_as === "official" || it.listed_as === "staple") out.push([it.listed_as === "official" ? "Official" : "Well-known", "kind"]);
+    if (key.value === "required") out.push([`Key needed${key.names && key.names.length ? `: ${key.names[0]}` : ""}`, "maybe"]);
+    else if (key.value === "optional") out.push(["Key optional", "go"]);
+    if (a.keyless && a.keyless.value === "mentioned") out.push(["Works without a key", "go"]);
+    if (a.free_tier && a.free_tier.value === "mentioned") out.push(["Free tier mentioned", "go"]);
+    if (a.paid && a.paid.value === "mentioned") out.push(["Paid plans mentioned", "maybe"]);
+    if (a.signup && a.signup.value === "mentioned") out.push(["Sign-up", "maybe"]);
+    if (a.rate_limit && a.rate_limit.value === "mentioned") out.push(["Rate limits", "maybe"]);
+    const rt = { ...(it.runtimes_from_registry || {}) };
+    for (const u of it.uses || []) rt[u] = true;
+    for (const r of Object.keys(rt)) out.push([r === "node" ? "Node" : r === "python" ? "Python" : r === "docker" ? "Docker" : r, "info"]);
+    if ((it.call || []).some((c) => c.type === "remote")) out.push(["Remote endpoint", "info"]);
+    if (!it.license) out.push(["No license", "stop"]);
+    return out;
+  }
+
+  static toolCard(it, fit) {
+    const li = Board.el("li", "catch tool" + (fit ? ` v-${fit.verdict}` : ""));
+    if (fit && Board.VERDICT[fit.verdict]) {
+      const [label, tone] = Board.VERDICT[fit.verdict];
+      li.append(Board.el("p", `stamp t-${tone}`, label));
+    }
+    const h = Board.el("h3");
+    const a = Board.el("a", null, it.name);
+    a.href = /^https:\/\//.test(it.url || "") ? it.url : it.source; a.rel = "noopener"; a.target = "_blank";
+    h.append(a);
+    const meta = Board.el("p", "meta", [it.id, it.stars != null ? `★ ${it.stars.toLocaleString("en")}` : null, it.license || null].filter(Boolean).join(" · "));
+    const d = Board.el("p", "desc", it.description || "");
+    const tags = Board.el("ul", "tags");
+    for (const [label, tone] of Board.toolTags(it)) tags.append(Board.el("li", `tag t-${tone}`, label));
+    li.append(h, meta, d, tags);
+    const v = Board.el("details", "why");
+    v.append(Board.el("summary", null, fit ? "Why? Show the quotes" : "Show the quotes"));
+    const access = it.access || {};
+    let quotes = 0;
+    for (const [k, label] of [["key", "Key"], ["keyless", "Without a key"], ["free_tier", "Free tier"], ["paid", "Paid plans"], ["signup", "Sign-up"], ["rate_limit", "Rate limits"]]) {
+      const e = access[k] && access[k].evidence && access[k].evidence[0];
+      if (e) { v.append(Board.el("p", "check", `${label}: “${e.quote}”`)); quotes += 1; }
+    }
+    if (fit) for (const c of fit.checks) { v.append(Board.el("p", `check r-${c.result}`, `${c.result.toUpperCase()} · ${c.detail}`)); quotes += 1; }
+    if (quotes) li.append(v);
+    return li;
   }
 
   static ago(iso) {

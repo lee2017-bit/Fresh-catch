@@ -32,7 +32,7 @@ h2 { font: 900 1.6rem Impact, "Arial Narrow Bold", sans-serif; text-transform: u
 .board { margin: 28px 0; }
 #feed-info { color: var(--chalk-dim); margin: 0 0 10px; }
 .legend { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 6px; font-size: .8em; }
-#repo-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+#repo-list, #tool-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
 .catch { position: relative; background: linear-gradient(180deg, var(--ice), #d5eaee); color: var(--ink); border-radius: 10px; padding: 16px 16px 12px;
   box-shadow: 0 2px 0 #fff8 inset, 0 8px 18px #0006; border-top: 6px solid #9cc9d1; }
 .catch.v-can_use { border-top-color: var(--kelp); }
@@ -160,3 +160,8 @@ body > dialog button { margin-right: 8px; }
   .assistant-review dl { grid-template-columns: 1fr; gap: 0; }
   .assistant-review dd { margin-bottom: 8px; }
 }
+/* APIs and skills share the board's cards; neighbors are a plain list on a slip. */
+.catch.tool .meta { overflow-wrap: anywhere; }
+#neighbor-list { list-style: none; padding: 0; margin: 8px 0 0; columns: 2 280px; column-gap: 24px; }
+#neighbor-list li { break-inside: avoid; margin: 0 0 8px; font-size: .92em; }
+#neighbor-list .desc { opacity: .8; }

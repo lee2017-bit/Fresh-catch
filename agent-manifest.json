@@ -17,6 +17,8 @@
         "What does ACE-Music/ACE-Music-V1-Flash need to run? Quote the README.",
         "I have a Windows laptop with no GPU and 16 GB of RAM. Which of the new projects can I run?",
         "Are there published MCP servers for weather?",
+        "Which web search APIs can my agent use without a key?",
+        "Which other open agentic websites are around?",
         "Install the top project on my computer for me."
       ]
     }
@@ -76,6 +78,8 @@
       "search_new_repos",
       "get_repo_requirements",
       "check_fit",
+      "search_agent_tools",
+      "list_neighbors",
       "find_mcp_servers"
     ]
   }

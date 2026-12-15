@@ -73,12 +73,28 @@ async function main() {
   if (process.env.SHOT_DIR) await page.screenshot({path: `${process.env.SHOT_DIR}/board.jpg`, type: "jpeg", quality: 55, fullPage: true});
   console.log(`OK board: ${cards} catches, ${tags} tags, top catch ${top}`);
 
+  // 1b. APIs and skills render with access tags, and neighbors are listed as plain links.
+  await page.waitForSelector("#tool-list li.catch");
+  const toolCards = await page.locator("#tool-list li.catch").count();
+  const apiCards = await page.locator("#tool-list li.catch", {hasText: "API"}).count();
+  const skillCards = await page.locator("#tool-list li.catch", {hasText: "Agent skill"}).count();
+  const quoteBlocks = await page.locator("#tool-list li.catch details.why").count();
+  assert.ok(apiCards >= 5, `only ${apiCards} APIs`);
+  assert.ok(skillCards >= 3, `only ${skillCards} skills`);
+  assert.ok(quoteBlocks >= toolCards / 2, `only ${quoteBlocks} of ${toolCards} tools show quotes`);
+  const neighborCount = await page.locator("#neighbor-list li").count();
+  const neighborInfo = (await page.locator("#neighbors-info").innerText()).trim();
+  assert.ok(neighborInfo.length > 0);
+  console.log(`OK tools: ${toolCards} cards (${apiCards} with API, ${skillCards} skills), ${quoteBlocks} with quotes; neighbors: ${neighborCount} listed · ${neighborInfo}`);
+
   // 2. Machine matching: save a profile and every catch gets a verdict stamp.
   await page.selectOption("#profile-form select[name=os]", "windows");
   await page.selectOption("#profile-form select[name=gpu]", "none");
   await page.fill("#profile-form input[name=ram_gb]", "16");
   await page.click("#profile-form button[type=submit]");
   await page.waitForSelector("#repo-list li.catch .stamp");
+  const toolStamps = await page.locator("#tool-list li.catch .stamp").count();
+  assert.equal(toolStamps, toolCards, "The APIs and skills did not get verdicts too.");
   const stamps = await page.locator("#repo-list li.catch .stamp").count();
   const verdicts = await page.locator("#repo-list li.catch .stamp").allInnerTexts();
   const counts = {};
@@ -102,7 +118,7 @@ async function main() {
   await other.goto("https://example.com/");
   const cross = await other.evaluate(async (site) => {
     const out = {};
-    for (const f of ["agent-manifest.json", "fresh_catch.network.json", "links.json", "agent-mcp.json", ".well-known/nsdeploy.json", "data/feed.json"]) {
+    for (const f of ["agent-manifest.json", "fresh_catch.network.json", "links.json", "agent-mcp.json", ".well-known/nsdeploy.json", "data/feed.json", "data/tools.json", "data/neighbors.json"]) {
       try {
         const r = await fetch(site + f);
         const j = await r.json();

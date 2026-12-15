@@ -1,6 +1,7 @@
 # Keeps the catch fresh and the site published, at no cost.
 # Daily, on demand, and on every push to main: refresh data/feed.json from the public
-# GitHub API (rules only, no LLM), commit it, and publish main to the gh-pages branch,
+# GitHub API, data/tools.json from the MCP registry and SKILL.md files (rules only, no LLM),
+# and the neighbor list from the organizers' checker, commit them, and publish main to the gh-pages branch,
 # which GitHub Pages serves.
 name: Refresh catch and publish
 on:
@@ -27,11 +28,32 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 -I pipeline/build_feed.py --days 21 --min-stars 150 --limit 40
+      - name: Refresh data/tools.json (APIs and agent skills)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I pipeline/build_tools.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Find and check neighbor sites
+        continue-on-error: true
+        # The organizers' checker at a pinned commit, so a change upstream never runs here
+        # unreviewed. It only reads other sites' public files.
+        env:
+          CHECKER_SHA: 8ed7a3da0faf3b83b3d2990047a47916a0030f33
+        run: |
+          mkdir -p /tmp/aw && cd /tmp/aw && git init -q && git remote add origin https://github.com/cognizant-ai-labs/agentic-web
+          git fetch -q --depth 1 origin "$CHECKER_SHA" && git checkout -q FETCH_HEAD
+          cd "$GITHUB_WORKSPACE"
+          node pipeline/find_neighbors.mjs --checker /tmp/aw/skills/agentify-website/scripts/check_partner.mjs \
+            --origin "https://${GITHUB_REPOSITORY_OWNER}.github.io" \
+            --self "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/fresh_catch"
       - name: Commit the new catch
         run: |
           git config user.name "fresh-catch-bot"
           git config user.email "fresh-catch-bot@users.noreply.github.com"
-          git add data/feed.json
+          git add data/feed.json data/tools.json data/neighbors.json links.json
           if git diff --cached --quiet; then echo "No change in the catch."; else git commit -m "Refresh today's catch" && git push origin HEAD:main; fi
       - name: Publish to gh-pages
         run: git push --force origin HEAD:gh-pages

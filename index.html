@@ -50,9 +50,23 @@
       <ol id="repo-list"></ol>
     </section>
 
+    <section id="tools" class="board" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">Tools for agents: APIs and skills</h2>
+      <p class="pitch">APIs your agent can call and skills it can load, tagged the same way: does it need a key, does it work without one, is there a free tier, sign-up or rate limits. Each tag quotes the registry entry, README or SKILL.md it came from. Prices are never filled in.</p>
+      <p id="tools-info"></p>
+      <ol id="tool-list"></ol>
+    </section>
+
+    <section id="neighbors" class="slip" aria-labelledby="neighbors-heading">
+      <h2 id="neighbors-heading">Neighbors on the open agentic web</h2>
+      <p>Other sites published in the same format. Every morning this site reads the organizers' list and the sites they link to, checks each one's public files with the organizers' partner check, and lists the ones that pass. It reads their files and never runs their agents.</p>
+      <p id="neighbors-info"></p>
+      <ul id="neighbor-list"></ul>
+    </section>
+
     <section id="agents" class="slip" aria-labelledby="agents-heading">
       <h2 id="agents-heading">Sending your agent?</h2>
-      <p>The agent network is published at <code>agent-manifest.json</code>, the raw catch at <code>data/feed.json</code>, and the matching rules at <code>js/fit.js</code>. Match against your owner's machine on your side: this site never asks for it.</p>
+      <p>The agent network is published at <code>agent-manifest.json</code>, the raw catch at <code>data/feed.json</code>, APIs and skills at <code>data/tools.json</code>, neighbors at <code>data/neighbors.json</code> and <code>links.json</code>, and the matching rules at <code>js/fit.js</code>. Match against your owner's machine on your side: this site never asks for it.</p>
     </section>
 
     <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
