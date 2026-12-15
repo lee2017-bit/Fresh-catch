@@ -21,7 +21,7 @@ await desk.locator("#feed").scrollIntoViewIfNeeded();
 await desk.evaluate(() => window.scrollTo(0, document.querySelector("#feed").offsetTop - 16));
 await desk.screenshot({ path: `${OUT}/2-verdicts.png` });
 
-const card = desk.locator("#repo-list li.catch").filter({ has: desk.locator(".stamp") }).filter({ hasText: "GPU" }).first();
+const card = desk.locator("#repo-list li.catch").filter({ hasText: "Won't fit" }).filter({ has: desk.locator(".tag", { hasText: "GB+" }) }).first();
 await card.locator("details summary").click();
 await card.screenshot({ path: `${OUT}/3-readme-evidence.png` });
 
