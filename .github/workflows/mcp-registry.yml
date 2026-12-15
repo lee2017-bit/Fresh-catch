@@ -28,7 +28,7 @@ jobs:
       - name: Check server.json
         run: |
           python3 -c "import json;d=json.load(open('server.json'));u=d['remotes'][0]['url'];assert '<' not in u and u.startswith('https://'), u;print('remote:',u)"
-          ./mcp-publisher validate || echo "This mcp-publisher has no validate command; the JSON check above passed."
+          ./mcp-publisher validate
       - name: Publish to the registry
         if: inputs.publish
         run: |
