@@ -248,7 +248,7 @@ class Board {
     for (const u of it.uses || []) rt[u] = true;
     for (const r of Object.keys(rt)) out.push([r === "node" ? "Node" : r === "python" ? "Python" : r === "docker" ? "Docker" : r, "info"]);
     if ((it.call || []).some((c) => c.type === "remote")) out.push(["Remote endpoint", "info"]);
-    if (!it.license) out.push(["No license", "stop"]);
+    if (!it.license) out.push(it.license_note ? ["License: see SKILL.md", "maybe"] : ["No license", "stop"]);
     return out;
   }
 

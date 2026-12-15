@@ -92,7 +92,7 @@ export function checkFit(repo, profile = {}) {
     if (missing.length) add("api_keys", "unknown", `Mentions ${missing.join(", ")}, which the profile does not list.`, r.api_keys.evidence);
   }
   if (repo.access) accessChecks(repo, profile, add);
-  if (!repo.license) add("license", "unknown", "No clear license on GitHub.");
+  if (!repo.license) add("license", "unknown", repo.license_note ? `License terms are in the skill's own note: “${repo.license_note}”` : "No clear license on GitHub.");
   else if ((profile.avoid_licenses || []).includes(repo.license)) add("license", "blocker", `License ${repo.license} is on the owner's avoid list.`);
   for (const f of repo.flags || []) if (f === "star_spike_low_forks") add("popularity", "unknown", "Stars rose very fast with few forks; check the project before trusting it.");
   const worst = checks.reduce((w, c) => Math.max(w, ORDER[c.result]), 0);

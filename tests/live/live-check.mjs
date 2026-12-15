@@ -81,7 +81,13 @@ async function main() {
   const quoteBlocks = await page.locator("#tool-list li.catch details.why").count();
   assert.ok(apiCards >= 5, `only ${apiCards} APIs`);
   assert.ok(skillCards >= 3, `only ${skillCards} skills`);
-  assert.ok(quoteBlocks >= toolCards / 2, `only ${quoteBlocks} of ${toolCards} tools show quotes`);
+  // Every access tag that says a source mentions something comes with that quote.
+  const unquoted = await page.evaluate(() => [...document.querySelectorAll("#tool-list li.catch")].filter((li) => {
+    const tags = [...li.querySelectorAll(".tag")].map((t) => t.textContent);
+    const claims = tags.filter((t) => /Works without a key|Free tier|Paid plans|Sign-up|Rate limits/.test(t));
+    return claims.length && !li.querySelector("details.why");
+  }).length);
+  assert.equal(unquoted, 0, `${unquoted} tools show access tags with no quote`);
   const neighborCount = await page.locator("#neighbor-list li").count();
   const neighborInfo = (await page.locator("#neighbors-info").innerText()).trim();
   assert.ok(neighborInfo.length > 0);

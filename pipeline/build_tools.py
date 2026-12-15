@@ -317,7 +317,9 @@ def skill_paths(full_name, branch, cap):
     except (urllib.error.URLError, TimeoutError, ValueError):
         return []
     paths = [t["path"] for t in tree.get("tree", []) if t.get("type") == "blob" and t["path"].endswith("SKILL.md")]
-    paths = [p for p in paths if not re.search(r"(^|/)(test|tests|examples?|templates?|node_modules)/", p, re.I)]
+    # Skip a project's own housekeeping skills (hidden folders such as .claude/ or .agents/)
+    # and test or benchmark copies: they are written for that repository, not for others.
+    paths = [p for p in paths if not re.search(r"(^|/)(\.[^/]+|tests?|examples?|templates?|fixtures?|benchmarks?|docs?|node_modules)/", p, re.I)]
     return sorted(paths, key=lambda p: (p.count("/"), p))[:cap]
 
 
