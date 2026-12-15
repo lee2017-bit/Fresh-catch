@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-14T23:56:15+00:00",
+ "generated_at": "2026-12-15T00:22:51+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -21,11 +21,11 @@
     "step"
    ],
    "license": "GPL-3.0",
-   "stars": 26129,
-   "forks": 2035,
+   "stars": 26150,
+   "forks": 2037,
    "created_at": "2026-12-02T18:09:07Z",
    "pushed_at": "2026-12-14T15:15:39Z",
-   "stars_per_day": 2134.5,
+   "stars_per_day": 2133.0,
    "readme": "https://github.com/wrong-nebula/sculta/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -99,11 +99,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 16986,
+   "stars": 16990,
    "forks": 2693,
    "created_at": "2026-12-05T11:09:19Z",
-   "pushed_at": "2026-12-14T23:39:55Z",
-   "stars_per_day": 1781.9,
+   "pushed_at": "2026-12-15T00:19:03Z",
+   "stars_per_day": 1778.9,
    "readme": "https://github.com/larpcity/larp/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -179,11 +179,11 @@
     "virtual-machine"
    ],
    "license": "GPL-3.0",
-   "stars": 12965,
+   "stars": 12984,
    "forks": 1419,
    "created_at": "2026-12-09T12:52:57Z",
    "pushed_at": "2026-12-14T23:52:55Z",
-   "stars_per_day": 2374.3,
+   "stars_per_day": 2369.7,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -263,11 +263,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 9942,
-   "forks": 1041,
+   "stars": 9955,
+   "forks": 1043,
    "created_at": "2026-12-06T21:12:44Z",
    "pushed_at": "2026-12-14T21:39:36Z",
-   "stars_per_day": 1225.4,
+   "stars_per_day": 1224.2,
    "readme": "https://github.com/skuza-oss/vodka/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -351,11 +351,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 8736,
+   "stars": 8737,
    "forks": 1094,
    "created_at": "2026-11-27T20:42:34Z",
    "pushed_at": "2026-12-14T22:41:28Z",
-   "stars_per_day": 509.8,
+   "stars_per_day": 509.4,
    "readme": "https://github.com/nvdriver/nvdriver/blob/master/README.md",
    "requirements": {
     "gpu": {
@@ -430,11 +430,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 8388,
-   "forks": 467,
+   "stars": 8450,
+   "forks": 468,
    "created_at": "2026-11-25T10:08:13Z",
    "pushed_at": "2026-12-14T22:16:37Z",
-   "stars_per_day": 428.5,
+   "stars_per_day": 431.3,
    "readme": "https://github.com/rokartur/rscode/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -511,11 +511,11 @@
     "qwen"
    ],
    "license": "MIT",
-   "stars": 8190,
-   "forks": 1223,
+   "stars": 8199,
+   "forks": 1225,
    "created_at": "2026-11-25T07:28:51Z",
    "pushed_at": "2026-12-14T18:54:25Z",
-   "stars_per_day": 416.0,
+   "stars_per_day": 416.1,
    "readme": "https://github.com/alesha-pro/llm.asm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -602,11 +602,11 @@
     "personal-data"
    ],
    "license": "MIT",
-   "stars": 7884,
-   "forks": 640,
+   "stars": 7901,
+   "forks": 643,
    "created_at": "2026-11-26T17:53:07Z",
    "pushed_at": "2026-12-14T23:02:13Z",
-   "stars_per_day": 431.9,
+   "stars_per_day": 432.4,
    "readme": "https://github.com/gary23w/f-ck_data_brokers/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -672,11 +672,11 @@
    "language": "C++",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 7451,
+   "stars": 7452,
    "forks": 481,
    "created_at": "2026-12-02T08:36:55Z",
    "pushed_at": "2026-12-14T17:31:07Z",
-   "stars_per_day": 589.6,
+   "stars_per_day": 588.8,
    "readme": "https://github.com/mxhm11cr/WSM/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -760,11 +760,11 @@
     "rl-environment"
    ],
    "license": "MIT",
-   "stars": 7367,
-   "forks": 694,
+   "stars": 7374,
+   "forks": 695,
    "created_at": "2026-12-06T05:12:35Z",
    "pushed_at": "2026-12-14T13:39:17Z",
-   "stars_per_day": 839.0,
+   "stars_per_day": 838.1,
    "readme": "https://github.com/HKUDS/Game-Anything/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -843,11 +843,11 @@
     "game-engine"
    ],
    "license": "Apache-2.0",
-   "stars": 6907,
+   "stars": 6908,
    "forks": 1036,
    "created_at": "2026-11-25T10:35:45Z",
    "pushed_at": "2026-12-14T18:57:19Z",
-   "stars_per_day": 353.2,
+   "stars_per_day": 352.9,
    "readme": "https://github.com/nexu-io/opengame/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -901,7 +901,7 @@
    "forks": 1623,
    "created_at": "2026-11-25T17:29:48Z",
    "pushed_at": "2026-11-30T07:42:12Z",
-   "stars_per_day": 284.5,
+   "stars_per_day": 284.2,
    "readme": "https://github.com/Reukix/Reloc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -949,7 +949,7 @@
    "language": "Python",
    "topics": [],
    "license": "MIT",
-   "stars": 5247,
+   "stars": 5251,
    "forks": 414,
    "created_at": "2026-11-25T03:33:15Z",
    "pushed_at": "2026-12-12T17:07:58Z",
@@ -1034,11 +1034,11 @@
     "tailscale"
    ],
    "license": "AGPL-3.0",
-   "stars": 4948,
-   "forks": 388,
+   "stars": 5001,
+   "forks": 396,
    "created_at": "2026-12-02T11:33:28Z",
    "pushed_at": "2026-12-14T22:02:26Z",
-   "stars_per_day": 395.3,
+   "stars_per_day": 399.0,
    "readme": "https://github.com/LewisOrton/tailremote/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1087,55 +1087,6 @@
    "flags": []
   },
   {
-   "id": "google/anneal",
-   "url": "https://github.com/google/anneal",
-   "description": "Formal verification for Rust programs in Lean 4",
-   "language": "Lean",
-   "topics": [
-    "formal-verification",
-    "lean4",
-    "rust",
-    "verification"
-   ],
-   "license": "Apache-2.0",
-   "stars": 4609,
-   "forks": 146,
-   "created_at": "2026-11-24T18:24:40Z",
-   "pushed_at": "2026-12-14T23:28:38Z",
-   "stars_per_day": 227.8,
-   "readme": "https://github.com/google/anneal/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "lints, while cargo-anneal sandboxes target Lean elaboration on Linux",
-       "line": 167,
-       "source": "https://github.com/google/anneal/blob/main/README.md#L167"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "agent_skill",
-     "cli"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
@@ -1149,7 +1100,7 @@
    "forks": 679,
    "created_at": "2026-12-08T10:52:45Z",
    "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 700.5,
+   "stars_per_day": 698.5,
    "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1197,7 +1148,7 @@
    "forks": 357,
    "created_at": "2026-11-28T10:38:22Z",
    "pushed_at": "2026-12-14T06:08:35Z",
-   "stars_per_day": 265.3,
+   "stars_per_day": 265.0,
    "readme": "https://github.com/Nwflower/Reims-Go/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1288,7 +1239,7 @@
    "forks": 224,
    "created_at": "2026-12-01T22:52:12Z",
    "pushed_at": "2026-12-01T22:52:24Z",
-   "stars_per_day": 303.5,
+   "stars_per_day": 303.1,
    "readme": "https://github.com/openai/mcpfs/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1355,7 +1306,7 @@
    "forks": 863,
    "created_at": "2026-12-09T22:03:13Z",
    "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 765.2,
+   "stars_per_day": 762.4,
    "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1405,7 +1356,7 @@
    "forks": 1805,
    "created_at": "2026-12-05T14:06:06Z",
    "pushed_at": "2026-12-14T04:01:32Z",
-   "stars_per_day": 368.4,
+   "stars_per_day": 367.7,
    "readme": "https://github.com/Covex-Code/covex-neuron/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1458,11 +1409,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 3343,
+   "stars": 3344,
    "forks": 307,
    "created_at": "2026-12-08T11:49:20Z",
    "pushed_at": "2026-12-14T23:48:09Z",
-   "stars_per_day": 513.9,
+   "stars_per_day": 512.6,
    "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1552,11 +1503,11 @@
     "live2d"
    ],
    "license": "AGPL-3.0",
-   "stars": 3306,
+   "stars": 3309,
    "forks": 378,
    "created_at": "2026-12-09T12:17:22Z",
    "pushed_at": "2026-12-14T14:30:48Z",
-   "stars_per_day": 602.7,
+   "stars_per_day": 601.2,
    "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1606,11 +1557,11 @@
     "xbox"
    ],
    "license": "GPL-3.0",
-   "stars": 3290,
+   "stars": 3289,
    "forks": 280,
    "created_at": "2026-11-25T11:02:41Z",
    "pushed_at": "2026-12-14T22:34:33Z",
-   "stars_per_day": 168.4,
+   "stars_per_day": 168.2,
    "readme": "https://github.com/isaac-btw/AmericasLauncher/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1675,11 +1626,11 @@
    "language": null,
    "topics": [],
    "license": null,
-   "stars": 3254,
+   "stars": 3255,
    "forks": 137,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 507.9,
+   "stars_per_day": 506.6,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1720,11 +1671,11 @@
     "skills"
    ],
    "license": "MIT",
-   "stars": 3244,
+   "stars": 3245,
    "forks": 137,
    "created_at": "2026-11-30T08:15:42Z",
    "pushed_at": "2026-12-11T08:53:32Z",
-   "stars_per_day": 221.4,
+   "stars_per_day": 221.2,
    "readme": "https://github.com/ibelick/skills/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1757,11 +1708,11 @@
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 3202,
+   "stars": 3203,
    "forks": 332,
    "created_at": "2026-12-05T06:13:39Z",
    "pushed_at": "2026-12-14T04:37:39Z",
-   "stars_per_day": 328.8,
+   "stars_per_day": 328.3,
    "readme": "https://github.com/MiniMax-AI/MFlashKV/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1822,7 +1773,7 @@
    "forks": 63,
    "created_at": "2026-11-26T17:00:03Z",
    "pushed_at": "2026-12-13T07:10:27Z",
-   "stars_per_day": 163.4,
+   "stars_per_day": 163.3,
    "readme": "https://github.com/beautifulrem/tdl-next/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1891,11 +1842,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 2972,
+   "stars": 2974,
    "forks": 376,
    "created_at": "2026-12-07T06:58:03Z",
    "pushed_at": "2026-12-14T16:10:13Z",
-   "stars_per_day": 385.6,
+   "stars_per_day": 385.0,
    "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1977,7 +1928,7 @@
    "forks": 252,
    "created_at": "2026-12-02T12:46:30Z",
    "pushed_at": "2026-12-12T22:49:07Z",
-   "stars_per_day": 237.6,
+   "stars_per_day": 237.3,
    "readme": "https://github.com/mrnote-ai/MRNote/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2022,11 +1973,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2958,
+   "stars": 2960,
    "forks": 234,
    "created_at": "2026-12-04T00:52:37Z",
    "pushed_at": "2026-12-05T21:00:14Z",
-   "stars_per_day": 269.9,
+   "stars_per_day": 269.6,
    "readme": "https://github.com/xikhar/pixelcore/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2075,11 +2026,11 @@
     "free-llm-api"
    ],
    "license": "NOASSERTION",
-   "stars": 2848,
+   "stars": 2852,
    "forks": 343,
    "created_at": "2026-12-10T15:21:20Z",
    "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 653.6,
+   "stars_per_day": 651.7,
    "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2150,7 +2101,7 @@
    "forks": 294,
    "created_at": "2026-11-26T17:28:47Z",
    "pushed_at": "2026-12-03T00:24:39Z",
-   "stars_per_day": 134.1,
+   "stars_per_day": 134.0,
    "readme": "https://github.com/sol1560/Captae/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2231,11 +2182,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 2412,
+   "stars": 2419,
    "forks": 197,
    "created_at": "2026-12-11T04:21:45Z",
-   "pushed_at": "2026-12-14T13:21:22Z",
-   "stars_per_day": 632.1,
+   "pushed_at": "2026-12-15T00:21:38Z",
+   "stars_per_day": 630.9,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2315,7 +2266,7 @@
    "forks": 536,
    "created_at": "2026-11-28T02:16:43Z",
    "pushed_at": "2026-12-14T21:43:29Z",
-   "stars_per_day": 135.1,
+   "stars_per_day": 134.9,
    "readme": "https://github.com/lobomfz/VIctory-xmem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2411,7 +2362,7 @@
     "solver"
    ],
    "license": "Apache-2.0",
-   "stars": 2256,
+   "stars": 2257,
    "forks": 239,
    "created_at": "2026-11-27T10:40:59Z",
    "pushed_at": "2026-12-14T13:23:39Z",
@@ -2488,11 +2439,11 @@
     "vphone"
    ],
    "license": "NOASSERTION",
-   "stars": 2196,
+   "stars": 2197,
    "forks": 256,
    "created_at": "2026-12-06T02:37:02Z",
    "pushed_at": "2026-12-14T06:17:55Z",
-   "stars_per_day": 247.1,
+   "stars_per_day": 246.7,
    "readme": "https://github.com/atomsprout/vphone-windows/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2573,7 +2524,7 @@
    "forks": 146,
    "created_at": "2026-12-06T10:15:16Z",
    "pushed_at": "2026-12-14T15:25:26Z",
-   "stars_per_day": 256.1,
+   "stars_per_day": 255.6,
    "readme": "https://github.com/QwinkleTee/fastsh/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2625,7 +2576,7 @@
    "forks": 271,
    "created_at": "2026-11-30T13:16:58Z",
    "pushed_at": "2026-12-10T04:40:58Z",
-   "stars_per_day": 150.2,
+   "stars_per_day": 150.0,
    "readme": "https://github.com/LumineResearch/Lumine2/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2719,7 +2670,7 @@
    "forks": 126,
    "created_at": "2026-11-28T09:44:59Z",
    "pushed_at": "2026-12-14T18:27:43Z",
-   "stars_per_day": 129.2,
+   "stars_per_day": 129.0,
    "readme": "https://github.com/DEEIX-AI/cpui/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -2782,8 +2733,8 @@
    "stars": 2094,
    "forks": 251,
    "created_at": "2026-11-25T00:06:55Z",
-   "pushed_at": "2026-12-14T23:40:12Z",
-   "stars_per_day": 104.7,
+   "pushed_at": "2026-12-15T00:00:13Z",
+   "stars_per_day": 104.6,
    "readme": "https://github.com/tyr0nsur/Darner/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2829,6 +2780,123 @@
     "kinds": []
    },
    "flags": []
+  },
+  {
+   "id": "sfumato-ai/tela",
+   "url": "https://github.com/sfumato-ai/tela",
+   "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+   "language": "C++",
+   "topics": [],
+   "license": "NOASSERTION",
+   "stars": 2058,
+   "forks": 240,
+   "created_at": "2026-11-29T20:33:26Z",
+   "pushed_at": "2026-12-15T00:16:46Z",
+   "stars_per_day": 135.8,
+   "readme": "https://github.com/sfumato-ai/tela/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "required",
+     "evidence": [
+      {
+       "quote": "Commercial & Enterprise Licensing ( BUSL-1.1 ): Free for personal, academic, evaluation, and commercial use under $1M in revenue/funding. Using tela in production at = $1M , offering a hosted inferenc",
+       "line": 36,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L36"
+      },
+      {
+       "quote": "Requires CUDA Toolkit 12.8+, CMake 3.28+, Ninja, and g++-13 / g++-15 on Linux or MSVC 2022 on Windows:",
+       "line": 676,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L676"
+      }
+     ],
+     "vendors": [
+      "nvidia",
+      "apple"
+     ]
+    },
+    "vram_gb_min": {
+     "value": 1.0,
+     "evidence": [
+      {
+       "quote": "- Native Ideogram 4.6 dev (T2I & multi-ref image editing): Text-to-image, crisp typography, and zero-mask photo editing with --snapback (locks untouched background pixels exact to your input photo). R",
+       "line": 60,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L60"
+      },
+      {
+       "quote": "- Native 2D/3D upscaling ( --upscaler ): Built-in RelayVSR ( 2.81–3.07 s for 73f 1472×2624 , 2.87× faster than ComfyUI , 0.88 s 2D) and SeedVR2 ( 3B INT8-ConvRot + 7B Sharp with default on-the-fly Con",
+       "line": 61,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L61"
+      }
+     ]
+    },
+    "ram_gb_min": {
+     "value": 3.0,
+     "evidence": [
+      {
+       "quote": "- 3 GB VRAM and 8 GiB Host RAM scaling: Roofline VRAM streaming and sharded NVMe O DIRECT spillover run the full 54B stack under 2.82 GiB VRAM and 3.57 GiB host RAM with zero swap. Includes flat-VRAM ",
+       "line": 63,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L63"
+      },
+      {
+       "quote": "The hero chart above compares tela against ComfyUI 0.45 in identical dense mode with --spark off on an idle RTX 4090 at 400 W. Below are apples-to-apples benchmarks for Ideogram 4.6 dev , Native 2D/3D",
+       "line": 71,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L71"
+      }
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Windows (x86 64, PowerShell)",
+       "line": 29,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L29"
+      },
+      {
+       "quote": "Linux (x86 64)",
+       "line": 24,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L24"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "TELA_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "API Key Authentication ( --api-key )",
+       "line": 776,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L776"
+      },
+      {
+       "quote": "tela serve is unauthenticated on 127.0.0.1 by default. Gate all /v1/ , /free , and /render routes with --api-key , --api-key-file , or TELA API KEY ( /health , /livez , /readyz , and /metrics remain o",
+       "line": 778,
+       "source": "https://github.com/sfumato-ai/tela/blob/main/README.md#L778"
+      }
+     ]
+    },
+    "install": [
+     "curl -fsSL https://raw.githubusercontent.com/sfumato-ai/tela/main/install.sh | sh",
+     "curl -s -X POST http://127.0.0.1:8765/v1/images/generations \\",
+     "curl -s \"http://127.0.0.1:8765/v1/videos/$JOB_ID/content\" -o out.mp4",
+     "curl -s http://127.0.0.1:8765/v1/models -H \"Authorization: Bearer s3cret\"   # or -H \"x-api-key: s3cret\""
+    ],
+    "kinds": [
+     "agent_skill",
+     "cli",
+     "library",
+     "model"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
   }
  ]
 }
