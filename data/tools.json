@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-15T00:55:58+00:00",
+ "generated_at": "2026-12-15T01:06:54+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -699,7 +699,7 @@
    "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
    "version": "0.25.0",
    "license": "MIT",
-   "stars": 20852,
+   "stars": 20854,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
    "readme": "https://github.com/apify/apify-mcp-server/blob/master/README.md",
    "call": [
@@ -2429,350 +2429,6 @@
    "frontmatter_lines": 6
   },
   {
-   "id": "skill:morluto/rea/.agents/skills/rea-analysis-optimization",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "rea-analysis-optimization",
-   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization",
-   "repository": "https://github.com/morluto/rea",
-   "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 499560,
-   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-analysis-optimization"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:morluto/rea/.agents/skills/rea-artifact-format",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "rea-artifact-format",
-   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format",
-   "repository": "https://github.com/morluto/rea",
-   "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 499560,
-   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-artifact-format"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:morluto/rea/.agents/skills/rea-bug-fix",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "rea-bug-fix",
-   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-bug-fix",
-   "repository": "https://github.com/morluto/rea",
-   "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 499560,
-   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-bug-fix"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:morluto/rea/.agents/skills/rea-changelog-update",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "rea-changelog-update",
-   "url": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-changelog-update",
-   "repository": "https://github.com/morluto/rea",
-   "description": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 499560,
-   "source": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/morluto/rea/tree/main/.agents/skills/rea-changelog-update"
-   },
-   "compatibility": null,
-   "uses": [
-    "node",
-    "bash"
-   ],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "npm run release:notes -- inventory \\",
-     "npm run release:notes -- record \\",
-     "npm run release:notes -- check \\",
-     "npm run release:notes -- render \\"
-    ],
-    "kinds": [
-     "model"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:DietrichGebert/ponytail/benchmarks/arms",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "caveman",
-   "url": "https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/arms",
-   "repository": "https://github.com/DietrichGebert/ponytail",
-   "description": ">",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 213181,
-   "source": "https://github.com/DietrichGebert/ponytail/blob/main/benchmarks/arms/caveman-SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/benchmarks/arms"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": [],
-   "frontmatter_lines": 10
-  },
-  {
    "id": "skill:DietrichGebert/ponytail/skills/ponytail-audit",
    "type": "skill",
    "listed_as": "fresh",
@@ -2782,7 +2438,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 213181,
+   "stars": 213185,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2852,7 +2508,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 213181,
+   "stars": 213185,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2918,7 +2574,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 213181,
+   "stars": 213185,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2975,6 +2631,86 @@
    "frontmatter_lines": 8
   },
   {
+   "id": "skill:DietrichGebert/ponytail/skills/ponytail-help",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "ponytail-help",
+   "url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help",
+   "repository": "https://github.com/DietrichGebert/ponytail",
+   "description": ">",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 213185,
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Config file ( ~/.config/ponytail/config.json , Windows: %APPDATA%\\ponytail\\config.json ):",
+       "line": 59,
+       "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md#L59"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli",
+     "library"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 7
+  },
+  {
    "id": "skill:garrytan/gstack",
    "type": "skill",
    "listed_as": "fresh",
@@ -2984,7 +2720,7 @@
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 144044,
+   "stars": 144045,
    "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3071,7 +2807,7 @@
    "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 144044,
+   "stars": 144045,
    "source": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3141,7 +2877,7 @@
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 144044,
+   "stars": 144045,
    "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3234,20 +2970,20 @@
    "frontmatter_lines": 16
   },
   {
-   "id": "skill:garrytan/gstack/benchmark",
+   "id": "skill:garrytan/gstack/browse",
    "type": "skill",
    "listed_as": "fresh",
-   "name": "benchmark",
-   "url": "https://github.com/garrytan/gstack/tree/main/benchmark",
+   "name": "browse",
+   "url": "https://github.com/garrytan/gstack/tree/main/browse",
    "repository": "https://github.com/garrytan/gstack",
-   "description": "Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)",
+   "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 144044,
-   "source": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md",
+   "stars": 144045,
+   "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/garrytan/gstack/tree/main/benchmark"
+    "folder": "https://github.com/garrytan/gstack/tree/main/browse"
    },
    "compatibility": null,
    "uses": [
@@ -3288,14 +3024,26 @@
     },
     "os": {
      "mentioned": [
-      "macos"
+      "linux",
+      "macos",
+      "windows"
      ],
      "only": [],
      "evidence": [
       {
+       "quote": "tab of your own and look. Without Aside (Linux, Windows, or the app closed) the",
+       "line": 65,
+       "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md#L65"
+      },
+      {
        "quote": "1. NEEDS ASIDE: Darwin (trust it; don't re-probe): say once: \"Download Aside (macOS 15+) at aside.com; open, sign in, re-run.\" Off macOS, do not pitch it. NEVER run an installer, brew formula, or down",
-       "line": 86,
-       "source": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md#L86"
+       "line": 94,
+       "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md#L94"
+      },
+      {
+       "quote": "tab of your own and look. Without Aside (Linux, Windows, or the app closed) the",
+       "line": 65,
+       "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md#L65"
       }
      ]
     },
@@ -3306,11 +3054,12 @@
     },
     "install": [],
     "kinds": [
-     "agent_skill"
+     "agent_skill",
+     "cli"
     ]
    },
    "flags": [],
-   "frontmatter_lines": 17
+   "frontmatter_lines": 16
   },
   {
    "id": "skill:Leonxlnx/taste-skill/skills/taste-skill",
@@ -3485,100 +3234,6 @@
    },
    "flags": [],
    "frontmatter_lines": 0
-  },
-  {
-   "id": "skill:thedotmack/claude-mem/.claude/skills/community-sweep",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "community-sweep",
-   "url": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep",
-   "repository": "https://github.com/thedotmack/claude-mem",
-   "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai hosted-s",
-   "license": "Apache-2.0",
-   "license_note": null,
-   "stars": 122928,
-   "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/thedotmack/claude-mem/tree/main/.claude/skills/community-sweep"
-   },
-   "compatibility": null,
-   "uses": [
-    "node",
-    "bash"
-   ],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "… L. Poll CI no faster than every 60 seconds, batch fields into one --json call, and on a rate-limit error wait for the reset ( gh api rate limit ) instead of retrying.",
-       "line": 329,
-       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L329"
-      }
-     ]
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Onboarding is the path a new user takes from npx claude-mem install to a started trial: the installer, provider choice, sign-in, the browser setup page, checkout, and the code that opens the browser. ",
-       "line": 156,
-       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L156"
-      },
-      {
-       "quote": "Install with bun install , one per worktree. On macOS, Bun copies packages from its global cache as copy-on-write clones, so a worktree's node modules takes about 60 MB of real disk instead of about 1",
-       "line": 181,
-       "source": "https://github.com/thedotmack/claude-mem/blob/main/.claude/skills/community-sweep/SKILL.md#L181"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "bun install && npm run build"
-    ],
-    "kinds": [
-     "cli",
-     "library"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 5
   },
   {
    "id": "skill:thedotmack/claude-mem/claude-mem-cursor/skills/agent-cost-report",
@@ -3804,6 +3459,74 @@
    "frontmatter_lines": 6
   },
   {
+   "id": "skill:thedotmack/claude-mem/claude-mem-cursor/skills/mem-search",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "mem-search",
+   "url": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/mem-search",
+   "repository": "https://github.com/thedotmack/claude-mem",
+   "description": ">-",
+   "license": "Apache-2.0",
+   "license_note": null,
+   "stars": 122928,
+   "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/mem-search/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/thedotmack/claude-mem/tree/main/claude-mem-cursor/skills/mem-search"
+   },
+   "compatibility": null,
+   "uses": [
+    "node"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 6
+  },
+  {
    "id": "skill:paperclipai/paperclip/skills/agentmail",
    "type": "skill",
    "listed_as": "fresh",
@@ -3813,7 +3536,7 @@
    "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
    "license": "MIT",
    "license_note": null,
-   "stars": 121927,
+   "stars": 121929,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3881,7 +3604,7 @@
    "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
    "license": "MIT",
    "license_note": null,
-   "stars": 121927,
+   "stars": 121929,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3956,7 +3679,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 121927,
+   "stars": 121929,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4078,7 +3801,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 121927,
+   "stars": 121929,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4144,7 +3867,7 @@
    "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and ",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 110343,
+   "stars": 110347,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4221,7 +3944,7 @@
    "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid and trace repository evidence for code-backed diagr",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 110343,
+   "stars": 110347,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4283,154 +4006,6 @@
    "frontmatter_lines": 9
   },
   {
-   "id": "skill:tt-a1i/archify/.agents/skills/archify-review",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "archify-review",
-   "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review",
-   "repository": "https://github.com/tt-a1i/archify",
-   "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
-   "license": "Apache-2.0",
-   "license_note": null,
-   "stars": 110343,
-   "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-review/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-review"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": [],
-   "frontmatter_lines": 7
-  },
-  {
-   "id": "skill:tt-a1i/archify/.agents/skills/archify-tuning",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "archify-tuning",
-   "url": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-tuning",
-   "repository": "https://github.com/tt-a1i/archify",
-   "description": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or evaluating changes to layout, routing, diagnostics, authoring instructions and acceptance rules against actual diagrams and agent traces.",
-   "license": "Apache-2.0",
-   "license_note": null,
-   "stars": 110343,
-   "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/tt-a1i/archify/tree/main/.agents/skills/archify-tuning"
-   },
-   "compatibility": null,
-   "uses": [
-    "node"
-   ],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {
-     "node_min": {
-      "value": 22,
-      "evidence": [
-       {
-        "quote": "- Tools : Node 22.13 or later and Chrome or Chromium for shots.mjs ( ARCHIFY CHROME overrides discovery). The collector accepts Devin CLI history or a normalized trace export from another agent. It do",
-        "line": 43,
-        "source": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md#L43"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "cli",
-     "model"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 7
-  },
-  {
    "id": "skill:Egonex-AI/Understand-Anything/understand-anything-plugin/skills/understand-chat",
    "type": "skill",
    "listed_as": "fresh",
@@ -4440,7 +4015,7 @@
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 96418,
+   "stars": 96419,
    "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4509,7 +4084,7 @@
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 96418,
+   "stars": 96419,
    "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4582,7 +4157,7 @@
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "license": "MIT",
    "license_note": null,
-   "stars": 96418,
+   "stars": 96419,
    "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4651,7 +4226,7 @@
    "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
    "license": "MIT",
    "license_note": null,
-   "stars": 96418,
+   "stars": 96419,
    "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
