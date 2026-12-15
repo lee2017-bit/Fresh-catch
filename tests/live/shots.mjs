@@ -23,7 +23,9 @@ await desk.screenshot({ path: `${OUT}/2-verdicts.png` });
 
 const card = desk.locator("#repo-list li.catch").filter({ hasText: "Won't fit" }).filter({ has: desk.locator(".tag", { hasText: "GB+" }) }).first();
 await card.locator("details summary").click();
-await card.screenshot({ path: `${OUT}/3-readme-evidence.png` });
+await card.scrollIntoViewIfNeeded();
+const box = await card.boundingBox();
+await desk.screenshot({ path: `${OUT}/3-readme-evidence.png`, clip: { x: box.x - 24, y: box.y - 28, width: box.width + 48, height: box.height + 52 } });
 
 await desk.locator("#agents").screenshot({ path: `${OUT}/4-for-agents.png` });
 await desk.evaluate(() => window.scrollTo(0, document.querySelector("#assistant").offsetTop - 16));
