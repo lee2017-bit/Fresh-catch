@@ -1,0 +1,28 @@
+# Takes screenshots of the live site for the contest submission. Runs only by hand.
+name: Screenshots
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install a headless browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Take screenshots
+        run: mkdir -p /tmp/shots && PW_DIR=/tmp/pw node tests/live/shots.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/" /tmp/shots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-screenshots
+          path: /tmp/shots
+          retention-days: 14
+      - name: Print screenshots (base64)
+        run: for f in /tmp/shots/*.png; do echo "SHOT-BEGIN $(basename $f)"; base64 -w0 "$f"; echo; echo "SHOT-END"; done
