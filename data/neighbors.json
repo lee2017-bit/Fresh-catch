@@ -1,13 +1,25 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-15T15:29:09Z",
+ "generated_at": "2026-12-16T09:31:54Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 139,
- "checked": 142,
- "passed": 127,
+ "listed_on_organizers_list": 166,
+ "checked": 172,
+ "passed": 152,
  "items": [
+  {
+   "name": "AccessRelay",
+   "network_url": "https://coordinator-peach.vercel.app/accessrelay_planner",
+   "site": "https://coordinator-peach.vercel.app/",
+   "description": "Plans outings for wheelchair users. By default it researches real venues: it reads each venue's public accessibility pages in the visitor's browser and shows, per requirement, Meets, Conflicts or Needs confirmation with the source and date…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
   {
    "name": "AdditiveAtlas",
    "network_url": "https://taffy92.github.io/additive-atlas/additive_atlas",
@@ -85,6 +97,18 @@
    "network_url": "https://ahmed-za55.github.io/agentguard/agentguard",
    "site": "https://ahmed-za55.github.io/agentguard/",
    "description": "Browser-based security auditor, multi-hop supply-chain crawler, OWASP/MITRE ATLAS threat mapper, WebCrypto ECDSA P-256 attestation verifier, 140-char consent X-Ray, and active red-team firewall for Open Agentic Websites (MVP Profile 0.3; z…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "AgenticMesh",
+   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+   "site": "https://zoupeng-ai.github.io/agentic-mesh/",
+   "description": "Interconnected 3-site software release readiness network ( release coordinator delegating to published sibling peers license auditor for SPDX copyleft checks and security advisory for CVE/typosquat triage) plus a reusable Open Agentic Web …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -273,6 +297,42 @@
    }
   },
   {
+   "name": "CareAccess Directory",
+   "network_url": "https://careaccess-directory.vercel.app/careaccess_directory",
+   "site": "https://careaccess-directory.vercel.app/",
+   "description": "Independent accessible daycare, respite, and lift-equipped transit directory (MVP Profile 0.3): filters services by accessibility and signs simulated visit intents in its own top-level window using Web Crypto ECDSA P-256 + IndexedDB optimi…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "CareBenefits Oracle",
+   "network_url": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+   "site": "https://carebenefits-oracle.vercel.app/",
+   "description": "Independent 2026 U.S. public .gov elder-care rules oracle (PACE, NY Medicaid HCBS/MLTC, LIHEAP/NY HEAP, VA Aid & Attendance with transparent rate-expiry guard, OAA Title III-E): runs deterministic eligibility checks and synthetic PACE coun…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "CareRelay Desk",
+   "network_url": "https://carerelay-desk.vercel.app/carerelay_desk",
+   "site": "https://carerelay-desk.vercel.app/",
+   "description": "Privacy-first elder-care benefits screening workbench and 3-origin Open Agentic Web federation (MVP Profile 0.3, zero-key deterministic 2026 .gov rules + optional visitor BYOK): keeps household records strictly in browser memory, ships the…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Cek Izin Pindar",
    "network_url": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
    "site": "https://cek-izin-pindar.vercel.app/",
@@ -402,6 +462,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "ContractLens",
+   "network_url": "https://zoupeng-ai.github.io/contractlens/contractlens",
+   "site": "https://zoupeng-ai.github.io/contractlens/",
+   "description": "100% browser-local bilingual (EN/ZH) freelance contract, NDA, SOW & SaaS ToS red-flag auditor (MVP Profile 0.3): runs 18 deterministic clause rules offline (uncapped indemnity, background-IP grabs, pay-when-paid/Net-90, perpetual AI-traini…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -549,6 +621,30 @@
    }
   },
   {
+   "name": "FixWorks",
+   "network_url": "https://fixworks.onrender.com/fixworks_network",
+   "site": "https://fixworks.onrender.com/",
+   "description": "Fictional appliance workshop with a public catalog of supported models, labor estimates, and collection costs. Its browser agent reads the catalog and shares it with the RepairLink partner sites through a read-only action bridge. No real a…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "FlightRights",
+   "network_url": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "site": "https://zoupeng-ai.github.io/flightrights/",
+   "description": "100% browser-local bilingual (EN/ZH) holiday and everyday air-travel compensation advisor (MVP Profile 0.3): deterministically evaluates passenger rights across EU EC 261/2004 (€250–€600), UK261 (£220–£520), US DOT 14 CFR Parts 260 & 250 (…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "FlightRights Desk",
    "network_url": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
    "site": "https://flightrights-desk.bedir-ai.workers.dev/",
@@ -601,6 +697,18 @@
    "network_url": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
    "site": "https://gridshift-desk-262249810904.us-central1.run.app/",
    "description": "Carbon-aware AI compute & FinOps planner running a 4-agent Neuro SAN network in the browser (zero-key live mode + BYOK): keeps internal project codes, cost centers, and budget caps strictly inside deny-by-default sly data, calls CarbonPuls…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Guild Street",
+   "network_url": "https://guildstreet.site/guild_desk",
+   "site": "https://guildstreet.site/",
+   "description": "Type one sentence of work: Guild Street asks each freelancer's own site, whose agent answers by its owner's rules, then code builds the teams and Tally House settles price and terms from your private cap and the team's sealed terms. No age…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -765,6 +873,18 @@
    }
   },
   {
+   "name": "license auditor",
+   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
+   "site": "https://zoupeng-ai.github.io/",
+   "description": "Peer open agentic network that audits dependency SPDX licenses for MIT/Apache-2.0 compatibility, copyleft obligations, and attribution hygiene.",
+   "description_from": "the site's own network",
+   "found_via": "links_json:zoupeng-ai.github.io",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "LicenseLedger",
    "network_url": "https://kevin9327.github.io/license-ledger/license_ledger",
    "site": "https://kevin9327.github.io/license-ledger/",
@@ -801,6 +921,18 @@
    }
   },
   {
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "network_url": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "site": "https://uselookbook.com/open-agentic/",
+   "description": "AI portrait & 4-layer headshot studio running a grounded 2-agent Neuro SAN network ( lookbook concierge + brief director ) in the browser with a zero-key interactive workbench, exact USD/credit pack quoting, browser-local private notes, an…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Lot Trace Chain — Ridgeline Enclosures",
    "network_url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
    "site": "https://ridgeline-enclosures.pages.dev/",
@@ -810,6 +942,30 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Lotus Family Clinic",
+   "network_url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+   "site": "https://d3o16d19ewibyc.cloudfront.net/",
+   "description": "Fictional family clinic with sample data: asks doctors, fees, hours and free appointment times, and books only after a confirmation card. Asks Lotus Pharmacy for medicine prices and stock after a consent card, and Conveyor Courier for deli…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Lotus Pharmacy",
+   "network_url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+   "site": "https://djwthd98lrnlp.cloudfront.net/",
+   "description": "Fictional pharmacy with sample data: checks medicine prices and stock, and reserves for pickup only after a confirmation card. Asks Lotus Family Clinic for free doctor times after a consent card, and Conveyor Courier for delivery areas and…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -897,6 +1053,18 @@
    }
   },
   {
+   "name": "Off-Grid Planner",
+   "network_url": "https://offgrid.mddatatools.com/offgrid_planner",
+   "site": "https://offgrid.mddatatools.com/",
+   "description": "How many days a camper van, boat or off-grid cabin battery lasts with its solar and charging, worked out day by day in plain tested code on the page; the assistant fills the page in from what you write, in any language, and every change ha…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "One Notice",
    "network_url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
    "site": "https://one-notice.sweet-mode-34ca.workers.dev/",
@@ -906,6 +1074,30 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "OPC Fleet Studio",
+   "network_url": "https://fleet.whyiyhw.com/opc_fleet_console",
+   "site": "https://fleet.whyiyhw.com/",
+   "description": "Staff a one-person company with other people's agent websites at runtime: interviews candidates with contractor-probe (static + live ActionBridgeClient check), caps each contractor at 3 calls/visit, and unlocks dispatch only after direct c…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 3
+   }
+  },
+  {
+   "name": "OPC Review Desk",
+   "network_url": "https://review.whyiyhw.com/review_desk",
+   "site": "https://review.whyiyhw.com/",
+   "description": "Deterministic release-card reviewer peer ( opc-release-review/1 ): code rules ( policy.js 2026-12-15.7 R1–R6 + normalized card sha256 ) hold the pass/send-back gate while the LLM agent turns findings into direct card edits. Callable by any…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -957,6 +1149,18 @@
    }
   },
   {
+   "name": "Out of How Many?",
+   "network_url": "https://outofhowmany.pages.dev/trial_desk",
+   "site": "https://outofhowmany.pages.dev/",
+   "description": "Bring the best result from a search (a trading backtest, a set of prompts or models) and it counts the tries behind it. For scores it checks how high luck alone would go; for trading picks it runs the full exam on the aligned returns and c…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Overlap",
    "network_url": "https://overlap-ana.vercel.app/overlap_pass",
    "site": "https://overlap-ana.vercel.app/",
@@ -969,10 +1173,34 @@
    }
   },
   {
+   "name": "PAF Desk",
+   "network_url": "https://pafdesk.delvir.co/paf_desk",
+   "site": "https://pafdesk.delvir.co/",
+   "description": "Helps a small H-1B employer build the LCA public access file (20 CFR 655.760): what goes in it, the deadlines (ready one working day after filing, notice window, keep-until date) and a printable file index, all in the browser with nothing …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "PantryGuard Desk",
    "network_url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
    "site": "https://taffy92.github.io/pantryguard-desk/",
    "description": "Privacy-first 2-agent food allergen, EFSA/FDA caution additive, and live U.S. FDA food recall desk (MVP Profile 0.3, zero-key live workbench + optional BYOK): queries Open Food Facts API v2 and openFDA directly in the browser, keeps househ…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "PartsLoop",
+   "network_url": "https://partsloop.onrender.com/partsloop_network",
+   "site": "https://partsloop.onrender.com/",
+   "description": "Fictional appliance parts supplier with model compatibility, sample stock, and prices for new and refurbished parts. Its browser agent reads the catalog and shares it with the RepairLink partner sites through a read-only action bridge. No …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1161,6 +1389,30 @@
    }
   },
   {
+   "name": "RepairLink",
+   "network_url": "https://repairlink-o1j7.onrender.com/repairlink_network",
+   "site": "https://repairlink-o1j7.onrender.com/",
+   "description": "Compares appliance repair estimates by asking FixWorks for labor and transport costs and PartsLoop for compatible new or refurbished parts after visitor consent. Browser-run agents use the visitor's selected model and key; a separate guide…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Replication Desk",
+   "network_url": "https://replication-desk.pages.dev/replication_desk",
+   "site": "https://replication-desk.pages.dev/",
+   "description": "Checks the numbers a research paper reports before you trust them: recomputes APA-style t, F, r, χ² and z p-values from their statistics (allowing for rounding, flagging decision errors), runs GRIM on means, detects AUCs inflated by R pROC…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "RERA Saathi",
    "network_url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
    "site": "https://vipulgote1999.github.io/rera-saathi/",
@@ -1263,6 +1515,18 @@
    "description": "Gets tonight's surplus food from local shops to food banks, shelters and community fridges, with no platform in the middle. Each shop keeps its own site, agent and public surplus feed. The coordinator asks each shop's agent after a consent…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "security advisory",
+   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
+   "site": "https://zoupeng-ai.github.io/",
+   "description": "Peer open agentic network that triages dependency CVEs, CVSS severity scores, and typosquatting supply-chain advisories.",
+   "description_from": "the site's own network",
+   "found_via": "links_json:zoupeng-ai.github.io",
    "check": {
     "passed": true,
     "warnings": 0
@@ -1377,10 +1641,34 @@
    }
   },
   {
+   "name": "Strategy shelf (demo)",
+   "network_url": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "site": "https://strategy-shelf.pages.dev/",
+   "description": "Demo shelf that gives a trading strategy the Best label. Before the label stays, its assistant asks Out of How Many?, on another origin, to check the numbers behind it, after the visitor agrees on a consent card; a panel lists the seven fi…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Svitlo Planner",
    "network_url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
    "site": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
    "description": "Helps households get through Ukraine's scheduled power outages: whether a home battery lasts each outage, what to keep on, and when to run the kettle or washing machine. Paste a DTEK outage post and it finds your group; it learns your real…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Tally House (Guild Street arbiter)",
+   "network_url": "https://arbiter.guildstreet.site/guild_arbiter",
+   "site": "https://arbiter.guildstreet.site/",
+   "description": "A public arbiter any site can call: a buyer's private cap and sellers' sealed terms meet only here, and code, not a model, settles halfway between what the budget needs and what the sellers allow, in public 2.5% steps, returning a signed t…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1513,6 +1801,18 @@
    "network_url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
    "site": "https://linhnguyen-gt.github.io/voiceloom/",
    "description": "Voice-first accessibility studio and Open Agentic Web voice-readiness auditor: adapts page layout for motor, high-contrast AAA, and calm-focus needs, runs single-switch scanning, simplifies dense replies for speech, and guards browser-loca…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Wage Floor",
+   "network_url": "https://wagefloor.delvir.co/wage_floor",
+   "site": "https://wagefloor.delvir.co/",
+   "description": "Finds the U.S. prevailing wage for an H-1B job: pick a job and a county, see the four Department of Labor pay levels for July 2026 to June 2027, with the source table and dates, and check whether a pay offer is high enough. The look-ups ar…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
