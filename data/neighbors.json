@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-16T09:31:54Z",
+ "generated_at": "2026-12-17T01:49:51Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
  "listed_on_organizers_list": 166,
  "checked": 172,
- "passed": 152,
+ "passed": 151,
  "items": [
   {
    "name": "AccessRelay",
@@ -657,6 +657,18 @@
    }
   },
   {
+   "name": "FloodVeya Open Agentic Desk",
+   "network_url": "https://floodveya-agentic-desk.vercel.app/floodveya",
+   "site": "https://floodveya-agentic-desk.vercel.app/",
+   "description": "Read-only synthetic disaster-exercise intelligence: browser-executed agent network with four grounded public actions, deterministic route comparisons and consent-gated evidence review on a separate origin. Visitor-owned model key required.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Forge Arena",
    "network_url": "https://arena.timeprooflabs.com/agentic/forge_arena",
    "site": "https://arena.timeprooflabs.com/agentic/",
@@ -753,18 +765,6 @@
    }
   },
   {
-   "name": "HydroGrid Open Agentic Desk",
-   "network_url": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
-   "site": "https://hydrogrid-agentic-desk.vercel.app/",
-   "description": "Read-only synthetic disaster-exercise intelligence: browser-executed agent network with four grounded public actions, deterministic route comparisons and consent-gated evidence review on a separate origin. Visitor-owned model key required.",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "Invoice Desk",
    "network_url": "https://foxapis.com/agentic-caller/invoice_desk",
    "site": "https://foxapis.com/agentic-caller/",
@@ -810,18 +810,6 @@
    "check": {
     "passed": true,
     "warnings": 1
-   }
-  },
-  {
-   "name": "KeyCheck",
-   "network_url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
-   "site": "https://aidless.github.io/open-agentic-web-keycheck/",
-   "description": "Agentified rental listings for a fictional town: compares homes by pets, step-free access and availability, works out move-in costs in site code (rent + deposit + agency fee) through a specialist budget agent, shortlists on the page, and r…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
    }
   },
   {
