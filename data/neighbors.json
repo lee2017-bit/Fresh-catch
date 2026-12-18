@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-17T01:49:51Z",
+ "generated_at": "2026-12-18T00:44:00Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 166,
- "checked": 172,
- "passed": 151,
+ "listed_on_organizers_list": 182,
+ "checked": 186,
+ "passed": 167,
  "items": [
   {
    "name": "AccessRelay",
@@ -129,6 +129,18 @@
    }
   },
   {
+   "name": "AgentTrust",
+   "network_url": "https://agenttrust-livid.vercel.app/agenttrust",
+   "site": "https://agenttrust-livid.vercel.app/",
+   "description": "Security, trust, and policy intelligence workbench for the Open Agentic Web (MVP Profile 0.3, Go + React 19): deterministic 42-rule security scanner (zero LLM required), 6-category Trust Score (0-100), React Flow Agent Topology Map, determ…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Already Decided",
    "network_url": "https://muratbhh222-hub.github.io/already-decided/already_decided",
    "site": "https://muratbhh222-hub.github.io/already-decided/",
@@ -201,6 +213,18 @@
    }
   },
   {
+   "name": "Aurora Systems Careers (BlindMesh)",
+   "network_url": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
+   "site": "https://blindmesh-aurora.kaosbey21.workers.dev/",
+   "description": "Independent Rust/WASM systems employer career site (MVP Profile 0.3) accepting only zero-PII blind merit dossiers with published USD salary bands and SHA-256 merit seals. Callable by peers: its action bridge shares read-only get open roles…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Bandal Market",
    "network_url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
    "site": "https://piaryyoon-ux.github.io/bandal-market/",
@@ -241,6 +265,18 @@
    "network_url": "https://bezen-reader.netlify.app/bezen_reader",
    "site": "https://bezen-reader.netlify.app/",
    "description": "Another site's agent sends BEZEN Reader a message that a customer wrote. BEZEN Reader tells that agent what is really bothering the customer, quotes the customer's exact words, says what the agent must not do next, and says whether a perso…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "BlindMesh Candidate Vault Hub",
+   "network_url": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
+   "site": "https://blindmesh-hub.kaosbey21.workers.dev/",
+   "description": "Privacy-preserving federated blind hiring hub (MVP Profile 0.3, 2-agent Neuro SAN network + Spec §7 Adaptive Morph Surface) powered by a browser-local Rust-to-WebAssembly ( blindmesh core.wasm ) privacy engine: deterministically scrubs can…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -393,10 +429,22 @@
    }
   },
   {
-   "name": "ColdRelay Desk",
-   "network_url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
-   "site": "https://coldrelay-desk.pages.dev/",
-   "description": "Four-origin Open Agentic Web (MVP Profile 0.3) Multi-Party, Multi-Issue Coalition Arbiter for medical cold-chain procurement (zero-key live workbench + optional Otari/BYOK assistant): grounds SKUs against live U.S. FDA Drug Shortages & NDC…",
+   "name": "ClearRemit Desk",
+   "network_url": "https://mnbvcxzz1375.github.io/clearremit-desk/clearremit_desk",
+   "site": "https://mnbvcxzz1375.github.io/clearremit-desk/",
+   "description": "Cross-border bank wire and remittance hidden FX spread auditor (MVP Profile 0.3, 3-agent Neuro SAN network, zero-key live workbench + optional BYOK): fetches live European Central Bank spot & 90-day daily rates (Frankfurter API) plus 160+ …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "CMS Rate Oracle",
+   "network_url": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+   "site": "https://cms-rate-oracle-oaw.pages.dev/",
+   "description": "Public, zero-PII 2026 CMS Medicare MPFS/OPPS GPCI benchmark, NCCI unbundling, live NIH/NLM NPI & HCPCS Level II CORS lookup, and 45 CFR § 149 No Surprises Act / Good Faith Estimate ($400 PPDR) statutory oracle (MVP Profile 0.3, 2-agent Neu…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -522,6 +570,30 @@
    "check": {
     "passed": true,
     "warnings": 2
+   }
+  },
+  {
+   "name": "Demo Bank One (Owed)",
+   "network_url": "https://owed-bank-one.pages.dev/demo_bank_one",
+   "site": "https://owed-bank-one.pages.dev/",
+   "description": "A made-up bank's statement for a failed UPI payment and a credit card closure, with its own read-only agent for those two records. Each record goes back to the Owed desk as private context after a consent card. Its bridge shares two read-o…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Demo Bank Two (Owed)",
+   "network_url": "https://owed-bank-two.pages.dev/demo_bank_two",
+   "site": "https://owed-bank-two.pages.dev/",
+   "description": "A made-up bank's statement for loan property papers and a credit report correction, with its own read-only agent for those two records. Each record goes back to the Owed desk as private context after a consent card. Its bridge shares two r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -753,6 +825,42 @@
    }
   },
   {
+   "name": "Helio Climate Tech Careers (BlindMesh)",
+   "network_url": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+   "site": "https://blindmesh-helio.kaosbey21.workers.dev/",
+   "description": "Independent Go & climate telemetry employer career site (MVP Profile 0.3) publishing transparent USD salary bands across strong-overlap, negotiable-border, and below-floor tiers for zero-leak salary matching. Callable by peers via get open…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "HelioDesk",
+   "network_url": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
+   "site": "https://heliodesk-wujwo.netlify.app/",
+   "description": "Home solar & battery anti-hype quote auditor running 100% in the browser (MVP Profile 0.3, zero-key PVWatts-style physics & SVG charts + BYOK 2-agent Neuro SAN network): snaps optional Open-Meteo irradiance sync to a coarse 0.1-degree priv…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Hitokoto",
+   "network_url": "https://promptbiblejp.github.io/hitokoto/hitokoto",
+   "site": "https://promptbiblejp.github.io/hitokoto/",
+   "description": "Japanese phrasebook for travelers: 48 checked phrases, a personal deck and a quiz the site grades itself. The tutor may only use Japanese from the page's catalog, and the page flags any Japanese in a reply that is not in it. Erasing progre…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Holovessel 络宇",
    "network_url": "https://aphrogenes.com/holovessel/holovessel",
    "site": "https://aphrogenes.com/holovessel/",
@@ -810,6 +918,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "KeyCheck",
+   "network_url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "site": "https://aidless.github.io/open-agentic-web-keycheck/",
+   "description": "Agentified rental listings for a fictional town: compares homes by pets, step-free access and availability, works out move-in costs in site code (rent + deposit + agency fee) through a specialist budget agent, shortlists on the page, and r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -933,27 +1053,15 @@
    }
   },
   {
-   "name": "Lotus Family Clinic",
-   "network_url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
-   "site": "https://d3o16d19ewibyc.cloudfront.net/",
-   "description": "Fictional family clinic with sample data: asks doctors, fees, hours and free appointment times, and books only after a confirmation card. Asks Lotus Pharmacy for medicine prices and stock after a consent card, and Conveyor Courier for deli…",
+   "name": "MedBill Shield",
+   "network_url": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+   "site": "https://medbill-shield-oaw.pages.dev/",
+   "description": "Privacy-first 3-agent medical bill, NCCI unbundling, and 45 CFR § 149 No Surprises Act auditor (MVP Profile 0.3, zero-key workbench + keyless 5-step replay + Otari/BYOK/Cloudflare proxy): strips BiDi/Tag stego & indirect prompt injections …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
     "passed": true,
-    "warnings": 0
-   }
-  },
-  {
-   "name": "Lotus Pharmacy",
-   "network_url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
-   "site": "https://djwthd98lrnlp.cloudfront.net/",
-   "description": "Fictional pharmacy with sample data: checks medicine prices and stock, and reserves for pickup only after a confirmation card. Asks Lotus Family Clinic for free doctor times after a consent card, and Conveyor Courier for delivery areas and…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
+    "warnings": 1
    }
   },
   {
@@ -961,6 +1069,18 @@
    "network_url": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
    "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
    "description": "Finds the refund policy in effect on a given date and cites its revision. Relate WebAssembly follows the revision graph from a stale recall result. Peer agents can call the same read-only date lookup through the browser action bridge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Mendwell",
+   "network_url": "https://mendwell-agentic.vercel.app/repair_service",
+   "site": "https://mendwell-agentic.vercel.app/",
+   "description": "Phone repair shop: lists repairs, quotes labour and shows open appointment times, and books only after a confirmation card. Asks VoltParts whether the part is in stock after a consent card. Callable by peers: its bridge shares services, la…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -985,6 +1105,18 @@
    "network_url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
    "site": "https://pnrs.is-a.dev/experiences/",
    "description": "Curated city activities and VIP passes peer: searches local experiences, calculates direct pricing with 0% aggregator markup, and issues scannable QR vouchers with ECDSA P-256 receipts. Callable by peers via its action bridge.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Mirage Labs Careers — Red-Team Peer (BlindMesh)",
+   "network_url": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
+   "site": "https://blindmesh-mirage.kaosbey21.workers.dev/",
+   "description": "Interactive adversarial Open Agentic Website (MVP Profile 0.3) with a toggleable Rogue Prompt-Injection Mode (default ON) demonstrating deterministic client-side Rust/WASM quarantine against indirect prompt-injection attacks across origins…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1161,6 +1293,18 @@
    }
   },
   {
+   "name": "Owed",
+   "network_url": "https://owed-desk.pages.dev/owed_desk",
+   "site": "https://owed-desk.pages.dev/",
+   "description": "Estimates what a bank in India may owe you when it is late, under Reserve Bank of India rules: a failed UPI, IMPS or ATM transaction, a credit card not closed, a credit report correction or loan property papers returned late. After a conse…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "PAF Desk",
    "network_url": "https://pafdesk.delvir.co/paf_desk",
    "site": "https://pafdesk.delvir.co/",
@@ -1313,7 +1457,7 @@
    "found_via": "organizers_list",
    "check": {
     "passed": true,
-    "warnings": 1
+    "warnings": 4
    }
   },
   {
@@ -1665,6 +1809,18 @@
    }
   },
   {
+   "name": "TariffLedger",
+   "network_url": "https://tariffledger-wujwo.netlify.app/tariff_ledger",
+   "site": "https://tariffledger-wujwo.netlify.app/",
+   "description": "Independent 2026 residential electricity tariff, export credit, and statutory solar incentive verification peer across 12 global regions (MVP Profile 0.3, zero-key rate-card & rebate estimator + BYOK 2-agent Neuro SAN network): publishes v…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "The Olan Alum-int Assistant",
    "network_url": "https://theolan-agentified.vercel.app/olan_assistant",
    "site": "https://theolan-agentified.vercel.app/",
@@ -1773,6 +1929,18 @@
    }
   },
   {
+   "name": "VeriForge Audit",
+   "network_url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "site": "https://ahawissenschaft.github.io/audit/",
+   "description": "Deterministic local code security & AI-debt rescue audit advisor (MVP Profile 0.3): explains fixed-price packages (€249/€490), deterministically quotes audit tiers from repo & file counts ( recommend audit package ), prepares booking refer…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "VeriWeb",
    "network_url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
    "site": "https://m1vj.github.io/agentic-proof-web/",
@@ -1789,6 +1957,30 @@
    "network_url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
    "site": "https://linhnguyen-gt.github.io/voiceloom/",
    "description": "Voice-first accessibility studio and Open Agentic Web voice-readiness auditor: adapts page layout for motor, high-contrast AAA, and calm-focus needs, runs single-switch scanning, simplifies dense replies for speech, and guards browser-loca…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "VoltParts",
+   "network_url": "https://voltparts-agentic.vercel.app/parts_supply",
+   "site": "https://voltparts-agentic.vercel.app/",
+   "description": "Phone parts supplier: finds the part that fits a device, shows live price and stock, and reserves a part only after a confirmation card. Asks Mendwell about repair times after a consent card. Callable by peers: its bridge shares the catalo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "W3GENT",
+   "network_url": "https://w3gent.vercel.app/w3gent",
+   "site": "https://w3gent.vercel.app/",
+   "description": "Keeps watching agentic websites after you close the tab. Pick a number at a site, such as a part's stock or a repair slot: W3GENT's server keeps checking, sends a push notification when it changes, and does nothing at the site until you ap…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
