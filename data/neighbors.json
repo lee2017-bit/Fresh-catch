@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-18T00:44:00Z",
+ "generated_at": "2026-12-19T00:37:59Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 182,
- "checked": 186,
- "passed": 167,
+ "listed_on_organizers_list": 187,
+ "checked": 191,
+ "passed": 172,
  "items": [
   {
    "name": "AccessRelay",
@@ -258,18 +258,6 @@
    "check": {
     "passed": true,
     "warnings": 1
-   }
-  },
-  {
-   "name": "BEZEN Reader",
-   "network_url": "https://bezen-reader.netlify.app/bezen_reader",
-   "site": "https://bezen-reader.netlify.app/",
-   "description": "Another site's agent sends BEZEN Reader a message that a customer wrote. BEZEN Reader tells that agent what is really bothering the customer, quotes the customer's exact words, says what the agent must not do next, and says whether a perso…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
    }
   },
   {
@@ -801,6 +789,18 @@
    }
   },
   {
+   "name": "Harbor Goods (Open Stall)",
+   "network_url": "https://harbor.tororank.com/harbor_goods_agents",
+   "site": "https://harbor.tororank.com/",
+   "description": "Demo WooCommerce shop that runs Open Stall, a free WordPress plugin that opens a shop to AI shoppers. Callable by peers: its bridge shares product search, stock, articles and shop policies, and sites the owner lists can ask to fill the car…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Harborlight Library of Things",
    "network_url": "https://harborlight-2nu.pages.dev/harborlight",
    "site": "https://harborlight-2nu.pages.dev/",
@@ -1062,6 +1062,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Memory Court",
+   "network_url": "https://aaaa255.github.io/memory-court/memory_court",
+   "site": "https://aaaa255.github.io/memory-court/",
+   "description": "Hearing a claim three times is not three sources. Counts the independent sources behind reports and shows how four AI memory policies rule on them, in bilingual case replays with what-ifs. Its clerk asks Deadline Desk and Spare Hours after…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -1677,10 +1689,46 @@
    }
   },
   {
+   "name": "ShambaLink",
+   "network_url": "https://shambalink.codewitheugene.top/shambalink",
+   "site": "https://shambalink.codewitheugene.top/",
+   "description": "A farmer's assistant that asks independent agro dealer sites on their own origins for quotes, compares them against a private budget only the browser knows, and reserves the best verified quote in the dealer's own window. Deterministic quo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "ShiftRelay",
+   "network_url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "site": "https://mohamed-oda245.github.io/shiftrelay/",
+   "description": "Turns a Jira board into a shift-handover brief: four buckets, and each item carries the rule that put it there and the reason in plain words. Runs on a real anonymous snapshot of Atlassian's public Jira and answers with no key. Callable by…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Shutdown Clerk",
    "network_url": "https://shutdown-clerk.pages.dev/shutdown_clerk",
    "site": "https://shutdown-clerk.pages.dev/",
    "description": "Answers what breaks in a public GitHub repository before a vendor shutdown or breaking release, with file:line evidence and fix steps. Runs a small model in the visitor's browser; callable by peers.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Siwa AI",
+   "network_url": "https://siwa-efcs-passport.pages.dev/siwa_ai",
+   "site": "https://siwa-efcs-passport.pages.dev/",
+   "description": "Save display preferences once in your browser. Share larger buttons with a clinic and simpler wording with a pharmacy. A privacy inspector shows which settings each site receives and which private fields reach its peer agent.",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1897,6 +1945,18 @@
    "network_url": "https://ghea12.github.io/trustdesk/trustdesk",
    "site": "https://ghea12.github.io/trustdesk/",
    "description": "The verification desk for the open agentic web: paste a network URL and it fetches the site's public artifacts, runs 18 deterministic checks, cross-checks the page's claims against its published network, and issues a hash-chained verificat…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Upstream",
+   "network_url": "https://brandosabatini.github.io/upstream-agent/upstream_status",
+   "site": "https://brandosabatini.github.io/upstream-agent/",
+   "description": "Is your AI provider or host down, or is it you? Live status of Anthropic, OpenAI, GitHub Pages, Cloudflare, Vercel and Netlify from their own status pages, and a deterministic verdict for any failed model or hosting call (provider outage, …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
