@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-19T00:37:59Z",
+ "generated_at": "2026-12-19T23:55:37Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 187,
- "checked": 191,
- "passed": 172,
+ "listed_on_organizers_list": 202,
+ "checked": 206,
+ "passed": 184,
  "items": [
   {
    "name": "AccessRelay",
@@ -210,6 +210,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Ask the Sender",
+   "network_url": "https://ask-the-sender.github.io/ask_the_sender",
+   "site": "https://ask-the-sender.github.io/",
+   "description": "Paste a text that claims to be from a company. Code with no AI key compares it with the company's own published contacts and quotes the evidence; a note to AI in the message cannot move the verdict. Then it asks the company's own Sender De…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -433,6 +445,18 @@
    "network_url": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
    "site": "https://cms-rate-oracle-oaw.pages.dev/",
    "description": "Public, zero-PII 2026 CMS Medicare MPFS/OPPS GPCI benchmark, NCCI unbundling, live NIH/NLM NPI & HCPCS Level II CORS lookup, and 45 CFR § 149 No Surprises Act / Good Faith Estimate ($400 PPDR) statutory oracle (MVP Profile 0.3, 2-agent Neu…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Coastal & ASAL Supply Depot",
+   "network_url": "https://coastal-depot.pages.dev/coastal_depot",
+   "site": "https://coastal-depot.pages.dev/",
+   "description": "Mombasa wholesale depot with synthetic coastal lots and a Rogue Injection Trap toggle ( ?rogue=1 or checkbox) that adds prompt overrides, sly data exfiltration text, and BiDi characters into lot notes to test quarantine. Any peer can call …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -681,6 +705,30 @@
    }
   },
   {
+   "name": "FairRelay Coordinator Hub",
+   "network_url": "https://fairrelay-hub.pages.dev/fairrelay_hub",
+   "site": "https://fairrelay-hub.pages.dev/",
+   "description": "Privacy-preserving federated mutual-aid fair-allocation hub (MVP Profile 0.3, 3-agent Neuro SAN, zero-key interactive workbench + BYOK): live Open-Meteo hazard trigger on a 0.1° coarsened privacy cell, deterministic Nash Welfare / Leximin …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "FairRelay Pareto Arbiter",
+   "network_url": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+   "site": "https://fairrelay-arbiter.pages.dev/",
+   "description": "Independent public math oracle for the Open Agentic Web (MVP Profile 0.3): benchmarks Greedy, Utilitarian, Leximin, and Nash Welfare fair-allocation plans deterministically and checks reserve/cold-chain constraints. Callable by any site ( …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "FixWorks",
    "network_url": "https://fixworks.onrender.com/fixworks_network",
    "site": "https://fixworks.onrender.com/",
@@ -786,6 +834,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Harbor Aid Co-op (FairRelay)",
+   "network_url": "https://fairrelay-coop.pages.dev/harbor_coop",
+   "site": "https://fairrelay-coop.pages.dev/",
+   "description": "Autonomous cold-chain depot peer with expiry-tracked inventory and a toggleable Rogue Prompt-Injection Trap (BiDi + Unicode tags + system override) for live red-team verification. Synthetic demo data. Open source (MIT):",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1053,6 +1113,30 @@
    }
   },
   {
+   "name": "Marrow Point Parcel",
+   "network_url": "https://marrow-point-parcel.github.io/parcel_desk",
+   "site": "https://marrow-point-parcel.github.io/",
+   "description": "Fictional courier (synthetic data) with a Sender Desk built from the Ask the Sender kit. Any peer can call get sender facts , check contact and check reference ( callerOrigins: [\" \"] ) to learn whether a link, number or tracking number is …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Marrow Point Savings",
+   "network_url": "https://marrow-point-savings.github.io/savings_desk",
+   "site": "https://marrow-point-savings.github.io/",
+   "description": "Fictional bank (synthetic data) with a Sender Desk built from the Ask the Sender kit. Any peer can call get sender facts , check contact and check notice ( callerOrigins: [\" \"] ) to learn whether a link, number or security notice code is r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "MedBill Shield",
    "network_url": "https://medbill-shield-oaw.pages.dev/medbill_shield",
    "site": "https://medbill-shield-oaw.pages.dev/",
@@ -1098,6 +1182,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Mercy Community Clinic (FairRelay)",
+   "network_url": "https://fairrelay-clinic.pages.dev/mercy_clinic",
+   "site": "https://fairrelay-clinic.pages.dev/",
+   "description": "Autonomous health supply peer keeping outpatient insulin reserves strictly inside local sly data while sharing public allocatable stock via its CORS Action Bridge ( callerOrigins: [\" \"] ). Synthetic demo data. Open source (MIT):",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1149,6 +1245,18 @@
    }
   },
   {
+   "name": "Mzigo Price Oracle",
+   "network_url": "https://mzigo-oracle.pages.dev/mzigo_oracle",
+   "site": "https://mzigo-oracle.pages.dev/",
+   "description": "Read-only Kenyan price oracle built from 55,692 World Bank RTFP records across 233 markets in 27 counties (2007 to 2026, SHA-256 b42fc567 ). Checks county quote fairness ( FAIR , ELEVATED , GOUGE ALERT , SUSPICIOUSLY LOW ), 12-month bounds…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "NandaSeal Trust Studio",
    "network_url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier",
    "site": "https://cocvn157.github.io/nanda-seal/",
@@ -1173,6 +1281,18 @@
    }
   },
   {
+   "name": "Nijama? (நிஜமா?)",
+   "network_url": "https://nijama.tnjobs.site/nijama",
+   "site": "https://nijama.tnjobs.site/",
+   "description": "Paste a job offer from WhatsApp or SMS, in Tamil, English or Tanglish, and Nijama says Do not pay, Be careful or Looks fine, and why. Fixed rules in the page decide, not a model, and each reason quotes the message. Phone numbers, emails, U…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Northbar Steel (Lot Trace Chain)",
    "network_url": "https://northbar-steel.pages.dev/northbar_coils",
    "site": "https://northbar-steel.pages.dev/",
@@ -1182,6 +1302,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "OCTOPUS Chaos Lab",
+   "network_url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+   "site": "https://ari-octopus.github.io/octopus-chaos-lab/",
+   "description": "Biological homeostasis and chaos-engineering lab for the Open Agentic Web (5-agent Neuro SAN network, zero-key interactive workbench + optional BYOK): injects 6 deterministic faults (budget storm, silent policy flip, corrupt HALT oracle, V…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -1497,18 +1629,6 @@
    }
   },
   {
-   "name": "RecallDesk",
-   "network_url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
-   "site": "https://webinstudio-plugins.github.io/recalldesk/",
-   "description": "Live federal product recall and consumer safety desk (MVP Profile 0.3): queries openFDA (Food, Drugs, Devices), CPSC SaferProducts, and NHTSA vPIC/Recalls directly in the browser, keeps private household watchlists strictly local, seals We…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "Recalled?",
    "network_url": "https://chen931222.github.io/recalled/recall_check",
    "site": "https://chen931222.github.io/recalled/",
@@ -1590,6 +1710,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Rift Valley Grain & Livestock Co-op",
+   "network_url": "https://rift-coop.pages.dev/rift_coop",
+   "site": "https://rift-coop.pages.dev/",
+   "description": "Eldoret wholesale co-op with synthetic maize, beans, and goat lots priced near Uasin Gishu RTFP medians. Reservations check expectedVersion , idempotency keys, and remaining inventory. Any peer can call get catalog and quote lot ( callerOr…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1749,6 +1881,18 @@
    }
   },
   {
+   "name": "SokoRelay Procurement Desk",
+   "network_url": "https://sokorelay.pages.dev/soko_buyer",
+   "site": "https://sokorelay.pages.dev/",
+   "description": "Kenyan wholesale procurement desk for maize, beans, and goats across 27 counties. It compares Eldoret and Mombasa supplier quotes against 233 World Bank RTFP markets (55,692 rows, 2007 to 2026, SHA-256 b42fc567 ) while keeping cash ceiling…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "SolarSense Desk",
    "network_url": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
    "site": "https://taffy92.github.io/solarsense-desk/",
@@ -1758,6 +1902,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Somali Opportunity Network",
+   "network_url": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+   "site": "https://somali-opportunity-network.pages.dev/",
+   "description": "Finds verified scholarships, free online courses, technology programs and programming resources for students and young developers in Somalia. Every record has its official link, sources and verification date, and Somalia eligibility is sta…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1905,6 +2061,18 @@
    }
   },
   {
+   "name": "TNJobs Pay",
+   "network_url": "https://pay.tnjobs.site/tnjobs_pay",
+   "site": "https://pay.tnjobs.site/",
+   "description": "What jobs in Tamil Nadu really pay: the usual starting and top pay for a kind of work in a district, and a few open jobs, from the open jobs on TNJobs, read again every 30 minutes. Its assistant answers from those figures, in Tamil or Engl…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Trido",
    "network_url": "https://trido.vercel.app/trido_classroom",
    "site": "https://trido.vercel.app/",
@@ -1989,18 +2157,6 @@
    }
   },
   {
-   "name": "VeriForge Audit",
-   "network_url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
-   "site": "https://ahawissenschaft.github.io/audit/",
-   "description": "Deterministic local code security & AI-debt rescue audit advisor (MVP Profile 0.3): explains fixed-price packages (€249/€490), deterministically quotes audit tiers from repo & file counts ( recommend audit package ), prepares booking refer…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "VeriWeb",
    "network_url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
    "site": "https://m1vj.github.io/agentic-proof-web/",
@@ -2053,18 +2209,6 @@
    "network_url": "https://wagefloor.delvir.co/wage_floor",
    "site": "https://wagefloor.delvir.co/",
    "description": "Finds the U.S. prevailing wage for an H-1B job: pick a job and a county, see the four Department of Labor pay levels for July 2026 to June 2027, with the source table and dates, and check whether a pay offer is high enough. The look-ups ar…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
-   "name": "Webin Agentic Intel Hub",
-   "network_url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
-   "site": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
-   "description": "Browser-native 3-agent Open Agentic Website (MVP 0.3) for deterministic offline mcp.json security & token-tax auditing, live 450+ AI model FinOps & OSV.dev CVEs, bilingual Korea KRX/KOSPI signals (Samsung 005930 & KOSCOM), and Web Crypto S…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
