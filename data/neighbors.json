@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-19T23:55:37Z",
+ "generated_at": "2026-12-21T00:28:49Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
  "listed_on_organizers_list": 202,
  "checked": 206,
- "passed": 184,
+ "passed": 185,
  "items": [
   {
    "name": "AccessRelay",
@@ -2149,6 +2149,18 @@
    "network_url": "https://venueledger-desk.netlify.app/venueledger_desk",
    "site": "https://venueledger-desk.netlify.app/",
    "description": "Independent scholarly journal and Open Access transparency peer (MVP Profile 0.3, 3-agent Neuro SAN network, zero-key live mode + optional BYOK): verifies DOAJ membership, published APC USD fees, 2-year mean citedness, and h-index via Open…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "VeriForge Audit",
+   "network_url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "site": "https://ahawissenschaft.github.io/audit/",
+   "description": "Deterministic local code security & AI-debt rescue audit advisor (MVP Profile 0.3): explains fixed-price packages (€249/€490), deterministically quotes audit tiers from repo & file counts ( recommend audit package ), prepares booking refer…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
