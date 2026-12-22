@@ -1,0 +1,42 @@
+# One-off probe: which neighbor sites a Fresh Catch visitor's browser could call,
+# and how the organizers' latest Stage 1 check sees the live site.
+name: Partner probe
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/probe/**", ".github/workflows/partner-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Organizers' repo at today's main
+        run: |
+          git clone -q --depth 1 https://github.com/cognizant-ai-labs/agentic-web /tmp/aw
+          git -C /tmp/aw log --oneline -1
+      - name: check_partner on each candidate (origin = this site)
+        run: |
+          while read -r url; do
+            [ -z "$url" ] && continue
+            echo "================ $url"
+            timeout 120 node /tmp/aw/skills/agentify-website/scripts/check_partner.mjs "$url" --origin https://lee2017-bit.github.io 2>&1 | head -80 || true
+          done < .github/probe/candidates.txt
+      - name: Candidates' bridge-actions (what they share)
+        run: |
+          while read -r url; do
+            [ -z "$url" ] && continue
+            base="${url%/*}/"
+            echo "================ $base"
+            curl -fsS "${base}agent-manifest.json" | python3 -c "import json,sys;m=json.load(sys.stdin);print(json.dumps({k:m.get(k) for k in ['actions','allowed_peers','peer_policy']},indent=1)[:1500])" || true
+            curl -fsS "${base}bridge/bridge-actions.js" | grep -nE "name:|callerOrigins|effect:|description:" | head -40 || true
+          done < .github/probe/candidates.txt
+      - name: Stage 1 check of the live site (today's main, scripted model)
+        run: |
+          cd /tmp/aw && timeout 900 node conformance/check_site.mjs https://lee2017-bit.github.io/Fresh-catch/ --scripted-only 2>&1 | tail -80 || true
