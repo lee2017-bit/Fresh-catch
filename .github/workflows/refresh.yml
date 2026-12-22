@@ -58,7 +58,11 @@ jobs:
           git config user.name "fresh-catch-bot"
           git config user.email "fresh-catch-bot@users.noreply.github.com"
           git add data/feed.json data/tools.json data/neighbors.json links.json
-          if git diff --cached --quiet; then echo "No change in the catch."; else git commit -m "Refresh today's catch" && git push origin HEAD:main; fi
+          if git diff --cached --quiet; then echo "No change in the catch."; exit 0; fi
+          git commit -m "Refresh today's catch"
+          # A push to main while this ran moves main on: rebase the data commit onto it and retry.
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main || exit 1; sleep 5; done
+          exit 1
       - name: Publish to gh-pages
         run: git push --force origin HEAD:gh-pages
       - name: Ask GitHub Pages to rebuild
