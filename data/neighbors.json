@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-22T02:07:51Z",
+ "generated_at": "2026-12-22T02:10:48Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
  "listed_on_organizers_list": 250,
  "checked": 250,
- "passed": 226,
+ "passed": 227,
  "items": [
   {
    "name": "AccessRelay",
@@ -42,6 +42,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Agent Crash Test",
+   "network_url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
+   "description": "Runs a model that says yes to everything against an agentic website, on its own page, as a dry run, and reports which site actions run without asking the visitor and which sites the model tried to contact. No AI key needed. Two demo shops …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
