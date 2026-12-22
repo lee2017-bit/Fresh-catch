@@ -163,6 +163,24 @@ class Page {
     list.replaceChildren(...items.map((it) => Board.toolCard(it, p ? checkFit(it, p) : null)));
   }
 
+  /**
+   * One line of what is at stake today, from the feed itself: how many of today's fastest
+   * risers carry a copyleft license or need a GPU. Counts only; no names, no judgement.
+   */
+  renderStakes() {
+    const el = typeof document !== "undefined" ? document.querySelector("#stakes") : null;
+    if (!el || !this.feed || !this.feed.items.length) return;
+    const top = [...this.feed.items].sort((a, b) => b.stars_per_day - a.stars_per_day).slice(0, 10);
+    const copyleft = top.filter((it) => /^(A?GPL|LGPL|MPL|EUPL|SSPL)/i.test(it.license || "")).length;
+    const unclear = top.filter((it) => !it.license || it.license === "NOASSERTION").length;
+    const gpu = top.filter((it) => it.requirements && it.requirements.gpu && it.requirements.gpu.value === "required").length;
+    const parts = [];
+    if (copyleft) parts.push(`${copyleft} carry a copyleft license`);
+    if (unclear) parts.push(`${unclear} ${unclear === 1 ? "has" : "have"} no clear license`);
+    if (gpu) parts.push(`${gpu} ${gpu === 1 ? "needs" : "need"} a GPU`);
+    el.textContent = parts.length ? `Of today's 10 fastest-rising repos, ${parts.join(", ")}. Check before you install one at work.` : "";
+  }
+
   renderNeighbors() {
     if (typeof document === "undefined" || !this.neighbors) return;
     const list = document.querySelector("#neighbor-list");
@@ -187,6 +205,7 @@ class Page {
       const day = this.feed.generated_at ? new Date(this.feed.generated_at).toUTCString().slice(0, 16) : "";
       info.textContent = `${this.feed.items.length} catches on ice · landed in the last ${this.feed.window_days} days · board chalked ${day}`;
     }
+    this.renderStakes();
     const list = document.querySelector("#repo-list");
     if (!list) return;
     const p = this.loadProfile();

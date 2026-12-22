@@ -188,3 +188,5 @@ body > dialog button { margin-right: 8px; }
 #neighbor-list li { break-inside: avoid; margin: 0 0 8px; font-size: .92em; }
 #neighbor-list .desc { opacity: .8; }
 #profile h3 { font: 900 1.3rem Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 6px; }
+.stakes { color: #ffd479; font-weight: 600; margin: -2px 0 6px; max-width: 40em; min-height: 1.5em; }
+.stakes a { color: inherit; }
