@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-22T01:38:17+00:00",
+ "generated_at": "2026-12-22T01:53:43+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -23,11 +23,11 @@
     "open-source"
    ],
    "license": "MIT",
-   "stars": 38595,
-   "forks": 6498,
+   "stars": 38613,
+   "forks": 6503,
    "created_at": "2026-12-15T00:03:35Z",
    "pushed_at": "2026-12-21T03:58:22Z",
-   "stars_per_day": 5462.2,
+   "stars_per_day": 5456.5,
    "readme": "https://github.com/walidboulanouar/freefall/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -43,10 +43,6 @@
        "line": 414,
        "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L414"
       }
-     ],
-     "vendors": [
-      "nvidia",
-      "apple"
      ]
     },
     "os": {
@@ -55,13 +51,7 @@
       "macos",
       "windows"
      ],
-     "only": [
-      {
-       "quote": "Screen frames Every window on the display you use That app's windows only, the rest black",
-       "line": 504,
-       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L504"
-      }
-     ],
+     "only": [],
      "evidence": [
       {
        "quote": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own ma",
@@ -145,15 +135,15 @@
     "step"
    ],
    "license": "GPL-3.0",
-   "stars": 35293,
-   "forks": 2696,
+   "stars": 35302,
+   "forks": 2697,
    "created_at": "2026-12-02T18:09:07Z",
    "pushed_at": "2026-12-21T10:01:03Z",
-   "stars_per_day": 1827.5,
+   "stars_per_day": 1827.0,
    "readme": "https://github.com/wrong-nebula/sculta/blob/main/README.md",
    "requirements": {
     "gpu": {
-     "value": "mentioned",
+     "value": "not_required",
      "evidence": [
       {
        "quote": "Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a ",
@@ -165,9 +155,6 @@
        "line": 27,
        "source": "https://github.com/wrong-nebula/sculta/blob/main/README.md#L27"
       }
-     ],
-     "vendors": [
-      "apple"
      ]
     },
     "os": {
@@ -223,11 +210,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 29808,
-   "forks": 2414,
+   "stars": 29833,
+   "forks": 2416,
    "created_at": "2026-12-17T15:10:54Z",
    "pushed_at": "2026-12-17T18:59:46Z",
-   "stars_per_day": 6720.0,
+   "stars_per_day": 6709.5,
    "readme": "https://github.com/anthropics/rattle/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -238,14 +225,21 @@
      "mentioned": [
       "linux"
      ],
-     "only": [],
+     "only": [
+      {
+       "quote": "…crates be proven across multiple target architectures and operating systems? We currently only support x86-64 Linux with no glibc.",
+       "line": 87,
+       "source": "https://github.com/anthropics/rattle/blob/main/README.md#L87"
+      }
+     ],
      "evidence": [
       {
        "quote": "x86-model/ A formal model of x86 processors and Linux processes, in both Lean and AnTT",
        "line": 22,
        "source": "https://github.com/anthropics/rattle/blob/main/README.md#L22"
       }
-     ]
+     ],
+     "only_value": "linux"
     },
     "runtimes": {},
     "api_keys": {
@@ -266,11 +260,11 @@
    "language": null,
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 19646,
-   "forks": 510,
+   "stars": 19691,
+   "forks": 511,
    "created_at": "2026-12-19T13:24:49Z",
    "pushed_at": "2026-12-19T13:25:03Z",
-   "stars_per_day": 7829.1,
+   "stars_per_day": 7813.6,
    "readme": "https://github.com/the-shop/mitnc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -309,11 +303,11 @@
     "ios-on-android"
    ],
    "license": "GPL-3.0",
-   "stars": 18291,
+   "stars": 18300,
    "forks": 2078,
    "created_at": "2026-12-09T12:52:57Z",
    "pushed_at": "2026-12-21T21:14:22Z",
-   "stars_per_day": 1459.6,
+   "stars_per_day": 1459.1,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -398,11 +392,11 @@
    "language": "HLSL",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 17297,
+   "stars": 17306,
    "forks": 2041,
    "created_at": "2026-12-06T21:12:44Z",
    "pushed_at": "2026-12-21T09:47:15Z",
-   "stars_per_day": 1139.1,
+   "stars_per_day": 1138.9,
    "readme": "https://github.com/skuza-oss/vodka/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -420,7 +414,8 @@
       }
      ],
      "vendors": [
-      "nvidia"
+      "nvidia",
+      "amd"
      ]
     },
     "vram_gb_min": {
@@ -498,19 +493,16 @@
     "tailscale"
    ],
    "license": "AGPL-3.0",
-   "stars": 12986,
+   "stars": 12996,
    "forks": 1114,
    "created_at": "2026-12-02T11:33:28Z",
    "pushed_at": "2026-12-21T16:55:03Z",
-   "stars_per_day": 663.0,
+   "stars_per_day": 663.1,
    "readme": "https://github.com/LewisOrton/tailremote/blob/main/README.md",
    "requirements": {
     "gpu": {
      "value": "unknown",
-     "evidence": [],
-     "vendors": [
-      "apple"
-     ]
+     "evidence": []
     },
     "os": {
      "mentioned": [
@@ -518,13 +510,7 @@
       "macos",
       "windows"
      ],
-     "only": [
-      {
-       "quote": "Virtual display + Match Yes (macOS / Win / Linux) Paid / limited Windows only Windows (extras paid) External VDD",
-       "line": 102,
-       "source": "https://github.com/LewisOrton/tailremote/blob/main/README.md#L102"
-      }
-     ],
+     "only": [],
      "evidence": [
       {
        "quote": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux) over Tailscale & LAN.",
@@ -563,11 +549,11 @@
    "language": "C",
    "topics": [],
    "license": "AGPL-3.0",
-   "stars": 9588,
-   "forks": 1209,
+   "stars": 9602,
+   "forks": 1214,
    "created_at": "2026-12-17T08:51:46Z",
    "pushed_at": "2026-12-21T20:29:29Z",
-   "stars_per_day": 2040.4,
+   "stars_per_day": 2038.8,
    "readme": "https://github.com/jonathanmuller/NoModem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -607,11 +593,11 @@
     "rl-environment"
    ],
    "license": "MIT",
-   "stars": 8867,
+   "stars": 8871,
    "forks": 849,
    "created_at": "2026-12-06T05:12:35Z",
    "pushed_at": "2026-12-21T18:02:10Z",
-   "stars_per_day": 559.4,
+   "stars_per_day": 559.3,
    "readme": "https://github.com/HKUDS/Game-Anything/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -683,7 +669,7 @@
    "forks": 521,
    "created_at": "2026-12-02T08:36:55Z",
    "pushed_at": "2026-12-20T17:05:09Z",
-   "stars_per_day": 414.3,
+   "stars_per_day": 414.1,
    "readme": "https://github.com/mxhm11cr/WSM/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -702,6 +688,7 @@
      ],
      "vendors": [
       "nvidia",
+      "amd",
       "apple"
      ]
     },
@@ -766,11 +753,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 7197,
-   "forks": 352,
+   "stars": 7198,
+   "forks": 353,
    "created_at": "2026-12-11T04:21:45Z",
    "pushed_at": "2026-12-21T13:18:21Z",
-   "stars_per_day": 661.1,
+   "stars_per_day": 660.5,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -784,7 +771,7 @@
      ],
      "vendors": [
       "nvidia",
-      "apple"
+      "amd"
      ]
     },
     "vram_gb_min": {
@@ -857,19 +844,16 @@
     "linux"
    ],
    "license": "MIT",
-   "stars": 7085,
+   "stars": 7087,
    "forks": 1022,
    "created_at": "2026-12-14T22:23:08Z",
    "pushed_at": "2026-12-21T04:49:05Z",
-   "stars_per_day": 992.9,
+   "stars_per_day": 991.7,
    "readme": "https://github.com/saadkamal/opensky/blob/main/README.md",
    "requirements": {
     "gpu": {
      "value": "unknown",
-     "evidence": [],
-     "vendors": [
-      "apple"
-     ]
+     "evidence": []
     },
     "os": {
      "mentioned": [
@@ -946,11 +930,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 6270,
-   "forks": 917,
+   "stars": 6278,
+   "forks": 919,
    "created_at": "2026-12-15T16:09:30Z",
    "pushed_at": "2026-12-21T13:16:17Z",
-   "stars_per_day": 980.5,
+   "stars_per_day": 980.1,
    "readme": "https://github.com/azakhary/humanoit/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1004,7 +988,7 @@
     "faceless-youtube"
    ],
    "license": "MIT",
-   "stars": 5079,
+   "stars": 5082,
    "forks": 809,
    "created_at": "2026-12-06T11:32:02Z",
    "pushed_at": "2026-12-20T11:53:42Z",
@@ -1019,9 +1003,6 @@
        "line": 1320,
        "source": "https://github.com/doorlessai/explainer-video/blob/main/README.md#L1320"
       }
-     ],
-     "vendors": [
-      "apple"
      ]
     },
     "os": {
@@ -1066,11 +1047,11 @@
     "macos"
    ],
    "license": "Apache-2.0",
-   "stars": 4989,
+   "stars": 4992,
    "forks": 551,
    "created_at": "2026-12-15T09:45:49Z",
    "pushed_at": "2026-12-21T18:32:11Z",
-   "stars_per_day": 748.9,
+   "stars_per_day": 748.2,
    "readme": "https://github.com/lymvista/DeskDive/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1088,8 +1069,7 @@
       }
      ],
      "vendors": [
-      "nvidia",
-      "apple"
+      "nvidia"
      ]
     },
     "os": {
@@ -1140,11 +1120,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 4836,
-   "forks": 597,
+   "stars": 4840,
+   "forks": 598,
    "created_at": "2026-12-07T06:58:03Z",
    "pushed_at": "2026-12-22T01:24:34Z",
-   "stars_per_day": 327.2,
+   "stars_per_day": 327.3,
    "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1220,7 +1200,7 @@
    "forks": 707,
    "created_at": "2026-12-08T10:52:45Z",
    "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 350.6,
+   "stars_per_day": 350.3,
    "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1264,7 +1244,7 @@
    "forks": 895,
    "created_at": "2026-12-09T22:03:13Z",
    "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 339.9,
+   "stars_per_day": 339.6,
    "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1313,11 +1293,11 @@
     "miro"
    ],
    "license": "AGPL-3.0",
-   "stars": 3954,
+   "stars": 3955,
    "forks": 270,
    "created_at": "2026-12-02T12:46:30Z",
    "pushed_at": "2026-12-20T16:28:04Z",
-   "stars_per_day": 202.4,
+   "stars_per_day": 202.3,
    "readme": "https://github.com/mrnote-ai/MRNote/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1377,7 +1357,7 @@
    "forks": 440,
    "created_at": "2026-12-09T12:17:22Z",
    "pushed_at": "2026-12-21T19:24:56Z",
-   "stars_per_day": 306.3,
+   "stars_per_day": 306.0,
    "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1426,7 +1406,7 @@
    "forks": 180,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 282.5,
+   "stars_per_day": 282.3,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1480,7 +1460,7 @@
    "forks": 341,
    "created_at": "2026-12-08T11:49:20Z",
    "pushed_at": "2026-12-21T21:12:37Z",
-   "stars_per_day": 275.4,
+   "stars_per_day": 275.2,
    "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1498,6 +1478,7 @@
       }
      ],
      "vendors": [
+      "amd",
       "apple"
      ]
     },
@@ -1568,7 +1549,7 @@
    "forks": 1780,
    "created_at": "2026-12-05T14:06:06Z",
    "pushed_at": "2026-12-21T20:37:10Z",
-   "stars_per_day": 209.5,
+   "stars_per_day": 209.4,
    "readme": "https://github.com/Covex-Code/covex-neuron/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1614,7 +1595,7 @@
    "forks": 374,
    "created_at": "2026-12-05T06:13:39Z",
    "pushed_at": "2026-12-15T18:33:23Z",
-   "stars_per_day": 202.3,
+   "stars_per_day": 202.2,
    "readme": "https://github.com/MiniMax-AI/MFlashKV/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1666,7 +1647,7 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 3389,
+   "stars": 3391,
    "forks": 255,
    "created_at": "2026-12-04T00:52:37Z",
    "pushed_at": "2026-12-19T17:03:18Z",
@@ -1723,7 +1704,7 @@
    "forks": 401,
    "created_at": "2026-12-10T15:21:20Z",
    "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 291.5,
+   "stars_per_day": 291.2,
    "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1741,7 +1722,7 @@
       }
      ],
      "vendors": [
-      "nvidia"
+      "amd"
      ]
     },
     "os": {
@@ -1792,25 +1773,20 @@
     "rendering"
    ],
    "license": "MIT",
-   "stars": 2826,
-   "forks": 244,
+   "stars": 2833,
+   "forks": 247,
    "created_at": "2026-12-18T20:56:48Z",
    "pushed_at": "2026-12-21T20:33:15Z",
-   "stars_per_day": 884.4,
+   "stars_per_day": 883.6,
    "readme": "https://github.com/Bndrwe/bob/blob/main/README.md",
    "requirements": {
     "gpu": {
-     "value": "mentioned",
+     "value": "not_required",
      "evidence": [
       {
-       "quote": "backdrop, while the sky still lights the model. Experimental GPU builds, CUDA/OptiX for NVIDIA cards on",
-       "line": 168,
-       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L168"
-      },
-      {
-       "quote": "couple of minutes depending on the scene and machine. Two experimental GPU renderers can be",
-       "line": 255,
-       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L255"
+       "quote": "- The release binary renders on the CPU. A 1280x720 still takes from a few seconds to a",
+       "line": 254,
+       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L254"
       }
      ],
      "vendors": [
@@ -1824,7 +1800,18 @@
       "macos",
       "windows"
      ],
-     "only": [],
+     "only": [
+      {
+       "quote": "Bob is a 64-bit Linux program (its compiler, Rattle, only targets x86-64 Linux), which is where",
+       "line": 95,
+       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L95"
+      },
+      {
+       "quote": "runs it through Docker (Docker Desktop, OrbStack or Colima), on Windows through WSL, so bob",
+       "line": 97,
+       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L97"
+      }
+     ],
      "evidence": [
       {
        "quote": "macOS, tools/install.ps1 in PowerShell on Windows. Then run bob spec to learn the language.",
@@ -1841,7 +1828,8 @@
        "line": 37,
        "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L37"
       }
-     ]
+     ],
+     "only_value": "linux"
     },
     "runtimes": {},
     "api_keys": {
@@ -1880,7 +1868,7 @@
    "forks": 35,
    "created_at": "2026-12-12T01:26:58Z",
    "pushed_at": "2026-12-13T22:36:04Z",
-   "stars_per_day": 278.9,
+   "stars_per_day": 278.6,
    "readme": "https://github.com/anomalyco/blood/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1934,11 +1922,11 @@
    "language": "Rust",
    "topics": [],
    "license": "MIT",
-   "stars": 2774,
+   "stars": 2775,
    "forks": 193,
    "created_at": "2026-12-06T10:15:16Z",
    "pushed_at": "2026-12-19T00:10:59Z",
-   "stars_per_day": 177.4,
+   "stars_per_day": 177.3,
    "readme": "https://github.com/QwinkleTee/fastsh/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1986,11 +1974,11 @@
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 2703,
+   "stars": 2705,
    "forks": 364,
    "created_at": "2026-12-11T16:31:45Z",
    "pushed_at": "2026-12-20T09:30:06Z",
-   "stars_per_day": 260.4,
+   "stars_per_day": 260.3,
    "readme": "https://github.com/petergpt/cpp-3d-styles/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2029,11 +2017,11 @@
    "language": "C++",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 2682,
+   "stars": 2701,
    "forks": 429,
    "created_at": "2026-12-16T14:12:21Z",
    "pushed_at": "2026-12-22T01:24:55Z",
-   "stars_per_day": 489.7,
+   "stars_per_day": 492.2,
    "readme": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2104,11 +2092,11 @@
     "typescript"
    ],
    "license": "Apache-2.0",
-   "stars": 2661,
+   "stars": 2662,
    "forks": 89,
    "created_at": "2026-12-10T07:24:56Z",
-   "pushed_at": "2026-12-22T01:36:02Z",
-   "stars_per_day": 226.3,
+   "pushed_at": "2026-12-22T01:53:31Z",
+   "stars_per_day": 226.2,
    "readme": "https://github.com/future-agi/omega/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2250,8 +2238,8 @@
     "terminal-multiplexer"
    ],
    "license": "MIT",
-   "stars": 2548,
-   "forks": 221,
+   "stars": 2550,
+   "forks": 222,
    "created_at": "2026-12-08T23:15:03Z",
    "pushed_at": "2026-12-22T00:35:39Z",
    "stars_per_day": 194.5,
@@ -2332,11 +2320,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2511,
+   "stars": 2512,
    "forks": 297,
    "created_at": "2026-12-16T14:01:50Z",
    "pushed_at": "2026-12-20T03:08:52Z",
-   "stars_per_day": 457.9,
+   "stars_per_day": 457.2,
    "readme": "https://github.com/SirilLM/siri-llm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2377,7 +2365,7 @@
    "forks": 440,
    "created_at": "2026-12-11T20:58:48Z",
    "pushed_at": "2026-12-11T23:09:26Z",
-   "stars_per_day": 243.1,
+   "stars_per_day": 242.8,
    "readme": "https://github.com/lostfnm/hotd0g/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2417,10 +2405,10 @@
     "vphone"
    ],
    "license": "NOASSERTION",
-   "stars": 2467,
+   "stars": 2469,
    "forks": 283,
    "created_at": "2026-12-06T02:37:02Z",
-   "pushed_at": "2026-12-22T01:36:21Z",
+   "pushed_at": "2026-12-22T01:45:23Z",
    "stars_per_day": 154.6,
    "readme": "https://github.com/atomsprout/vphone-windows/blob/main/README.md",
    "requirements": {
@@ -2440,6 +2428,7 @@
      ],
      "vendors": [
       "nvidia",
+      "amd",
       "apple"
      ]
     },
@@ -2513,7 +2502,7 @@
    "forks": 229,
    "created_at": "2026-12-08T11:07:44Z",
    "pushed_at": "2026-12-21T07:15:31Z",
-   "stars_per_day": 180.7,
+   "stars_per_day": 180.6,
    "readme": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2582,11 +2571,11 @@
    "language": "Python",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 2387,
+   "stars": 2390,
    "forks": 309,
    "created_at": "2026-12-07T12:41:56Z",
    "pushed_at": "2026-12-10T06:09:27Z",
-   "stars_per_day": 164.2,
+   "stars_per_day": 164.3,
    "readme": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2675,11 +2664,11 @@
    "language": "Python",
    "topics": [],
    "license": null,
-   "stars": 2299,
-   "forks": 254,
+   "stars": 2301,
+   "forks": 255,
    "created_at": "2026-12-16T21:24:57Z",
    "pushed_at": "2026-12-17T01:41:57Z",
-   "stars_per_day": 444.2,
+   "stars_per_day": 443.6,
    "readme": "https://github.com/emberian/swarmholler/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2753,7 +2742,7 @@
    "forks": 266,
    "created_at": "2026-12-06T06:16:11Z",
    "pushed_at": "2026-12-21T13:54:24Z",
-   "stars_per_day": 144.3,
+   "stars_per_day": 144.2,
    "readme": "https://github.com/Aditya1404Sal/wasmdroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2766,7 +2755,8 @@
       }
      ],
      "vendors": [
-      "nvidia"
+      "nvidia",
+      "amd"
      ]
     },
     "os": {
