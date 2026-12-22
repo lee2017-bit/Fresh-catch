@@ -110,7 +110,7 @@ def extract(readme, url):
     gpu_need = r"\b(requires?|need(s|ed)?|must have|recommended)\b[^\n]{0,60}\b(gpu|cuda|nvidia|vram)\b|\b(gpu|cuda)\b[^\n]{0,40}\b(required|needed)\b"
     cpu_ok = (r"\b(cpu[- ]only|runs? on (a |the )?cpu|renders? on the cpu|no gpu|zero[- ]gpu|without (a )?gpu|cpu inference|"
               r"gpu (is )?not (needed|required)|does(n'?t| not) (need|require) a gpu)\b")
-    gpu_any = r"\b(cuda|nvidia|vram|rocm|gpu)\b"
+    gpu_any = r"\b(cuda|vram|rocm|gpu|geforce|radeon)\b"  # "NVIDIA" alone is often a model author
     ev_need, ev_cpu, ev_any = evidence(lines, url, gpu_need, skip_negated=True), evidence(lines, url, cpu_ok), evidence(lines, url, gpu_any)
     if ev_cpu and not ev_need:
         req["gpu"] = {"value": "not_required", "evidence": ev_cpu}

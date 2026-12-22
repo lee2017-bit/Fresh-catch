@@ -39,6 +39,7 @@ class ExtractTest(unittest.TestCase):
     def test_model_author_is_not_a_gpu_vendor(self):
         r = ex("Parakeet and Canary are by NVIDIA (CC BY 4.0), Whisper by OpenAI.\nWorks on Apple silicon Macs.")
         self.assertNotIn("vendors", r["gpu"])
+        self.assertEqual(r["gpu"]["value"], "unknown")
 
     def test_amd_card_is_a_vendor(self):
         r = ex("Needs an NVIDIA RTX or AMD RX 6000+ GPU with 8 GB of VRAM.")
