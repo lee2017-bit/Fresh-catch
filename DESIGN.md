@@ -54,3 +54,10 @@ Serve `agent-manifest.json`, `fresh_catch.network.json`, `links.json`, `data/fee
 - `data/neighbors.json` (schema fresh-catch/neighbors/v1): sites from the organizers' list and one hop of passing sites' `links.json`, each run through the organizers' `check_partner.mjs` at a pinned commit. Only passing sites are listed. Their bindings in `links.json` are inert (unused by any tool, not in `allowed_peers`).
 - New read-only actions: `search_agent_tools`, `list_neighbors` (site, bridge, MCP server).
 - Adding Fresh Catch to the organizers' list is a pull request on their repository; prepared, waits for the owner's yes.
+
+## Partners and first screen (added 2026-12-22)
+
+- From the hackathon retrospective: write the use sentence first. Cognizant shows winners at Davos as agents from different owners working together with the visitor's consent, so the first screen now shows one question ("Can I use this new GitHub repo?"), three checks and the three owners.
+- Partners chosen with the organizers' check_partner from six candidates: LicenseLedger and Already Decided share live reads with every site; Shutdown Clerk shares none (left out); AgenticMesh peers work only on preset or caller-supplied lists (left out).
+- Extraction accuracy measured against a hand read of ten READMEs (/mnt/project-files/oawc/evidence/): 24 of 33 stated facts right before fixes, 29 of 33 after, none contradicting the README.
+- Side-by-side first-screen ranking against five public entries: 5th of 6 before, 4th of 6 after (/mnt/project-files/oawc/side-by-side/).
