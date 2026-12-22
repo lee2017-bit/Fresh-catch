@@ -57,12 +57,15 @@ class MockModel {
       const tool = (body.tools || []).find((t) => t.function.name === name);
       if (tool) return MockModel.toolCall(name, MockModel.fill(tool));
     }
-    if (tools.includes(LEDGER) && /license|CVE|may I use/i.test(user)) {
-      return MockModel.toolCall(LEDGER, {request: "License conflicts and known CVEs for GitHub repo __TOP__?"});
-    }
-    if (tools.includes(DECIDED) && /maintainers|already decide/i.test(user)) {
+    const users = body.messages.filter((m) => m.role === "user");
+    const lastUser = users.length ? String(typeof users[users.length - 1].content === "string" ? users[users.length - 1].content : JSON.stringify(users[users.length - 1].content)) : "";
+    if (tools.includes(DECIDED) && /maintainers|already decide/i.test(lastUser)) {
       return MockModel.toolCall(DECIDED, {request: "Did __TOP__ maintainers already decide on Windows support?"});
     }
+    if (tools.includes(LEDGER) && /license|CVE|may I use/i.test(lastUser)) {
+      return MockModel.toolCall(LEDGER, {request: "License conflicts and known CVEs for GitHub repo __TOP__?"});
+    }
+
     if (tools.includes("website_check_fit")) {
       return MockModel.toolCall("website_check_fit", {ids: ["__TOP__"], profile: {os: "windows", gpu: "none", vram_gb: 0, ram_gb: 16}});
     }
