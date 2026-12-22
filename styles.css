@@ -11,15 +11,30 @@ body { margin: 0; background: var(--slate); color: var(--chalk); font: 16px/1.5 
 main, .sign, footer { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 a { color: inherit; }
 code { background: #0006; padding: 1px 5px; border-radius: 4px; }
-.sign { padding-top: 40px; padding-bottom: 24px; border-bottom: 3px dashed #f3efe455; }
+.sign { padding-top: 32px; padding-bottom: 24px; border-bottom: 3px dashed #f3efe455; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+@media (max-width: 860px) { .sign { grid-template-columns: 1fr; } }
+.owners { margin: 0; background: #0f1d21; border: 2px solid #f3efe433; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.owners .node { background: var(--ice); color: var(--ink); border-radius: 8px; padding: 8px 12px; text-align: center; width: 100%; max-width: 300px; box-shadow: 0 3px 0 #0005; }
+.owners .node b { display: block; font-size: 1.05em; }
+.owners .node span { font-size: .8em; color: #3d5257; }
+.owners .node.you { background: var(--chalk); }
+.owners .node.fc { background: var(--coral); color: #fff; }
+.owners .node.fc span { color: #ffe9e3; }
+.owners .flow { font-size: .8em; color: var(--chalk-dim); position: relative; padding: 14px 0 14px 18px; }
+.owners .flow::before { content: ""; position: absolute; left: 6px; top: 2px; bottom: 2px; border-left: 2px dashed var(--chalk-dim); }
+.owners .flow.consent { color: #ffd479; font-weight: 700; }
+.owners .flow.consent::before { border-left-color: #ffd479; }
+.owners .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.owners .node.partner { max-width: none; background: #d7ecef; }
+.owners figcaption { font-size: .85em; color: var(--chalk); margin-top: 8px; text-align: center; }
 .kicker { letter-spacing: .2em; text-transform: uppercase; font-size: .78em; color: var(--chalk-dim); margin: 0; }
-.sign h1 { font: 900 clamp(3rem, 11vw, 7.5rem)/.9 Impact, "Arial Narrow Bold", "Helvetica Neue", sans-serif; text-transform: uppercase;
+.sign h1 { font: 900 clamp(3rem, 8vw, 6rem)/.9 Impact, "Arial Narrow Bold", "Helvetica Neue", sans-serif; text-transform: uppercase;
   letter-spacing: .02em; margin: 8px 0 12px; text-shadow: 3px 3px 0 #0005; }
 .sign h1 span { color: var(--coral); }
 .tagline { font-size: clamp(1.15rem, 2.6vw, 1.6rem); font-weight: 700; margin: 0 0 8px; max-width: 36em; }
 .pitch { color: var(--chalk-dim); max-width: 46em; margin: 0; }
-.three-checks { list-style: none; counter-reset: c; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0; margin: 14px 0 16px; }
-.three-checks li { counter-increment: c; background: var(--ice); color: var(--ink); border-radius: 6px; padding: 12px 14px 12px 50px; position: relative; box-shadow: 0 4px 0 #0004; }
+.three-checks { list-style: none; counter-reset: c; display: grid; grid-template-columns: 1fr; gap: 12px; padding: 0; margin: 14px 0 16px; }
+.three-checks li { counter-increment: c; background: var(--ice); color: var(--ink); border-radius: 6px; padding: 10px 12px 10px 44px; position: relative; box-shadow: 0 4px 0 #0004; }
 .three-checks li::before { content: counter(c); position: absolute; left: 12px; top: 10px; font: 900 1.7rem/1 Impact, sans-serif; color: var(--coral); }
 .three-checks b { display: block; font-size: 1.12em; }
 .three-checks span { font-size: .92em; }
@@ -172,3 +187,4 @@ body > dialog button { margin-right: 8px; }
 #neighbor-list { list-style: none; padding: 0; margin: 8px 0 0; columns: 2 280px; column-gap: 24px; }
 #neighbor-list li { break-inside: avoid; margin: 0 0 8px; font-size: .92em; }
 #neighbor-list .desc { opacity: .8; }
+#profile h3 { font: 900 1.3rem Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 6px; }

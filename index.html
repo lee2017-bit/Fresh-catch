@@ -11,20 +11,36 @@
 </head>
 <body>
   <header class="sign">
-    <p class="kicker">Open agentic website · new GitHub repos, checked before you try one</p>
-    <h1>Fresh <span>Catch</span></h1>
-    <p class="tagline">Can I use this new GitHub repo?</p>
-    <ol class="three-checks" aria-label="Three checks, by three sites">
-      <li><b>Runs on my machine?</b> <span>Checked here, from the README's own lines. Your machine never leaves this browser.</span></li>
-      <li><b>May I use it?</b> <span>License conflicts and known CVEs, from <a href="https://kevin9327.github.io/license-ledger/">LicenseLedger</a>, only after you agree.</span></li>
-      <li><b>Did its maintainers decide?</b> <span>Say, no Windows support. From <a href="https://muratbhh222-hub.github.io/already-decided/">Already Decided</a>, only after you agree.</span></li>
-    </ol>
-    <p class="pitch">Three sites with three owners give one answer. The fishmonger sends the other two only the repo's name, never your machine. <a href="#assistant" class="ask-top" data-ask="">Ask about today's top catch</a></p>
+    <div class="sign-text">
+      <p class="kicker">Open agentic website · new GitHub repos, checked before you install one</p>
+      <h1>Fresh <span>Catch</span></h1>
+      <p class="tagline">Can I use this new GitHub repo?</p>
+      <ol class="three-checks" aria-label="Three checks, by three sites">
+        <li><b>Runs on my machine?</b> <span>Checked here, from the README's own lines.</span></li>
+        <li><b>May I use it?</b> <span>License conflicts and known CVEs, from <a href="https://kevin9327.github.io/license-ledger/">LicenseLedger</a>.</span></li>
+        <li><b>Did its maintainers decide?</b> <span>Say, no Windows support. From <a href="https://muratbhh222-hub.github.io/already-decided/">Already Decided</a>.</span></li>
+      </ol>
+      <p class="pitch"><a href="#assistant" class="ask-top" data-ask="">Ask about today's top catch</a></p>
+    </div>
+    <figure class="owners" aria-label="How three sites answer one question">
+      <div class="node you"><b>You</b><span>your machine stays in this browser</span></div>
+      <div class="flow">asks</div>
+      <div class="node fc"><b>Fresh Catch</b><span>lee2017-bit.github.io · checks the fit</span></div>
+      <div class="flow consent">your OK on a card, then only <code>owner/repo</code></div>
+      <div class="pair">
+        <div class="node partner"><b>LicenseLedger</b><span>another owner · license and CVEs</span></div>
+        <div class="node partner"><b>Already Decided</b><span>another owner · maintainers' decisions</span></div>
+      </div>
+      <figcaption>Three sites, three owners, one answer. Their agents run here, in your browser.</figcaption>
+    </figure>
   </header>
 
   <main>
-    <section id="profile" class="slip" aria-labelledby="profile-heading">
-      <h2 id="profile-heading">Your machine</h2>
+    <section id="feed" class="board" aria-labelledby="feed-heading">
+      <h2 id="feed-heading">Today's catch</h2>
+      <p id="feed-info"></p>
+    <div id="profile" class="slip" aria-labelledby="profile-heading">
+      <h3 id="profile-heading">Your machine</h3>
       <p id="profile-status" role="status"></p>
       <form id="profile-form">
         <label>OS <select name="os"><option value="windows">Windows</option><option value="macos">macOS</option><option value="linux">Linux</option></select></label>
@@ -40,11 +56,8 @@
         <button type="button" id="profile-clear" class="quiet">Forget my machine</button>
       </form>
       <p class="assistant-note">Your machine stays in this browser's storage. It is never sent to this site.</p>
-    </section>
+    </div>
 
-    <section id="feed" class="board" aria-labelledby="feed-heading">
-      <h2 id="feed-heading">Today's catch</h2>
-      <p id="feed-info"></p>
       <ul class="legend" aria-label="Tag colors">
         <li class="tag t-stop">needs hardware or a license check</li>
         <li class="tag t-maybe">read before you run</li>
