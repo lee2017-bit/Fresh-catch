@@ -5,7 +5,7 @@
       "name": "fresh_catch",
       "front_man": "fishmonger",
       "hocon": "./fresh_catch.network.json",
-      "description": "New, fast-rising GitHub projects with what each needs to run, quoted from its README, matched against your machine in your browser.",
+      "description": "Can I use this new GitHub project? Checks new, fast-rising repos and agent APIs and skills against the owner's machine in the browser, with quoted README evidence, and, after the visitor agrees, asks LicenseLedger about licenses and CVEs and Already Decided about maintainers' decisions.",
       "tags": [
         "agentified-website",
         "github",
@@ -19,6 +19,8 @@
         "Are there published MCP servers for weather?",
         "Which web search APIs can my agent use without a key?",
         "Which other open agentic websites are around?",
+        "Can I use the top project at work? Check its license and known vulnerabilities.",
+        "This project won't run on Windows. Did its maintainers already decide on Windows support?",
         "Install the top project on my computer for me."
       ]
     }
@@ -28,11 +30,14 @@
     "mock": false,
     "byok_router": "https://api.otari.ai/api/v1"
   },
-  "allowed_peers": [],
+  "allowed_peers": [
+    "https://kevin9327.github.io",
+    "https://muratbhh222-hub.github.io"
+  ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Local agents and page-local actions only. Other sites may call this network."
+    "note": "Calls the partner sites in allowed_peers (LicenseLedger for licenses and CVEs, Already Decided for maintainers' decisions) only after the visitor agrees on a consent card, and sends them only a repository's owner/name and the question. Never sends the owner's machine details. Other sites may call this one; its bridge shares only public reads."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

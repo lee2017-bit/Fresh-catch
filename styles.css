@@ -18,6 +18,13 @@ code { background: #0006; padding: 1px 5px; border-radius: 4px; }
 .sign h1 span { color: var(--coral); }
 .tagline { font-size: clamp(1.15rem, 2.6vw, 1.6rem); font-weight: 700; margin: 0 0 8px; max-width: 36em; }
 .pitch { color: var(--chalk-dim); max-width: 46em; margin: 0; }
+.three-checks { list-style: none; counter-reset: c; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0; margin: 14px 0 16px; }
+.three-checks li { counter-increment: c; background: var(--ice); color: var(--ink); border-radius: 6px; padding: 12px 14px 12px 50px; position: relative; box-shadow: 0 4px 0 #0004; }
+.three-checks li::before { content: counter(c); position: absolute; left: 12px; top: 10px; font: 900 1.7rem/1 Impact, sans-serif; color: var(--coral); }
+.three-checks b { display: block; font-size: 1.12em; }
+.three-checks span { font-size: .92em; }
+.ask-top, .ask-card { display: inline-block; font-weight: 800; color: #fff; background: var(--coral); border: 0; border-radius: 4px; padding: 6px 12px; margin-left: 6px; text-decoration: none; cursor: pointer; font-size: .95em; }
+.ask-card { margin: 8px 0 0; padding: 4px 10px; font-size: .85em; }
 h2 { font: 900 1.6rem Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
 .slip { background: var(--chalk); color: var(--ink); border-radius: 6px; padding: 18px 20px; margin: 28px 0; box-shadow: 0 6px 0 #0004; transform: rotate(-.3deg); }
 .slip code { background: #12262b14; }

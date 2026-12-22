@@ -1,6 +1,0 @@
-https://shutdown-clerk.pages.dev/shutdown_clerk
-https://kevin9327.github.io/license-ledger/license_ledger
-https://muratbhh222-hub.github.io/already-decided/already_decided
-https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor
-https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory
-https://zoupeng-ai.github.io/agentic-mesh/release_coordinator

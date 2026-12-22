@@ -3,18 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fresh Catch · today's GitHub catch, tagged for your machine</title>
-  <meta name="description" content="Today's fresh GitHub catch, tagged so your agent knows what your machine can run. Every tag is quoted from the project's own README.">
+  <title>Fresh Catch · Can I use this new GitHub repo?</title>
+  <meta name="description" content="Can I use this new GitHub repo? Fresh Catch checks new, fast-rising repos against your machine from their own README lines, and with your consent asks LicenseLedger about licenses and CVEs and Already Decided about maintainers' decisions.">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="script.js"></script>
   <script type="module" src="site.js"></script>
 </head>
 <body>
   <header class="sign">
-    <p class="kicker">Open agentic website · est. 2026</p>
+    <p class="kicker">Open agentic website · new GitHub repos, checked before you try one</p>
     <h1>Fresh <span>Catch</span></h1>
-    <p class="tagline">Today's fresh GitHub catch, tagged so your agent knows what your machine can run.</p>
-    <p class="pitch">New projects that are taking off, laid out on ice. Every tag (GPU, memory, OS, runtimes, keys, license) is quoted from the project's own README, so you can check it in one click.</p>
+    <p class="tagline">Can I use this new GitHub repo?</p>
+    <ol class="three-checks" aria-label="Three checks, by three sites">
+      <li><b>Runs on my machine?</b> <span>Checked here, from the README's own lines. Your machine never leaves this browser.</span></li>
+      <li><b>May I use it?</b> <span>License conflicts and known CVEs, from <a href="https://kevin9327.github.io/license-ledger/">LicenseLedger</a>, only after you agree.</span></li>
+      <li><b>Did its maintainers decide?</b> <span>Say, no Windows support. From <a href="https://muratbhh222-hub.github.io/already-decided/">Already Decided</a>, only after you agree.</span></li>
+    </ol>
+    <p class="pitch">Three sites with three owners give one answer. The fishmonger sends the other two only the repo's name, never your machine. <a href="#assistant" class="ask-top" data-ask="">Ask about today's top catch</a></p>
   </header>
 
   <main>
@@ -57,13 +62,6 @@
       <ol id="tool-list"></ol>
     </section>
 
-    <section id="neighbors" class="slip" aria-labelledby="neighbors-heading">
-      <h2 id="neighbors-heading">Neighbors on the open agentic web</h2>
-      <p>Other sites published in the same format. Every morning this site reads the organizers' list and the sites they link to, checks each one's public files with the organizers' partner check, and lists the ones that pass. It reads their files and never runs their agents.</p>
-      <p id="neighbors-info"></p>
-      <ul id="neighbor-list"></ul>
-    </section>
-
     <section id="agents" class="slip" aria-labelledby="agents-heading">
       <h2 id="agents-heading">Sending your agent?</h2>
       <p>The agent network is published at <code>agent-manifest.json</code>, the raw catch at <code>data/feed.json</code>, APIs and skills at <code>data/tools.json</code>, neighbors at <code>data/neighbors.json</code> and <code>links.json</code>, and the matching rules at <code>js/fit.js</code>. Match against your owner's machine on your side: this site never asks for it.</p>
@@ -83,6 +81,13 @@
         <div data-ns-slot="settings"></div>
       </div>
     </section>
+    <section id="neighbors" class="slip" aria-labelledby="neighbors-heading">
+      <h2 id="neighbors-heading">Neighbors on the open agentic web</h2>
+      <p>Other sites published in the same format. Every morning this site reads the organizers' list and the sites they link to, checks each one's public files with the organizers' partner check, and lists the ones that pass. It reads their files and never runs their agents.</p>
+      <p id="neighbors-info"></p>
+      <ul id="neighbor-list"></ul>
+    </section>
+
   </main>
   <footer><p>Caught daily from the GitHub public API and README files. Tags are read by rules and can be wrong: each one links to the README line it came from.</p></footer>
 </body>

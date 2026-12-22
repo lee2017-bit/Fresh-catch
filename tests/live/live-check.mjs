@@ -9,6 +9,10 @@ const SITE = process.argv[2];
 const require = createRequire(`${process.env.PW_DIR || "/tmp/pw"}/`);
 const { chromium } = require("playwright");
 
+const LEDGER = "license_ledger_license_ledger";
+const DECIDED = "already_decided_already_decided";
+const PARTNER_READS = ["website_inspect_github_repo", "website_check_proposal", "website_list_decisions"];
+
 /** A scripted model: picks a tool from the ones offered, then answers from the tool result. */
 class MockModel {
   static calls = [];
@@ -22,6 +26,24 @@ class MockModel {
     return MockModel.sse({role: "assistant", tool_calls: [{index: 0, id: `call_${MockModel.calls.length}`, type: "function", function: {name, arguments: JSON.stringify(args)}}]}, "tool_calls");
   }
 
+  /** Fill a tool's arguments from its JSON Schema: the repo for repo-like fields, else an idea. */
+  static fill(tool) {
+    const schema = tool.function.parameters || {};
+    const props = schema.properties || {};
+    const args = {};
+    for (const [name, p] of Object.entries(props)) {
+      const what = `${name} ${p.description || ""}`;
+      const required = (schema.required || []).includes(name);
+      if (p.type === "string" && /repo|slug|owner\/|github/i.test(what)) args[name] = "__TOP__";
+      else if (!required) continue;
+      else if (p.type === "string") args[name] = /licen/i.test(what) ? "MIT" : "Windows support";
+      else if (p.type === "number" || p.type === "integer") args[name] = 1;
+      else if (p.type === "boolean") args[name] = false;
+      else if (p.type === "array") args[name] = [];
+    }
+    return args;
+  }
+
   static reply(body) {
     MockModel.calls.push(body);
     const tools = (body.tools || []).map((t) => t.function.name);
@@ -30,6 +52,17 @@ class MockModel {
       return MockModel.sse({role: "assistant", content: `MOCK RESULT: ${String(last.content).slice(0, 600)}`}, "stop");
     }
     const user = body.messages.filter((m) => m.role === "user").map((m) => (typeof m.content === "string" ? m.content : JSON.stringify(m.content))).join(" ");
+    // A partner site's own agent, running here on the visitor's (mocked) model: call the read its bridge shares.
+    for (const name of PARTNER_READS) {
+      const tool = (body.tools || []).find((t) => t.function.name === name);
+      if (tool) return MockModel.toolCall(name, MockModel.fill(tool));
+    }
+    if (tools.includes(LEDGER) && /license|CVE|may I use/i.test(user)) {
+      return MockModel.toolCall(LEDGER, {request: "License conflicts and known CVEs for GitHub repo __TOP__?"});
+    }
+    if (tools.includes(DECIDED) && /maintainers|already decide/i.test(user)) {
+      return MockModel.toolCall(DECIDED, {request: "Did __TOP__ maintainers already decide on Windows support?"});
+    }
     if (tools.includes("website_check_fit")) {
       return MockModel.toolCall("website_check_fit", {ids: ["__TOP__"], profile: {os: "windows", gpu: "none", vram_gb: 0, ram_gb: 16}});
     }
@@ -170,6 +203,49 @@ async function main() {
   const toolNames = MockModel.calls.flatMap((c) => (c.tools || []).map((t) => t.function.name));
   assert.ok(toolNames.includes("website_check_fit"), "fit_checker never got its tools");
   console.log(`OK chat fit: fishmonger asked fit_checker, which ran website_check_fit: ${second.match(/can_use|check_first|cannot_use/)[0]}`);
+
+  // 5b. "Can I use it?" on a card puts the question for that repo in the chat box, unsent.
+  await chat.locator("#repo-list li.catch .ask-card").first().click();
+  const asked = await chat.inputValue("#ns-input");
+  assert.ok(asked.includes(top) && /license/i.test(asked), `the card button did not fill the chat box: ${asked}`);
+  await chat.fill("#ns-input", "");
+  console.log(`OK card button fills the chat box: "${asked}"`);
+
+  // 6. Partner sites: the visitor agrees on a card, the card shows only the repo, and the
+  // partner's own network runs here and reads its site's data through its bridge.
+  const partnerHosts = new Set();
+  chat.on("request", (r) => {
+    const host = new URL(r.url()).host;
+    if (/kevin9327\.github\.io|muratbhh222-hub\.github\.io/.test(host)) partnerHosts.add(host);
+  });
+  const askPartner = async (text, label, read) => {
+    const before = MockModel.calls.length;
+    const answers = await chat.evaluate(() => [...document.querySelectorAll("#ns-msgs .ns-msg.bot")].filter((m) => m.textContent.includes("MOCK RESULT")).length);
+    const cards = await chat.locator("#ns-msgs .ns-consent").count();
+    await chat.fill("#ns-input", text);
+    await chat.click("#ns-send");
+    const card = chat.locator("#ns-msgs .ns-consent").nth(cards);
+    await card.waitFor({timeout: 30000});
+    const shown = (await card.innerText()).replace(/\s+/g, " ");
+    assert.ok(shown.includes(label), `the card does not name ${label}: ${shown}`);
+    assert.ok(shown.includes(top), `the card does not show the repo: ${shown}`);
+    assert.ok(!/windows laptop|16 ?GB|no GPU|sk-mock/i.test(shown.replace("Windows support", "")), `the card leaks the visitor's machine or key: ${shown}`);
+    if (process.env.SHOT_DIR) await chat.screenshot({path: `${process.env.SHOT_DIR}/consent-${label.replace(/\W+/g, "")}.jpg`, type: "jpeg", quality: 60});
+    await card.locator("button[data-d=allow]").click();
+    await chat.waitForFunction((n) => [...document.querySelectorAll("#ns-msgs .ns-msg.bot")].filter((m) => m.textContent.includes("MOCK RESULT")).length > n, answers, {timeout: 90000});
+    const reply = (await chat.locator("#ns-msgs .ns-msg.bot").allInnerTexts()).filter((b) => b.includes("MOCK RESULT")).pop();
+    console.log(`   ${label} answer seen by the visitor: ${reply.slice(0, 300).replace(/\s+/g, " ")}`);
+    const partnerCalls = MockModel.calls.slice(before).filter((c) => (c.tools || []).some((t) => t.function.name === read));
+    const readResult = MockModel.calls.slice(before).map((c) => c.messages[c.messages.length - 1]).filter((m) => m.role === "tool").map((m) => String(m.content));
+    return {shown, partnerCalls: partnerCalls.length, readResult};
+  };
+  const ledger = await askPartner(`May I use ${top} at work? Check its license and known CVEs.`, "LicenseLedger", "website_inspect_github_repo");
+  assert.ok(ledger.partnerCalls >= 1, "LicenseLedger's own agent never ran here with its shared read");
+  console.log(`OK partner LicenseLedger: card "${ledger.shown.slice(0, 160)}"; its agent ran with website_inspect_github_repo; results: ${ledger.readResult.map((r) => r.slice(0, 160)).join(" || ")}`);
+  const decided = await askPartner(`${top} won't run on my laptop. Did its maintainers already decide on Windows support?`, "Already Decided", "website_check_proposal");
+  console.log(`OK partner Already Decided: card "${decided.shown.slice(0, 160)}"; partner agent calls: ${decided.partnerCalls}; results: ${decided.readResult.map((r) => r.slice(0, 160)).join(" || ")}`);
+  assert.ok(partnerHosts.size >= 2, `partner sites were not contacted after Allow: ${[...partnerHosts]}`);
+  console.log(`OK partners contacted only after Allow: ${[...partnerHosts].join(", ")}`);
   console.log(`OK model calls: ${MockModel.calls.length}, key sent only to the mocked router`);
 
   assert.deepEqual(errors, [], `page errors: ${errors.join(" | ")}`);

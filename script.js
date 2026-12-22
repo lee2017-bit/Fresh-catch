@@ -299,7 +299,10 @@ class Board {
     const d = Board.el("p", "desc", it.description || "");
     const tags = Board.el("ul", "tags");
     for (const [label, tone] of Board.tags(it)) tags.append(Board.el("li", `tag t-${tone}`, label));
-    li.append(h, meta, d, tags);
+    const ask = Board.el("button", "ask-card", "Can I use it? Ask the fishmonger");
+    ask.type = "button";
+    ask.dataset.ask = it.id;
+    li.append(h, meta, d, tags, ask);
     if (fit) {
       const v = Board.el("details", "why");
       v.append(Board.el("summary", null, "Why? Show the README lines"));
@@ -314,6 +317,28 @@ class Board {
 
 export class App {
   static page = new Page();
+}
+
+/**
+ * "Can I use it?" puts the three-part question about one repo into the chat box, so the
+ * visitor sees exactly what will be asked before sending it. Nothing is sent by itself.
+ */
+function wireAskButtons() {
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest ? e.target.closest("[data-ask]") : null;
+    if (!btn) return;
+    e.preventDefault();
+    const id = btn.dataset.ask || (App.page.feed && App.page.feed.items[0] && App.page.feed.items[0].id) || "";
+    if (!id) return;
+    const question = `Can I use ${id}? Check that it runs on my machine, then its license and known CVEs.`;
+    const input = document.querySelector("#ns-input");
+    document.querySelector("#assistant")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (input) {
+      input.value = question;
+      input.dispatchEvent(new Event("input", { bubbles: true }));
+      input.focus();
+    }
+  });
 }
 
 function wireProfileForm() {
@@ -342,4 +367,5 @@ function wireProfileForm() {
 
 if (typeof document !== "undefined") {
   wireProfileForm();
+  wireAskButtons();
 }

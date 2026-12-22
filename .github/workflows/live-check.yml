@@ -41,14 +41,20 @@ jobs:
             echo "${f:-index.html}: HTTP $CODE, Access-Control-Allow-Origin: ${ACAO:-none}"
             [ "$CODE" = "200" ] || exit 1
           done
-      - name: The organizers' partner check passes on this site
-        env:
-          CHECKER_SHA: 8ed7a3da0faf3b83b3d2990047a47916a0030f33
+      - name: The organizers' latest checks pass on this site
+        # Uses the organizers' main branch as of each run, since judges run the newest
+        # check_site.mjs; the commit is printed so a failure can be traced to a change there.
         run: |
-          mkdir -p /tmp/aw && cd /tmp/aw && git init -q && git remote add origin https://github.com/cognizant-ai-labs/agentic-web
-          git fetch -q --depth 1 origin "$CHECKER_SHA" && git checkout -q FETCH_HEAD
-          node skills/agentify-website/scripts/check_partner.mjs "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/fresh_catch" --origin https://example.com | tail -25
-          exit ${PIPESTATUS[0]}
+          git clone -q --depth 1 https://github.com/cognizant-ai-labs/agentic-web /tmp/aw
+          echo "organizers' main: $(git -C /tmp/aw log --oneline -1)"
+          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          node /tmp/aw/skills/agentify-website/scripts/check_partner.mjs "$SITE/fresh_catch" --origin https://example.com | tail -8
+          for p in https://kevin9327.github.io/license-ledger/license_ledger https://muratbhh222-hub.github.io/already-decided/already_decided; do
+            node /tmp/aw/skills/agentify-website/scripts/check_partner.mjs "$p" --origin "https://${GITHUB_REPOSITORY_OWNER}.github.io" | tail -1
+          done
+          cd /tmp/aw && node conformance/check_site.mjs "$SITE/" --scripted-only > /tmp/stage1.txt 2>&1 || true
+          grep -E "Turn C|partner|^Result" /tmp/stage1.txt | tail -15
+          grep -q "^Result: PASS" /tmp/stage1.txt
       - name: Install a headless browser
         run: |
           mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 >/dev/null

@@ -71,18 +71,22 @@ export function checkFit(repo, profile = {}) {
     }
     const os = r.os || {};
     if (os.only && os.only.length && profile.os) {
-      const q = os.only[0].quote.toLowerCase();
-      const fits = q.includes(profile.os === "macos" ? "mac" : profile.os);
-      add("os", fits ? "ok" : "blocker", fits ? "Only one OS is supported, and it is the profile's." : "The README limits it to another OS.", os.only);
+      const q = os.only.map((e) => e.quote).join(" ").toLowerCase();
+      const fits = os.only_value ? os.only_value === profile.os : os.only[0].quote.toLowerCase().includes(profile.os === "macos" ? "mac" : profile.os);
+      if (fits) add("os", "ok", "Only one OS is supported, and it is the profile's.", os.only);
+      else if (/docker|wsl|virtual machine/.test(q)) add("os", "unknown", "The README targets another OS; this one may work through Docker, WSL or a VM.", os.only);
+      else add("os", "blocker", "The README limits it to another OS.", os.only);
     }
     const rt = r.runtimes || {};
     if (rt.python_min) {
       if (!profile.python) add("python", "unknown", `Needs Python ${rt.python_min.value} or later; the profile does not say.`, rt.python_min.evidence);
-      else add("python", lower(profile.python, rt.python_min.value) ? "blocker" : "ok", `Needs Python ${rt.python_min.value}+; the profile has ${profile.python}.`, rt.python_min.evidence);
+      // A runtime is something the owner can install, and READMEs often ask for it only to
+      // build from source, so an older one means "check first", never "cannot use".
+      else add("python", lower(profile.python, rt.python_min.value) ? "unknown" : "ok", lower(profile.python, rt.python_min.value) ? `Mentions Python ${rt.python_min.value}+ (maybe only to build from source); the profile has ${profile.python}.` : `Needs Python ${rt.python_min.value}+; the profile has ${profile.python}.`, rt.python_min.evidence);
     }
     if (rt.node_min) {
       if (profile.node == null) add("node", "unknown", `Needs Node ${rt.node_min.value}+; the profile does not say.`, rt.node_min.evidence);
-      else add("node", profile.node < rt.node_min.value ? "blocker" : "ok", `Needs Node ${rt.node_min.value}+; the profile has ${profile.node}.`, rt.node_min.evidence);
+      else add("node", profile.node < rt.node_min.value ? "unknown" : "ok", profile.node < rt.node_min.value ? `Mentions Node ${rt.node_min.value}+ (maybe only to build from source); the profile has ${profile.node}.` : `Needs Node ${rt.node_min.value}+; the profile has ${profile.node}.`, rt.node_min.evidence);
     }
     if (rt.docker) {
       add("docker", profile.docker === false ? "unknown" : "ok", profile.docker === false ? "The README uses Docker and the profile has none; another install path may exist." : "The README uses Docker.", rt.docker.evidence);

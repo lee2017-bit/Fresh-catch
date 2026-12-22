@@ -108,7 +108,8 @@ def extract(readme, url):
     req = {}
 
     gpu_need = r"\b(requires?|need(s|ed)?|must have|recommended)\b[^\n]{0,60}\b(gpu|cuda|nvidia|vram)\b|\b(gpu|cuda)\b[^\n]{0,40}\b(required|needed)\b"
-    cpu_ok = r"\b(cpu[- ]only|runs? on (a )?cpu|no gpu (is )?(needed|required)|cpu inference)\b"
+    cpu_ok = (r"\b(cpu[- ]only|runs? on (a |the )?cpu|renders? on the cpu|no gpu|zero[- ]gpu|without (a )?gpu|cpu inference|"
+              r"gpu (is )?not (needed|required)|does(n'?t| not) (need|require) a gpu)\b")
     gpu_any = r"\b(cuda|nvidia|vram|rocm|gpu)\b"
     ev_need, ev_cpu, ev_any = evidence(lines, url, gpu_need, skip_negated=True), evidence(lines, url, cpu_ok), evidence(lines, url, gpu_any)
     if ev_cpu and not ev_need:
@@ -119,8 +120,12 @@ def extract(readme, url):
         req["gpu"] = {"value": "mentioned", "evidence": ev_any}
     else:
         req["gpu"] = {"value": "unknown", "evidence": []}
-    vendors = [v for v, rx in (("nvidia", r"\b(cuda|nvidia)\b"), ("amd", r"\brocm\b"), ("apple", r"\b(apple silicon|mps\b|metal\b|m[1-4] (mac|chip))"))
-               if re.search(rx, low)]
+    # A vendor counts only on a line about graphics hardware, so "a model by NVIDIA" or
+    # "Apple silicon Mac" (a CPU) does not make a GPU vendor.
+    hw = [ln.lower() for ln in lines if re.search(r"\b(gpu|cuda|vram|rtx|geforce|radeon|rx ?\d{3,4}|graphics|rocm|mps|metal)\b", ln, re.I)]
+    hw_text = "\n".join(hw)
+    vendors = [v for v, rx in (("nvidia", r"\b(cuda|nvidia|rtx|geforce)\b"), ("amd", r"\b(rocm|radeon|amd|rx ?\d{3,4})\b"), ("apple", r"\b(mps|metal)\b"))
+               if re.search(rx, hw_text)]
     if vendors:
         req["gpu"]["vendors"] = vendors
 
@@ -140,8 +145,30 @@ def extract(readme, url):
         ev = evidence(lines, url, rx, limit=1)
         if ev:
             os_ev[name] = ev
-    only = evidence(lines, url, r"\b(windows|macos|linux|ubuntu)[- ]only\b|\bonly (supports?|works on|runs on) (windows|macos|linux)\b", limit=1)
+    # OS names are capitalised here on purpose: "the app's windows only" is not Windows.
+    only_rx = (r"\b(Windows|macOS|Linux|Ubuntu)(?:-only\b| only(?=\s*(?:[.,;:)!]|$|for now|at the moment|currently)))|\bonly (?:supports?|support|works on|runs on) (?:x86[-_]64 |64-bit |arm64 )?(Windows|macOS|Linux)\b"
+               r"|\bis an? (?:64-bit |x86[-_]64 )?(Windows|macOS|Linux) (?:program|binary|app|application)\b")
+    # "macOS-only shortcut" is a feature, not a platform limit: the line must talk about support.
+    platform_rx = re.compile(r"\b(support(s|ed)?|runs?|works?|available|platforms?|compatible|targets?|program|binary)\b", re.I)
+    feature_rx = re.compile(r"\b(feature|button|shortcut|setting|option|mode|menu|hotkey|integration)s?\b", re.I)
+    only_lines = [ln for ln in lines if re.search(only_rx, ln) and platform_rx.search(ln) and not feature_rx.search(ln)]
+    only = []
+    if only_lines:
+        i = lines.index(only_lines[0])
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>|[`*_>#|]", " ", lines[i])).strip()
+        at = re.search(only_rx, text)
+        start = max(0, at.start() - 90) if at else 0
+        quote = ("…" if start else "") + text[start:start + 200].strip()
+        only = [{"quote": quote, "line": i + 1, "source": f"{url}#L{i + 1}" if url else None}]
+        for j in range(i + 1, min(i + 4, len(lines))):
+            if re.search(r"\b(docker|wsl|virtual machine)\b", lines[j], re.I):
+                only.append({"quote": clean(lines[j]), "line": j + 1, "source": f"{url}#L{j + 1}" if url else None})
+                break
     req["os"] = {"mentioned": sorted(os_ev), "only": only, "evidence": [e for v in os_ev.values() for e in v][:3]}
+    if only:
+        m = re.search(only_rx, only_lines[0])
+        name = next(g for g in m.groups() if g).lower()
+        req["os"]["only_value"] = {"ubuntu": "linux"}.get(name, name)
 
     rt = {}
     m = re.search(r"python\s*(?:version\s*)?(?:>=|≥|\^|~=)?\s*(3\.\d{1,2})\s*(\+|or (later|higher|newer)|and above)?", low)
