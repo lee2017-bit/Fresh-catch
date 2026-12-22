@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-21T00:28:02+00:00",
+ "generated_at": "2026-12-22T01:38:50+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -14,7 +14,7 @@
    "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
    "version": "3.7.0",
    "license": "MIT",
-   "stars": 5360,
+   "stars": 5359,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
    "readme": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md",
    "call": [
@@ -122,7 +122,7 @@
    "description": "MCP server for advanced web search using Tavily",
    "version": "0.2.15",
    "license": "MIT",
-   "stars": 2538,
+   "stars": 2542,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
    "readme": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md",
    "call": [
@@ -251,7 +251,7 @@
    "description": "Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.",
    "version": "3.46.0",
    "license": "MIT",
-   "stars": 8110,
+   "stars": 8123,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
    "readme": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md",
    "call": [
@@ -433,7 +433,7 @@
    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
    "version": "2.2.0",
    "license": "MIT",
-   "stars": 1648,
+   "stars": 1653,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
    "readme": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md",
    "call": [
@@ -561,7 +561,7 @@
    "description": "Up-to-date docs for AI agents",
    "version": "4.9.15",
    "license": "MIT",
-   "stars": 66739,
+   "stars": 66786,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
    "readme": "https://github.com/upstash/context7/blob/master/README.md",
    "call": [
@@ -699,7 +699,7 @@
    "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
    "version": "0.25.1",
    "license": "MIT",
-   "stars": 21755,
+   "stars": 21917,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
    "readme": "https://github.com/apify/apify-mcp-server/blob/master/README.md",
    "call": [
@@ -925,7 +925,7 @@
    "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
    "version": "0.28.1",
    "license": "MIT",
-   "stars": 620,
+   "stars": 621,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.ankimcp%2Fanki-mcp-server/versions/latest",
    "readme": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md",
    "call": [
@@ -1043,7 +1043,7 @@
    "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
    "version": "1.0.0",
    "license": "MIT",
-   "stars": 390,
+   "stars": 392,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.botdirectory%2Fbotdirectory/versions/latest",
    "readme": "https://github.com/elie222/botdirectory.ai/blob/main/README.md",
    "call": [
@@ -1335,7 +1335,7 @@
    "description": ">",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1401,7 +1401,7 @@
    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1469,7 +1469,7 @@
    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1537,7 +1537,7 @@
    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1603,7 +1603,7 @@
    "description": "|-",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1722,7 +1722,7 @@
    "description": ">",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1788,7 +1788,7 @@
    "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
    "license": null,
    "license_note": null,
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1856,7 +1856,7 @@
    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of conte",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1928,7 +1928,7 @@
    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1996,7 +1996,7 @@
    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2062,7 +2062,7 @@
    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2133,7 +2133,7 @@
    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210244,
+   "stars": 210591,
    "source": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2205,7 +2205,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217196,
+   "stars": 217801,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2275,7 +2275,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217196,
+   "stars": 217801,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2341,7 +2341,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217196,
+   "stars": 217801,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2407,7 +2407,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217196,
+   "stars": 217801,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2487,7 +2487,7 @@
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145150,
+   "stars": 145295,
    "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2574,7 +2574,7 @@
    "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145150,
+   "stars": 145295,
    "source": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2644,7 +2644,7 @@
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145150,
+   "stars": 145295,
    "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2746,7 +2746,7 @@
    "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145150,
+   "stars": 145295,
    "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2838,7 +2838,7 @@
    "description": ">-",
    "license": "MIT",
    "license_note": null,
-   "stars": 131693,
+   "stars": 132089,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2904,7 +2904,7 @@
    "description": ">-",
    "license": "MIT",
    "license_note": null,
-   "stars": 131693,
+   "stars": 132089,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2984,7 +2984,7 @@
    "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
    "license": "MIT",
    "license_note": null,
-   "stars": 131693,
+   "stars": 132089,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3052,7 +3052,7 @@
    "description": "Use with character directions in Taste Skill for original figures that teach an interaction or react to state.",
    "license": "MIT",
    "license_note": null,
-   "stars": 131693,
+   "stars": 132089,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3120,7 +3120,7 @@
    "description": "",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123610,
+   "stars": 123742,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3208,7 +3208,7 @@
    "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123610,
+   "stars": 123742,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/2026/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3287,7 +3287,7 @@
    "description": ">-",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123610,
+   "stars": 123742,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3429,7 +3429,7 @@
    "description": ">-",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123610,
+   "stars": 123742,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3510,7 +3510,7 @@
    "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123328,
+   "stars": 123553,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3578,7 +3578,7 @@
    "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123328,
+   "stars": 123553,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3653,7 +3653,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 123328,
+   "stars": 123553,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3775,7 +3775,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 123328,
+   "stars": 123553,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3841,7 +3841,7 @@
    "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build and attach Camo-safe dual-theme story or static diagrams w",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 112728,
+   "stars": 113038,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3918,7 +3918,7 @@
    "description": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified card",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 112728,
+   "stars": 113038,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3989,7 +3989,7 @@
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97178,
+   "stars": 97301,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4064,7 +4064,7 @@
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97178,
+   "stars": 97301,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4137,7 +4137,7 @@
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "license": "MIT",
    "license_note": null,
-   "stars": 97178,
+   "stars": 97301,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4206,7 +4206,7 @@
    "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
    "license": "MIT",
    "license_note": null,
-   "stars": 97178,
+   "stars": 97301,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",

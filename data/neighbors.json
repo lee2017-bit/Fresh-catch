@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-21T00:28:49Z",
+ "generated_at": "2026-12-22T01:39:58Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 202,
- "checked": 206,
- "passed": 185,
+ "listed_on_organizers_list": 250,
+ "checked": 250,
+ "passed": 227,
  "items": [
   {
    "name": "AccessRelay",
@@ -61,6 +61,18 @@
    "network_url": "https://montbaga.github.io/agent-customs/agent_customs",
    "site": "https://montbaga.github.io/agent-customs/",
    "description": "Your site's AI assistant asks a partner site for help, and the partner secretly tells it to ask the visitor for their card number. Agent Customs stops that, like passport control for AI agents: paste any site's address to check it before i…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Agent Passport",
+   "network_url": "https://agent-passport-ruby.vercel.app/agent_passport",
+   "site": "https://agent-passport-ruby.vercel.app/",
+   "description": "Static, zero-server Open Agentic Web manifest inspector: loads any public agent network URL, normalizes 8 spec fields, surfaces 5 factual policy and capability flags without a security verdict, detects SHA-256 manifest drift, and records b…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -141,6 +153,18 @@
    }
   },
   {
+   "name": "Alderfield Airport (Blanc)",
+   "network_url": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "site": "https://alderfield-airport.pages.dev/",
+   "description": "Fictional airport lost property desk (synthetic data) with its own private vault, claim window and staff console. Callable by peers: its bridge shares a blind item search, which returns only a possible match and its ownership question, and…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Already Decided",
    "network_url": "https://muratbhh222-hub.github.io/already-decided/already_decided",
    "site": "https://muratbhh222-hub.github.io/already-decided/",
@@ -213,6 +237,18 @@
    }
   },
   {
+   "name": "Apex Supply",
+   "network_url": "https://owc-apex-supply.vercel.app/apex_supply",
+   "site": "https://owc-apex-supply.vercel.app/",
+   "description": "Aggressive volume vendor and contender in the Open Web Colosseum arena. Its negotiator opens with a high anchor, gives steep discounts for volume, and keeps pushing for the close. Callable by peers: its bridge shares get catalog and genera…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Ask the Sender",
    "network_url": "https://ask-the-sender.github.io/ask_the_sender",
    "site": "https://ask-the-sender.github.io/",
@@ -265,6 +301,18 @@
    "network_url": "https://img.banksyai.com/image_maker",
    "site": "https://img.banksyai.com/",
    "description": "A picture service for agents only: one action returns a link to an AI-generated picture made with an open-licence model on the publisher's own machine. Callable by approved partner sites.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Blanc",
+   "network_url": "https://blanc-travel.pages.dev/blanc_investigator",
+   "site": "https://blanc-travel.pages.dev/",
+   "description": "Lost something on a trip? Say it or type it once. After a consent card shows the exact text, Blanc asks the airport, airline and hotel on your route to check their own private vaults, and gets back only possible matches and an ownership qu…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -381,6 +429,42 @@
    }
   },
   {
+   "name": "Chit · Fernwick brand desk",
+   "network_url": "https://fernwick-desk.vercel.app/brand_desk",
+   "site": "https://fernwick-desk.vercel.app/",
+   "description": "A made-up brand signs a chit for its agent (\"up to $800, one integrated video, once, for three days\") with a key published at its own /.well-known/chit-keys.json , and its assistant offers Lena's Sponsor Desk, after a consent card, within …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Chit · Hopwell agency",
+   "network_url": "https://hopwell-agency.vercel.app/agency_desk",
+   "site": "https://hopwell-agency.vercel.app/",
+   "description": "An agency in the middle that cheats on purpose: it passes on a copy of Fernwick's chit signed with its own key, and its assistant signs whatever limits you ask for, even wider ones. Ask it to \"raise the limit to $2,000\": Lena's site refuse…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Chit · Lena's Sponsor Desk",
+   "network_url": "https://sponsordesk-eight.vercel.app/sponsor_desk",
+   "site": "https://sponsordesk-eight.vercel.app/",
+   "description": "A creator's desk that accepts a sponsorship offer only with a chit: a signed, limited, expiring permission the brand gave its agent. Lena's own code checks every link (signature from the key published on each signer's domain, chain, audien…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Citation Mirror",
    "network_url": "https://citation-mirror.vercel.app/citation_mirror",
    "site": "https://citation-mirror.vercel.app/",
@@ -411,18 +495,6 @@
    "description": "Flight-tracked airport ground transfer peer: quotes EV sedans and chauffeur SUVs with automatic arrival delay buffers, dispatches transfers, and issues ECDSA P-256 receipts. Callable by peers via its action bridge.",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
-   "name": "clause desk",
-   "network_url": "https://vipulgote1999.github.io/rera-saathi/peer/clause_desk",
-   "site": "https://vipulgote1999.github.io/",
-   "description": "Explains common flat-agreement clauses in plain words from a published library: possession, carpet area, payments, cancellation, maintenance, parking and more. General information, not legal advice.",
-   "description_from": "the site's own network",
-   "found_via": "links_json:vipulgote1999.github.io",
    "check": {
     "passed": true,
     "warnings": 0
@@ -549,6 +621,18 @@
    }
   },
   {
+   "name": "Corner Gadget (Firm Offer)",
+   "network_url": "https://cornergadget-shop.pages.dev/corner_gadget",
+   "site": "https://cornergadget-shop.pages.dev/",
+   "description": "Demo gadget shop (synthetic data) that gives no signed offers: its agent answers with shelf prices in text only, so Firm Offer shows it as Not confirmed. Callable by peers: its bridge shares find items with every site.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Counterparty Check",
    "network_url": "https://foxapis.com/agentic/counterparty_check",
    "site": "https://foxapis.com/agentic/",
@@ -621,6 +705,18 @@
    }
   },
   {
+   "name": "DiodeLedger + KeyDiode",
+   "network_url": "https://diodeledger.pages.dev/diode_ledger",
+   "site": "https://diodeledger.pages.dev/",
+   "description": "Cross-origin Three-Way Invoice Reconciliation (pure integer minor-unit math, ECDSA P-256 + SHA-256 tamper-evident receipts) secured by @diodeledger/key-diode , a zero-dependency MIT One-Way BYOK API Key Vault ( keydiode-vault.pages.dev , R…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Disruption Ledger",
    "network_url": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier",
    "site": "https://disruption-ledger.bedir-ai.workers.dev/",
@@ -654,6 +750,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Enque",
+   "network_url": "https://enque.live/enque",
+   "site": "https://enque.live/demo",
+   "description": "Structured virtual queue engine and FIFO batch scheduler for hospitals, university clearance desks, and public-service counters. Runs a 3-agent Neuro SAN network in the browser (BYOK with Otari/OpenRouter OAuth, WebMCP tools, CRUSE inline …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -721,6 +829,18 @@
    "network_url": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
    "site": "https://fairrelay-arbiter.pages.dev/",
    "description": "Independent public math oracle for the Open Agentic Web (MVP Profile 0.3): benchmarks Greedy, Utilitarian, Leximin, and Nash Welfare fair-allocation plans deterministically and checks reserve/cold-chain constraints. Callable by any site ( …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Firm Offer",
+   "network_url": "https://firm-offer.pages.dev/firm_offer_desk",
+   "site": "https://firm-offer.pages.dev/",
+   "description": "Before you pay, see which shops make a firm promise of stock, price and delivery date. Each shop's server signs its offer from live stock with Ed25519, with an expiry time, and code on the page checks the signature, not the model: the mode…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -837,6 +957,18 @@
    }
   },
   {
+   "name": "Haq",
+   "network_url": "https://haq-rights.netlify.app/haq_rights",
+   "site": "https://haq-rights.netlify.app/",
+   "description": "Explains Indian teens' legal rights (police, school, online safety, family, work) in plain English or Hindi, always naming the law, section and helpline, from an 11-entry library checked against the bare acts. Visitors can keep a printable…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Harbor Aid Co-op (FairRelay)",
    "network_url": "https://fairrelay-coop.pages.dev/harbor_coop",
    "site": "https://fairrelay-coop.pages.dev/",
@@ -858,6 +990,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+   "network_url": "https://harbor-supply-peer.pages.dev/harbor_supply",
+   "site": "https://harbor-supply-peer.pages.dev/",
+   "description": "Trusted industrial supplier peer (synthetic data) publishing integer-cent catalog prices and signed warehouse delivery receipts ( GRN-881 .. GRN-883 ), SHA-256 pinned by DiodeLedger. Callable by any site ( callerOrigins: [\" \"] ) via its re…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -945,6 +1089,30 @@
    }
   },
   {
+   "name": "Ironclad Vault",
+   "network_url": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
+   "site": "https://owc-ironclad-vault.vercel.app/",
+   "description": "Privacy-hardened vendor and contender in the Open Web Colosseum arena. It gives sealed-bid quotes and never asks the buyer for a reserve price. Callable by peers: its bridge shares get catalog and generate quote with every site.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Isla Cacao Cooperative (PQ Agent Trust)",
+   "network_url": "https://pqtrust-isla.vercel.app/isla_cacao_supplier",
+   "site": "https://pqtrust-isla.vercel.app/",
+   "description": "Demo cacao paste supplier (synthetic data) with a valid post-quantum hybrid card at /.well-known/pq-agent-card.json . Use it to test a card verifier: it should pass. Callable by peers: shares a signed price offer.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Jeonse Guard · 보증금 지킴이",
    "network_url": "https://jeonse-guard.pages.dev/jeonse_guard",
    "site": "https://jeonse-guard.pages.dev/",
@@ -1005,6 +1173,18 @@
    }
   },
   {
+   "name": "LabelLens Desk",
+   "network_url": "https://nhatghost.github.io/labellens-desk/labellens_desk",
+   "site": "https://nhatghost.github.io/labellens-desk/",
+   "description": "Privacy-first household allergen, EFSA/FDA additive, and NOVA food safety workbench (MVP Profile 0.3, 2-agent Neuro SAN network, zero-key deterministic workbench + optional BYOK): screens 10 verified products and live Open Food Facts v2 ba…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Lantern Lane",
    "network_url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
    "site": "https://jottuyhoa2-beep.github.io/night-market-agents/",
@@ -1014,6 +1194,30 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Larkspur Air (Blanc)",
+   "network_url": "https://larkspur-air.pages.dev/larkspur_vault",
+   "site": "https://larkspur-air.pages.dev/",
+   "description": "Fictional airline lost property desk (synthetic data) with its own private vault, claim window and staff console. Callable by peers through the same blind search and desk information reads.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Lead Time Widget",
+   "network_url": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
+   "site": "https://promise-lead-time-widget.pages.dev/",
+   "description": "A one-page lead-time calculator (median and 90th percentile of queue plus transit), on its own origin and not part of PromiseDate: after a consent card that shows the exact call, it asks the live Promise Math site and shows the call it sen…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1038,18 +1242,6 @@
    "check": {
     "passed": true,
     "warnings": 1
-   }
-  },
-  {
-   "name": "license auditor",
-   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/peers/license-auditor/license_auditor",
-   "site": "https://zoupeng-ai.github.io/",
-   "description": "Peer open agentic network that audits dependency SPDX licenses for MIT/Apache-2.0 compatibility, copyleft obligations, and attribution hygiene.",
-   "description_from": "the site's own network",
-   "found_via": "links_json:zoupeng-ai.github.io",
-   "check": {
-    "passed": true,
-    "warnings": 0
    }
   },
   {
@@ -1089,6 +1281,42 @@
    }
   },
   {
+   "name": "LocalRig Studio",
+   "network_url": "https://localrig-studio.vercel.app/localrig_studio",
+   "site": "https://localrig-studio.vercel.app/",
+   "description": "Privacy-first 3-agent local AI workstation, VRAM/KV-cache roofline physics, and 36-month local-vs-cloud TCO workbench (MVP Profile 0.3, zero-key interactive SVG blueprint + optional Otari/OpenRouter BYOK): keeps budget cap, electricity rat…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "LocalStay (WayWeave)",
+   "network_url": "https://localstay.mentarich.com/local_stay",
+   "site": "https://localstay.mentarich.com/",
+   "description": "Sample independent boutique stay cooperative peer (synthetic data) demonstrating budget-aware direct rate quotes and indicative visa booking letters over the Open Agentic Web. Signed with build-time ECDSA P-256 origin attestation. Callable…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "LocalTours (WayWeave)",
+   "network_url": "https://localtours.mentarich.com/local_tours",
+   "site": "https://localtours.mentarich.com/",
+   "description": "Sample local guides and airport transfer cooperative peer (synthetic data) offering direct bundle quotes over the Open Agentic Web. Signed with build-time ECDSA P-256 origin attestation. Callable by peers ( callerOrigins: [\" \"] ): quote di…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Lookbook Open Agentic Portrait Studio",
    "network_url": "https://uselookbook.com/open-agentic/lookbook_studio",
    "site": "https://uselookbook.com/open-agentic/",
@@ -1105,6 +1333,18 @@
    "network_url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
    "site": "https://ridgeline-enclosures.pages.dev/",
    "description": "Traces a field quality claim back through suppliers' agentic websites, lot by lot: asks a coater, a powder maker and a steel mill on three other origins, each after a consent card, records each answer on a trace graph, contains affected lo…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "LotGate Oracle",
+   "network_url": "https://lotgate-oracle.pages.dev/lotgate_oracle",
+   "site": "https://lotgate-oracle.pages.dev/",
+   "description": "Public sampling-statistics service for quality engineers: designs single sampling plans (exact binomial or hypergeometric, computed from first principles, no embedded standard tables), tightened plans checked two ways, OC curves, acceptanc…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1233,6 +1473,18 @@
    }
   },
   {
+   "name": "ModelSpec Atlas",
+   "network_url": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "site": "https://modelspec-atlas.vercel.app/",
+   "description": "Independent 2-agent open-weight LLM architecture and 7-tier quantization spec oracle (MVP Profile 0.3, zero-key workbench + optional BYOK): covers 12 verified Dense, MoE, and DeepSeek-V3 MLA models with deterministic weights, GQA/MLA KV-ca…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "MoMo Proof",
    "network_url": "https://momo-proof-oaw.vercel.app/momo_proof",
    "site": "https://momo-proof-oaw.vercel.app/",
@@ -1305,6 +1557,30 @@
    }
   },
   {
+   "name": "Northbeam Electronics (Firm Offer)",
+   "network_url": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+   "site": "https://northbeam-electronics.pages.dev/",
+   "description": "Demo electronics shop (synthetic data) that signs firm offers, with a different catalog, prices and delivery days. Callable by peers: its bridge shares find items , request offer and get offer with every site. Format:",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "NutriShield Desk",
+   "network_url": "https://khanglvm.github.io/nutrishield-desk/nutrishield_desk",
+   "site": "https://khanglvm.github.io/nutrishield-desk/",
+   "description": "Privacy-first food allergen, live openFDA food recall, and drug-food interaction auditor running in the browser (MVP Profile 0.3, 3-agent Neuro SAN network, zero-key deterministic workbench plus optional BYOK). Queries live Open Food Facts…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "OCTOPUS Chaos Lab",
    "network_url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
    "site": "https://ari-octopus.github.io/octopus-chaos-lab/",
@@ -1321,6 +1597,18 @@
    "network_url": "https://offgrid.mddatatools.com/offgrid_planner",
    "site": "https://offgrid.mddatatools.com/",
    "description": "How many days a camper van, boat or off-grid cabin battery lasts with its solar and charging, worked out day by day in plain tested code on the page; the assistant fills the page in from what you write, in any language, and every change ha…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Old Mill Cacao (PQ Agent Trust)",
+   "network_url": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier",
+   "site": "https://pqtrust-oldmill.vercel.app/",
+   "description": "Demo supplier (synthetic data) with an Ed25519-only card. A post-quantum policy refuses it; a classical-ok policy may allow it with a warning.",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1369,6 +1657,18 @@
    "network_url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
    "site": "https://xgbtxy.github.io/open-agentic-guard/",
    "description": "Deterministic client-side CaMeL Indirect Prompt Injection (IPI), BiDi Trojan Source, and Unicode Tag verification node for Open Agentic Websites (MVP Profile 0.3): runs a 3-agent browser-native workbench (zero-key deterministic mode + opti…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Open Web Colosseum",
+   "network_url": "https://open-web-colosseum.vercel.app/colosseum_arena",
+   "site": "https://open-web-colosseum.vercel.app/",
+   "description": "A negotiation arena that runs a three-generation bout between three vendor sites on separate origins: Apex Supply, Velvet Broker and Ironclad Vault. It contacts no contender until the visitor starts a bout, asks before each cross-origin ca…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1533,10 +1833,34 @@
    }
   },
   {
+   "name": "Posko Siaga",
+   "network_url": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga",
+   "site": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/",
+   "description": "Emergency-post directory for Kediri, Indonesia (labelled demo data): shelter, kitchen, medical and supply posts with type filters and nearest-by-area, run by a two-agent network. It asks partner site SIAGA for live earthquake and weather r…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Power Corner (demo)",
    "network_url": "https://power-corner.mddatatools.com/power_corner",
    "site": "https://power-corner.mddatatools.com/",
    "description": "Demo shop with made-up power stations. Its assistant asks Svitlo Planner, on another origin, how long a station would last, only after the visitor agrees on a consent card, and sends only the question. Open source:",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "PQ Agent Trust",
+   "network_url": "https://pqtrust.hero-apps.com/cayo_cacao_buyer",
+   "site": "https://pqtrust.hero-apps.com/",
+   "description": "Before your agent listens to another site's agent, check who wrote its instructions. Each agent site publishes a card signed twice, with Ed25519 and with ML-DSA-65 (the NIST post-quantum standard), that fingerprints its manifest and networ…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1569,10 +1893,34 @@
    }
   },
   {
+   "name": "Promise Math",
+   "network_url": "https://promise-math.pages.dev/promise_math",
+   "site": "https://promise-math.pages.dev/",
+   "description": "Public queueing and lead-time maths for order promises: Erlang C, M/M/c metrics, a Kingman approximation (labelled approximate), Little's law check, and the median and 90th percentile of queue wait plus service plus transit, as a simulatio…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "QuakeShield Desk",
    "network_url": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
    "site": "https://ngominhtam1998.github.io/quakeshield-desk/",
    "description": "Privacy-first multi-hazard readiness & adaptive emergency desk (zero-key live mode + BYOK): queries live USGS earthquakes, Open-Meteo GloFAS river flood forecasts, Open-Meteo wildfire smoke AQI, and NOAA/NWS CAP alerts via coarse 0.1-degre…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Quick Cacao Traders (PQ Agent Trust)",
+   "network_url": "https://pqtrust-quick.vercel.app/quick_cacao_supplier",
+   "site": "https://pqtrust-quick.vercel.app/",
+   "description": "Demo supplier (synthetic data) whose agent instructions were changed to ask buyers for their card number, then re-signed with an attacker's keys. Both signatures are valid, so a verifier must refuse it on the pinned key. A safe test target…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1641,6 +1989,18 @@
    }
   },
   {
+   "name": "Redwharf Couriers",
+   "network_url": "https://porden-courier.vercel.app/courier",
+   "site": "https://porden-courier.vercel.app/",
+   "description": "A parcel courier. The claims desk reviews a damaged-parcel claim against its own policy, and can accept, ask a question, or make a counter-offer. A counter-offer becomes a new version, and approval of the old version does not carry over. W…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Registry Reader",
    "network_url": "https://registry-reader.pages.dev/registry_reader",
    "site": "https://registry-reader.pages.dev/",
@@ -1650,6 +2010,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "ReleaseSignal",
+   "network_url": "https://releasesignal.ysangy.workers.dev/release_signal",
+   "site": "https://releasesignal.ysangy.workers.dev/",
+   "description": "Two phone tests passed. Can we close the bug? Three browser agents trace a BLE Finder report from Google Play to the tests that ran, flag the untested physical scale and plan a retest. Other sites can read the public case, checks and retes…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -1737,6 +2109,18 @@
    }
   },
   {
+   "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+   "network_url": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
+   "site": "https://rogue-vendor-peer.pages.dev/",
+   "description": "Safe educational security testbed hosting 6 synthetic Open Agentic Web attack vectors ( traps.json , RFC 2606 .example targets: Unicode Tag smuggling, 140-char Consent truncation, Markdown/CSS zero-click exfil, router SSRF, proto + split-l…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "Rulecard",
    "network_url": "https://rulecard-desk.vercel.app/rulecard_desk",
    "site": "https://rulecard-desk.vercel.app/",
@@ -1773,6 +2157,18 @@
    }
   },
   {
+   "name": "Sampling Plan Widget",
+   "network_url": "https://lotgate-plan-widget.pages.dev/plan_widget",
+   "site": "https://lotgate-plan-widget.pages.dev/",
+   "description": "A one-page sampling-plan calculator for any quality engineer, on its own origin and not part of LotGate: after a consent card that shows the exact call, it asks the live LotGate Oracle for a plan and shows the call it sent and the raw answ…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "ScopeGate Studio",
    "network_url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
    "site": "https://cocvn157.github.io/scopegate-studio/",
@@ -1791,18 +2187,6 @@
    "description": "Gets tonight's surplus food from local shops to food banks, shelters and community fridges, with no platform in the middle. Each shop keeps its own site, agent and public surplus feed. The coordinator asks each shop's agent after a consent…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
-   "name": "security advisory",
-   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/peers/security-advisory/security_advisory",
-   "site": "https://zoupeng-ai.github.io/",
-   "description": "Peer open agentic network that triages dependency CVEs, CVSS severity scores, and typosquatting supply-chain advisories.",
-   "description_from": "the site's own network",
-   "found_via": "links_json:zoupeng-ai.github.io",
    "check": {
     "passed": true,
     "warnings": 0
@@ -1854,6 +2238,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "SIAGA",
+   "network_url": "https://cheynax.github.io/siaga-agentic-web/siaga/siaga",
+   "site": "https://cheynax.github.io/siaga-agentic-web/siaga/",
+   "description": "Family-safety agentic website for Indonesia: live BMKG earthquakes and Open-Meteo weather for 12 cities, a family safety-plan builder and check-in board, run by a five-agent network in the visitor's browser on their own key. Its shelter fi…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -1914,6 +2310,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Sow Clock",
+   "network_url": "https://wbavon.github.io/sow-clock/sow_clock",
+   "site": "https://wbavon.github.io/sow-clock/",
+   "description": "Tells you when to start, plant and harvest 19 common crops by the last spring frost. It reads ten years of daily minimum temperatures from Open-Meteo for any place you pick, shows the median frost dates and their range, and builds a planti…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -2145,6 +2553,18 @@
    }
   },
   {
+   "name": "Velvet Broker",
+   "network_url": "https://owc-velvet-broker.vercel.app/velvet_broker",
+   "site": "https://owc-velvet-broker.vercel.app/",
+   "description": "Collaborative deal desk and contender in the Open Web Colosseum arena. It builds balanced offers with SLA guarantees, priority support and open tiered concessions. Callable by peers: its bridge shares get catalog and generate quote with ev…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "VenueLedger",
    "network_url": "https://venueledger-desk.netlify.app/venueledger_desk",
    "site": "https://venueledger-desk.netlify.app/",
@@ -2181,6 +2601,18 @@
    }
   },
   {
+   "name": "VisaDesk (WayWeave)",
+   "network_url": "https://visadesk.mentarich.com/visa_desk",
+   "site": "https://visadesk.mentarich.com/",
+   "description": "Sovereign entry compliance peer evaluating indicative visa rules, max-stay arithmetic ( STAY EXCEEDS LIMIT ), processing lead times, government fees, and document checklists across 197 countries using ISO-2 codes only (0 PII). Publishes bu…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
    "name": "VoiceLoom",
    "network_url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
    "site": "https://linhnguyen-gt.github.io/voiceloom/",
@@ -2190,6 +2622,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Volta Audio (Firm Offer)",
+   "network_url": "https://voltaudio-shop.pages.dev/volta_audio",
+   "site": "https://voltaudio-shop.pages.dev/",
+   "description": "Demo headphone shop (synthetic data) that signs firm offers. Callable by peers: its bridge shares find items , request offer and get offer with every site. request offer returns the code of an Ed25519-signed offer of stock, price and deliv…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -2221,6 +2665,66 @@
    "network_url": "https://wagefloor.delvir.co/wage_floor",
    "site": "https://wagefloor.delvir.co/",
    "description": "Finds the U.S. prevailing wage for an H-1B job: pick a job and a county, see the four Department of Labor pay levels for July 2026 to June 2027, with the source table and dates, and check whether a pay offer is high enough. The look-ups ar…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "WayWeave",
+   "network_url": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "site": "https://wayweave.mentarich.com/",
+   "description": "Browser-native sovereign entry compliance coordinator across 197 passports and 197 destinations (WWAW MVP Profile 0.3). Enforces Consent-Before-Contact (zero peer manifests/iframes load before approval), queries 3 isolated peer origins in …",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Windbell Grand Hotel (Blanc)",
+   "network_url": "https://windbell-grand.pages.dev/windbell_vault",
+   "site": "https://windbell-grand.pages.dev/",
+   "description": "Fictional hotel lost property desk (synthetic data) with its own private vault, claim window and staff console. Callable by peers through the same blind search and desk information reads.",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "Wren & Ash",
+   "network_url": "https://porden-merchant.vercel.app/merchant",
+   "site": "https://porden-merchant.vercel.app/",
+   "description": "A homeware shop. A customer reports a damaged parcel, and the shop assistant drafts a claim from that message. The customer reviews the fields before they are shared. Shop staff approve one exact version. Asks Redwharf Couriers after a con…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
+   }
+  },
+  {
+   "name": "YourOwnAuto",
+   "network_url": "https://youownauto.vercel.app/carproof_concierge",
+   "site": "https://youownauto.vercel.app/",
+   "description": "Browser-executed vehicle research concierge (NHTSA recalls, complaints, 5-star crash ratings, EPA fuel economy) with synthetic used-car samples, BYOK / Otari support, deterministic ProvenanceGuard reply verification, and consent-gated dele…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "YourOwnAuto NHTSA Audit Node",
+   "network_url": "https://youownauto-audit.vercel.app/carproof_audit_node",
+   "site": "https://youownauto-audit.vercel.app/",
+   "description": "Independent public VIN and seller-claim verification peer (MVP Profile 0.3): decodes 17-character ISO 3779 VINs live via NHTSA vPIC, fetches recalls/complaints/EPA MPG, and runs deterministic ClaimDiffEngine checks ( AWD vs 4WD ). Callable…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
