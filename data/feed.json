@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-23T01:27:17+00:00",
+ "generated_at": "2026-12-23T05:44:35+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -23,11 +23,11 @@
     "open-source"
    ],
    "license": "MIT",
-   "stars": 40232,
-   "forks": 6742,
+   "stars": 40541,
+   "forks": 6780,
    "created_at": "2026-12-15T00:03:35Z",
-   "pushed_at": "2026-12-23T01:18:26Z",
-   "stars_per_day": 4992.7,
+   "pushed_at": "2026-12-23T05:30:01Z",
+   "stars_per_day": 4921.9,
    "readme": "https://github.com/walidboulanouar/freefall/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -121,11 +121,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 31544,
-   "forks": 2601,
+   "stars": 31733,
+   "forks": 2623,
    "created_at": "2026-12-17T15:10:54Z",
    "pushed_at": "2026-12-17T18:59:46Z",
-   "stars_per_day": 5811.3,
+   "stars_per_day": 5659.8,
    "readme": "https://github.com/anthropics/rattle/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -171,11 +171,11 @@
    "language": null,
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 22060,
-   "forks": 611,
+   "stars": 22407,
+   "forks": 620,
    "created_at": "2026-12-19T13:24:49Z",
    "pushed_at": "2026-12-19T13:25:03Z",
-   "stars_per_day": 6299.8,
+   "stars_per_day": 6088.2,
    "readme": "https://github.com/the-shop/mitnc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -219,11 +219,11 @@
     "watchos"
    ],
    "license": "GPL-3.0",
-   "stars": 18979,
-   "forks": 2146,
+   "stars": 19227,
+   "forks": 2175,
    "created_at": "2026-12-09T12:52:57Z",
-   "pushed_at": "2026-12-22T23:14:07Z",
-   "stars_per_day": 1403.4,
+   "pushed_at": "2026-12-23T05:42:23Z",
+   "stars_per_day": 1403.2,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -308,11 +308,11 @@
    "language": "C",
    "topics": [],
    "license": "AGPL-3.0",
-   "stars": 10607,
-   "forks": 1363,
+   "stars": 10687,
+   "forks": 1378,
    "created_at": "2026-12-17T08:51:46Z",
    "pushed_at": "2026-12-22T22:00:32Z",
-   "stars_per_day": 1863.7,
+   "stars_per_day": 1820.6,
    "readme": "https://github.com/jonathanmuller/NoModem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -352,11 +352,11 @@
     "rl-environment"
    ],
    "license": "MIT",
-   "stars": 9040,
-   "forks": 870,
+   "stars": 9071,
+   "forks": 875,
    "created_at": "2026-12-06T05:12:35Z",
    "pushed_at": "2026-12-22T04:15:22Z",
-   "stars_per_day": 536.7,
+   "stars_per_day": 532.9,
    "readme": "https://github.com/HKUDS/Game-Anything/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -434,11 +434,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 7764,
-   "forks": 368,
+   "stars": 7833,
+   "forks": 371,
    "created_at": "2026-12-11T04:21:45Z",
-   "pushed_at": "2026-12-23T01:27:01Z",
-   "stars_per_day": 653.6,
+   "pushed_at": "2026-12-23T05:30:25Z",
+   "stars_per_day": 649.6,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -525,11 +525,11 @@
     "linux"
    ],
    "license": "MIT",
-   "stars": 7451,
-   "forks": 1087,
+   "stars": 7533,
+   "forks": 1103,
    "created_at": "2026-12-14T22:23:08Z",
-   "pushed_at": "2026-12-23T01:26:28Z",
-   "stars_per_day": 916.7,
+   "pushed_at": "2026-12-23T05:42:00Z",
+   "stars_per_day": 906.9,
    "readme": "https://github.com/saadkamal/opensky/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -611,11 +611,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 6828,
-   "forks": 989,
+   "stars": 6917,
+   "forks": 1004,
    "created_at": "2026-12-15T16:09:30Z",
    "pushed_at": "2026-12-22T14:56:05Z",
-   "stars_per_day": 924.3,
+   "stars_per_day": 914.2,
    "readme": "https://github.com/azakhary/humanoit/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -653,6 +653,79 @@
    "flags": []
   },
   {
+   "id": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "language": "Rust",
+   "topics": [],
+   "license": "Apache-2.0",
+   "stars": 5539,
+   "forks": 694,
+   "created_at": "2026-12-07T06:58:03Z",
+   "pushed_at": "2026-12-22T01:24:34Z",
+   "stars_per_day": 347.3,
+   "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "line": 45,
+       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
+      },
+      {
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "line": 45,
+       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
+      },
+      {
+       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
+       "line": 45,
+       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
+      }
+     ]
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.12",
+      "evidence": [
+       {
+        "quote": "When decompiled functions are recompiled and run against the original machine code, 1,203 of 1,600 of Zword's agree on every input, against Ghidra's 988, Borer's 922 and Kuna's 779. On each binary but",
+        "line": 73,
+        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L73"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "scoop install zword",
+     "cargo install --locked --path . --bin zword --bin zword-mcp",
+     "cargo build --locked --release --bin zword-mcp --target-dir gui/target",
+     "cargo build --locked --release --manifest-path gui/Cargo.toml --target-dir gui/target"
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "cli"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
@@ -670,11 +743,11 @@
     "macos"
    ],
    "license": "Apache-2.0",
-   "stars": 5479,
-   "forks": 620,
+   "stars": 5539,
+   "forks": 625,
    "created_at": "2026-12-15T09:45:49Z",
-   "pushed_at": "2026-12-22T14:40:43Z",
-   "stars_per_day": 715.9,
+   "pushed_at": "2026-12-23T05:31:27Z",
+   "stars_per_day": 707.2,
    "readme": "https://github.com/lymvista/DeskDive/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -754,11 +827,11 @@
     "faceless-youtube"
    ],
    "license": "MIT",
-   "stars": 5415,
-   "forks": 867,
+   "stars": 5493,
+   "forks": 875,
    "created_at": "2026-12-06T11:32:02Z",
    "pushed_at": "2026-12-20T11:53:42Z",
-   "stars_per_day": 326.6,
+   "stars_per_day": 327.8,
    "readme": "https://github.com/doorlessai/explainer-video/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -796,79 +869,6 @@
    "flags": []
   },
   {
-   "id": "sai2fast/zword",
-   "url": "https://github.com/sai2fast/zword",
-   "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-   "language": "Rust",
-   "topics": [],
-   "license": "Apache-2.0",
-   "stars": 5314,
-   "forks": 664,
-   "created_at": "2026-12-07T06:58:03Z",
-   "pushed_at": "2026-12-22T01:24:34Z",
-   "stars_per_day": 337.0,
-   "readme": "https://github.com/sai2fast/zword/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
-       "line": 45,
-       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
-      },
-      {
-       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
-       "line": 45,
-       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
-      },
-      {
-       "quote": "🦀 Self-contained Rust. No JVM, no Python and no project setup. Run it on Linux, macOS or Windows, on a laptop, in CI or in a container.",
-       "line": 45,
-       "source": "https://github.com/sai2fast/zword/blob/main/README.md#L45"
-      }
-     ]
-    },
-    "runtimes": {
-     "python_min": {
-      "value": "3.12",
-      "evidence": [
-       {
-        "quote": "When decompiled functions are recompiled and run against the original machine code, 1,203 of 1,600 of Zword's agree on every input, against Ghidra's 988, Borer's 922 and Kuna's 779. On each binary but",
-        "line": 73,
-        "source": "https://github.com/sai2fast/zword/blob/main/README.md#L73"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "scoop install zword",
-     "cargo install --locked --path . --bin zword --bin zword-mcp",
-     "cargo build --locked --release --bin zword-mcp --target-dir gui/target",
-     "cargo build --locked --release --manifest-path gui/Cargo.toml --target-dir gui/target"
-    ],
-    "kinds": [
-     "mcp_server",
-     "agent_skill",
-     "cli"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
    "description": "Curated list of awesome Claude trading resources.",
@@ -878,11 +878,11 @@
     "claude"
    ],
    "license": "NOASSERTION",
-   "stars": 4790,
+   "stars": 4795,
    "forks": 710,
    "created_at": "2026-12-08T10:52:45Z",
    "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 327.9,
+   "stars_per_day": 324.3,
    "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -909,55 +909,6 @@
    ]
   },
   {
-   "id": "51bodila/quant-trading-math",
-   "url": "https://github.com/51bodila/quant-trading-math",
-   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-   "language": "Python",
-   "topics": [
-    "algorithmic-trading",
-    "black-scholes",
-    "python",
-    "quant",
-    "quant-interview",
-    "quantitative-finance"
-   ],
-   "license": "MIT",
-   "stars": 4147,
-   "forks": 898,
-   "created_at": "2026-12-09T22:03:13Z",
-   "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 315.6,
-   "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "pip install git+https://github.com/51bodila/quant-trading-math",
-     "pip install -e \".[dev]\""
-    ],
-    "kinds": [
-     "mcp_server",
-     "agent_skill",
-     "cli",
-     "library",
-     "model"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "anomalyco/blood",
    "url": "https://github.com/anomalyco/blood",
    "description": "A stupidly fast language for building anything.",
@@ -972,11 +923,11 @@
     "systems-programming"
    ],
    "license": "MIT",
-   "stars": 3972,
-   "forks": 74,
+   "stars": 4572,
+   "forks": 101,
    "created_at": "2026-12-12T01:26:58Z",
-   "pushed_at": "2026-12-23T01:27:11Z",
-   "stars_per_day": 361.1,
+   "pushed_at": "2026-12-23T05:44:28Z",
+   "stars_per_day": 409.0,
    "readme": "https://github.com/anomalyco/blood/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -1030,6 +981,55 @@
    "flags": []
   },
   {
+   "id": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+   "language": "Python",
+   "topics": [
+    "algorithmic-trading",
+    "black-scholes",
+    "python",
+    "quant",
+    "quant-interview",
+    "quantitative-finance"
+   ],
+   "license": "MIT",
+   "stars": 4148,
+   "forks": 899,
+   "created_at": "2026-12-09T22:03:13Z",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "stars_per_day": 311.4,
+   "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "pip install git+https://github.com/51bodila/quant-trading-math",
+     "pip install -e \".[dev]\""
+    ],
+    "kinds": [
+     "mcp_server",
+     "agent_skill",
+     "cli",
+     "library",
+     "model"
+    ]
+   },
+   "flags": []
+  },
+  {
    "id": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
@@ -1047,11 +1047,11 @@
     "live2d"
    ],
    "license": "AGPL-3.0",
-   "stars": 3917,
-   "forks": 447,
+   "stars": 3935,
+   "forks": 449,
    "created_at": "2026-12-09T12:17:22Z",
    "pushed_at": "2026-12-22T08:54:05Z",
-   "stars_per_day": 289.1,
+   "stars_per_day": 286.7,
    "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1096,11 +1096,11 @@
    "language": null,
    "topics": [],
    "license": null,
-   "stars": 3843,
-   "forks": 182,
+   "stars": 3851,
+   "forks": 184,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 265.6,
+   "stars_per_day": 262.9,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1150,11 +1150,11 @@
     "vulkan"
    ],
    "license": "MIT",
-   "stars": 3752,
+   "stars": 3753,
    "forks": 342,
    "created_at": "2026-12-08T11:49:20Z",
-   "pushed_at": "2026-12-22T15:12:00Z",
-   "stars_per_day": 257.6,
+   "pushed_at": "2026-12-23T05:39:47Z",
+   "stars_per_day": 254.5,
    "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1230,11 +1230,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 3457,
-   "forks": 258,
+   "stars": 3468,
+   "forks": 261,
    "created_at": "2026-12-04T00:52:37Z",
    "pushed_at": "2026-12-19T17:03:18Z",
-   "stars_per_day": 181.7,
+   "stars_per_day": 180.6,
    "readme": "https://github.com/xikhar/pixelcore/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1288,11 +1288,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 3448,
+   "stars": 3447,
    "forks": 1778,
    "created_at": "2026-12-05T14:06:06Z",
    "pushed_at": "2026-12-22T18:56:36Z",
-   "stars_per_day": 197.3,
+   "stars_per_day": 195.3,
    "readme": "https://github.com/Covex-Code/covex-neuron/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1334,11 +1334,11 @@
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 3416,
-   "forks": 375,
+   "stars": 3421,
+   "forks": 376,
    "created_at": "2026-12-05T06:13:39Z",
    "pushed_at": "2026-12-15T18:33:23Z",
-   "stars_per_day": 191.9,
+   "stars_per_day": 190.3,
    "readme": "https://github.com/MiniMax-AI/MFlashKV/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1384,77 +1384,17 @@
    "flags": []
   },
   {
-   "id": "RitOnchain/awesome-free-ai-apis",
-   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-   "language": "Python",
-   "topics": [
-    "awesome-list",
-    "free-llm-api"
-   ],
-   "license": "NOASSERTION",
-   "stars": 3356,
-   "forks": 402,
-   "created_at": "2026-12-10T15:21:20Z",
-   "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 270.2,
-   "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "AMD Radeon Cloud (Token Factory) 7 free models, no card 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests… 📱 Phone ✅ — 7",
-       "line": 163,
-       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L163"
-      }
-     ],
-     "vendors": [
-      "amd"
-     ]
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": [
-      {
-       "quote": "Merkium 🆕 All of Merkium's own models are available through the API at no charge 30 requests/minute per API key (HTTP 429 with Retry-After) ✉️ Email ✅ — 7",
-       "line": 107,
-       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L107"
-      },
-      {
-       "quote": "Pollinations.ai 5 free models, no card API key required (anonymous access removed); no card · Free usage paid from… ✉️ Email ✅ — 5",
-       "line": 111,
-       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L111"
-      }
-     ]
-    },
-    "install": [],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [
-    "no_clear_license"
-   ]
-  },
-  {
    "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
    "language": "C++",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 3303,
-   "forks": 498,
+   "stars": 3391,
+   "forks": 508,
    "created_at": "2026-12-16T14:12:21Z",
-   "pushed_at": "2026-12-23T00:02:43Z",
-   "stars_per_day": 510.6,
+   "pushed_at": "2026-12-23T03:28:39Z",
+   "stars_per_day": 510.1,
    "readme": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1510,6 +1450,66 @@
    ]
   },
   {
+   "id": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+   "language": "Python",
+   "topics": [
+    "awesome-list",
+    "free-llm-api"
+   ],
+   "license": "NOASSERTION",
+   "stars": 3361,
+   "forks": 403,
+   "created_at": "2026-12-10T15:21:20Z",
+   "pushed_at": "2026-12-10T21:54:21Z",
+   "stars_per_day": 266.8,
+   "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "AMD Radeon Cloud (Token Factory) 7 free models, no card 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests… 📱 Phone ✅ — 7",
+       "line": 163,
+       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L163"
+      }
+     ],
+     "vendors": [
+      "amd"
+     ]
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "Merkium 🆕 All of Merkium's own models are available through the API at no charge 30 requests/minute per API key (HTTP 429 with Retry-After) ✉️ Email ✅ — 7",
+       "line": 107,
+       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L107"
+      },
+      {
+       "quote": "Pollinations.ai 5 free models, no card API key required (anonymous access removed); no card · Free usage paid from… ✉️ Email ✅ — 5",
+       "line": 111,
+       "source": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md#L111"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
    "id": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
    "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
@@ -1527,11 +1527,11 @@
     "rendering"
    ],
    "license": "MIT",
-   "stars": 3062,
-   "forks": 272,
+   "stars": 3160,
+   "forks": 280,
    "created_at": "2026-12-18T20:56:48Z",
    "pushed_at": "2026-12-22T14:39:51Z",
-   "stars_per_day": 731.2,
+   "stars_per_day": 723.7,
    "readme": "https://github.com/Bndrwe/bob/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1625,11 +1625,11 @@
     "terminal-multiplexer"
    ],
    "license": "MIT",
-   "stars": 2867,
-   "forks": 272,
+   "stars": 2896,
+   "forks": 275,
    "created_at": "2026-12-08T23:15:03Z",
-   "pushed_at": "2026-12-22T23:54:09Z",
-   "stars_per_day": 203.5,
+   "pushed_at": "2026-12-23T05:36:18Z",
+   "stars_per_day": 202.9,
    "readme": "https://github.com/stencil-hq/tern/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1716,11 +1716,11 @@
     "typescript"
    ],
    "license": "Apache-2.0",
-   "stars": 2831,
-   "forks": 96,
+   "stars": 2856,
+   "forks": 98,
    "created_at": "2026-12-10T07:24:56Z",
-   "pushed_at": "2026-12-23T01:24:35Z",
-   "stars_per_day": 222.0,
+   "pushed_at": "2026-12-23T05:43:08Z",
+   "stars_per_day": 220.9,
    "readme": "https://github.com/future-agi/omega/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1846,17 +1846,54 @@
    "flags": []
   },
   {
+   "id": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "language": "Python",
+   "topics": [],
+   "license": null,
+   "stars": 2852,
+   "forks": 321,
+   "created_at": "2026-12-21T06:15:06Z",
+   "pushed_at": "2026-12-23T03:56:02Z",
+   "stars_per_day": 1441.3,
+   "readme": "https://github.com/21ar/open-ui/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
    "id": "petergpt/cpp-3d-styles",
    "url": "https://github.com/petergpt/cpp-3d-styles",
    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 2824,
-   "forks": 379,
+   "stars": 2832,
+   "forks": 381,
    "created_at": "2026-12-11T16:31:45Z",
    "pushed_at": "2026-12-20T09:30:06Z",
-   "stars_per_day": 248.3,
+   "stars_per_day": 245.2,
    "readme": "https://github.com/petergpt/cpp-3d-styles/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1895,11 +1932,11 @@
    "language": "Rust",
    "topics": [],
    "license": "MIT",
-   "stars": 2795,
+   "stars": 2798,
    "forks": 197,
    "created_at": "2026-12-06T10:15:16Z",
-   "pushed_at": "2026-12-22T22:27:38Z",
-   "stars_per_day": 168.0,
+   "pushed_at": "2026-12-23T05:33:55Z",
+   "stars_per_day": 166.4,
    "readme": "https://github.com/QwinkleTee/fastsh/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1941,54 +1978,17 @@
    "flags": []
   },
   {
-   "id": "21ar/open-ui",
-   "url": "https://github.com/21ar/open-ui",
-   "description": "",
-   "language": "Swift",
-   "topics": [],
-   "license": null,
-   "stars": 2728,
-   "forks": 308,
-   "created_at": "2026-12-21T06:15:06Z",
-   "pushed_at": "2026-12-22T06:04:38Z",
-   "stars_per_day": 1515.4,
-   "readme": "https://github.com/21ar/open-ui/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [
-    "no_clear_license"
-   ]
-  },
-  {
    "id": "SirilLM/siri-llm",
    "url": "https://github.com/SirilLM/siri-llm",
    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2629,
-   "forks": 309,
+   "stars": 2645,
+   "forks": 310,
    "created_at": "2026-12-16T14:01:50Z",
    "pushed_at": "2026-12-20T03:08:52Z",
-   "stars_per_day": 406.0,
+   "stars_per_day": 397.5,
    "readme": "https://github.com/SirilLM/siri-llm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2036,11 +2036,11 @@
     "llm"
    ],
    "license": "MIT",
-   "stars": 2534,
-   "forks": 237,
+   "stars": 2550,
+   "forks": 238,
    "created_at": "2026-12-08T11:07:44Z",
    "pushed_at": "2026-12-21T07:15:31Z",
-   "stars_per_day": 173.6,
+   "stars_per_day": 172.6,
    "readme": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2109,11 +2109,11 @@
    "language": "Objective-C",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 2512,
-   "forks": 442,
+   "stars": 2519,
+   "forks": 445,
    "created_at": "2026-12-11T20:58:48Z",
    "pushed_at": "2026-12-11T23:09:26Z",
-   "stars_per_day": 224.6,
+   "stars_per_day": 221.6,
    "readme": "https://github.com/lostfnm/hotd0g/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2142,11 +2142,11 @@
    "language": "Python",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 2501,
-   "forks": 328,
+   "stars": 2518,
+   "forks": 331,
    "created_at": "2026-12-07T12:41:56Z",
-   "pushed_at": "2026-12-10T06:09:27Z",
-   "stars_per_day": 161.0,
+   "pushed_at": "2026-12-23T04:33:34Z",
+   "stars_per_day": 160.3,
    "readme": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2154,8 +2154,8 @@
      "evidence": [
       {
        "quote": "8 NVIDIA GPUs for the bundled configs (≥32 GB VRAM each recommended)",
-       "line": 80,
-       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L80"
+       "line": 97,
+       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L97"
       }
      ],
      "vendors": [
@@ -2167,8 +2167,8 @@
      "evidence": [
       {
        "quote": "8 NVIDIA GPUs for the bundled configs (≥32 GB VRAM each recommended)",
-       "line": 80,
-       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L80"
+       "line": 97,
+       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L97"
       }
      ]
     },
@@ -2180,8 +2180,8 @@
      "evidence": [
       {
        "quote": "Use a Python 3.14 environment on a Linux GPU server:",
-       "line": 95,
-       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L95"
+       "line": 112,
+       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L112"
       }
      ]
     },
@@ -2191,8 +2191,8 @@
       "evidence": [
        {
         "quote": "Use a Python 3.14 environment on a Linux GPU server:",
-        "line": 95,
-        "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L95"
+        "line": 112,
+        "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L112"
        }
       ]
      }
@@ -2202,13 +2202,13 @@
      "evidence": [
       {
        "quote": "DashScope API key and a browser with WebCodecs H.264 support",
-       "line": 82,
-       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L82"
+       "line": 99,
+       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L99"
       },
       {
        "quote": "Run this in the environment you installed above. When prompted, enter your DashScope API key from Alibaba Cloud Model Studio.",
-       "line": 169,
-       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L169"
+       "line": 186,
+       "source": "https://github.com/shengshu-ai/Vidu-S3/blob/main/README.md#L186"
       }
      ]
     },
@@ -2246,11 +2246,11 @@
     "vphone"
    ],
    "license": "NOASSERTION",
-   "stars": 2500,
+   "stars": 2507,
    "forks": 284,
    "created_at": "2026-12-06T02:37:02Z",
-   "pushed_at": "2026-12-23T00:24:37Z",
-   "stars_per_day": 147.5,
+   "pushed_at": "2026-12-23T02:32:32Z",
+   "stars_per_day": 146.3,
    "readme": "https://github.com/atomsprout/vphone-windows/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2328,11 +2328,11 @@
    "language": "Python",
    "topics": [],
    "license": null,
-   "stars": 2444,
-   "forks": 274,
+   "stars": 2461,
+   "forks": 277,
    "created_at": "2026-12-16T21:24:57Z",
    "pushed_at": "2026-12-17T01:41:57Z",
-   "stars_per_day": 396.2,
+   "stars_per_day": 387.7,
    "readme": "https://github.com/emberian/swarmholler/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2402,11 +2402,11 @@
     "wasm"
    ],
    "license": "MIT",
-   "stars": 2314,
-   "forks": 272,
+   "stars": 2319,
+   "forks": 273,
    "created_at": "2026-12-06T06:16:11Z",
    "pushed_at": "2026-12-21T13:54:24Z",
-   "stars_per_day": 137.7,
+   "stars_per_day": 136.6,
    "readme": "https://github.com/Aditya1404Sal/wasmdroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2470,11 +2470,11 @@
    "language": "Python",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 2291,
+   "stars": 2298,
    "forks": 250,
    "created_at": "2026-12-04T11:00:47Z",
    "pushed_at": "2026-12-22T12:25:48Z",
-   "stars_per_day": 123.2,
+   "stars_per_day": 122.4,
    "readme": "https://github.com/datawhalechina/how-agentic/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2525,11 +2525,11 @@
     "dsh-plugin"
    ],
    "license": "Apache-2.0",
-   "stars": 2217,
-   "forks": 442,
+   "stars": 2247,
+   "forks": 449,
    "created_at": "2026-12-14T16:35:31Z",
-   "pushed_at": "2026-12-23T01:09:29Z",
-   "stars_per_day": 264.9,
+   "pushed_at": "2026-12-23T05:42:59Z",
+   "stars_per_day": 262.9,
    "readme": "https://github.com/nexu-io/opentv/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2620,11 +2620,11 @@
    "language": "TypeScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2211,
-   "forks": 68,
+   "stars": 2217,
+   "forks": 69,
    "created_at": "2026-12-10T17:27:35Z",
    "pushed_at": "2026-12-22T21:16:28Z",
-   "stars_per_day": 179.3,
+   "stars_per_day": 177.2,
    "readme": "https://github.com/anomalyco/tear/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -2673,11 +2673,11 @@
    "language": "Python",
    "topics": [],
    "license": "MIT",
-   "stars": 2040,
-   "forks": 351,
+   "stars": 2054,
+   "forks": 354,
    "created_at": "2026-12-19T10:07:18Z",
    "pushed_at": "2026-12-19T10:30:45Z",
-   "stars_per_day": 560.6,
+   "stars_per_day": 538.0,
    "readme": "https://github.com/khanhduytran0/3uFPSync/blob/main/README.md",
    "requirements": {
     "gpu": {
