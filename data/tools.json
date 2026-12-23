@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-23T06:31:12+00:00",
+ "generated_at": "2026-12-23T06:33:06+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -2202,7 +2202,7 @@
    "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find",
    "license": "MIT",
    "license_note": null,
-   "stars": 218456,
+   "stars": 218457,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2272,7 +2272,7 @@
    "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
    "license": "MIT",
    "license_note": null,
-   "stars": 218456,
+   "stars": 218457,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2338,7 +2338,7 @@
    "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\".",
    "license": "MIT",
    "license_note": null,
-   "stars": 218456,
+   "stars": 218457,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2404,7 +2404,7 @@
    "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
    "license": "MIT",
    "license_note": null,
-   "stars": 218456,
+   "stars": 218457,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2835,7 +2835,7 @@
    "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132571,
+   "stars": 132572,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2901,7 +2901,7 @@
    "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132571,
+   "stars": 132572,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2981,7 +2981,7 @@
    "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132571,
+   "stars": 132572,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3049,7 +3049,7 @@
    "description": "Use with character directions in Taste Skill for original figures that teach an interaction or react to state.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132571,
+   "stars": 132572,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3419,7 +3419,7 @@
    "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123805,
+   "stars": 123807,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3487,7 +3487,7 @@
    "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123805,
+   "stars": 123807,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3562,7 +3562,7 @@
    "description": "Manage a Paperclip company as a user via chat. Use when the user wants onboarding, company or agent management, approvals, task monitoring, cost oversight, work product review, or help finding things in the Paperclip web UI.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123805,
+   "stars": 123807,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3684,7 +3684,7 @@
    "description": "Decide whether Paperclip work needs delegation, and connect justified tasks with owners and real dependencies. Use when turning an authorized plan into work.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123805,
+   "stars": 123807,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3898,7 +3898,7 @@
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97421,
+   "stars": 97422,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3973,7 +3973,7 @@
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97421,
+   "stars": 97422,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4046,7 +4046,7 @@
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "license": "MIT",
    "license_note": null,
-   "stars": 97421,
+   "stars": 97422,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4115,7 +4115,7 @@
    "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
    "license": "MIT",
    "license_note": null,
-   "stars": 97421,
+   "stars": 97422,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",

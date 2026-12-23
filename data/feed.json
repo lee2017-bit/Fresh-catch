@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-23T06:30:38+00:00",
+ "generated_at": "2026-12-23T06:32:38+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -23,11 +23,11 @@
     "open-source"
    ],
    "license": "MIT",
-   "stars": 40606,
-   "forks": 6791,
+   "stars": 40610,
+   "forks": 6792,
    "created_at": "2026-12-15T00:03:35Z",
    "pushed_at": "2026-12-23T05:30:01Z",
-   "stars_per_day": 4910.8,
+   "stars_per_day": 4910.4,
    "readme": "https://github.com/walidboulanouar/freefall/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -124,11 +124,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 31771,
+   "stars": 31772,
    "forks": 2628,
    "created_at": "2026-12-17T15:10:54Z",
    "pushed_at": "2026-12-17T18:59:46Z",
-   "stars_per_day": 5634.4,
+   "stars_per_day": 5633.2,
    "readme": "https://github.com/anthropics/rattle/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -174,11 +174,11 @@
    "language": null,
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 22475,
+   "stars": 22479,
    "forks": 621,
    "created_at": "2026-12-19T13:24:49Z",
    "pushed_at": "2026-12-19T13:25:03Z",
-   "stars_per_day": 6054.1,
+   "stars_per_day": 6052.9,
    "readme": "https://github.com/the-shop/mitnc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -222,7 +222,7 @@
     "watchos"
    ],
    "license": "GPL-3.0",
-   "stars": 19269,
+   "stars": 19272,
    "forks": 2179,
    "created_at": "2026-12-09T12:52:57Z",
    "pushed_at": "2026-12-23T06:27:37Z",
@@ -315,7 +315,7 @@
    "forks": 1380,
    "created_at": "2026-12-17T08:51:46Z",
    "pushed_at": "2026-12-22T22:00:32Z",
-   "stars_per_day": 1814.1,
+   "stars_per_day": 1813.7,
    "readme": "https://github.com/jonathanmuller/NoModem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -437,11 +437,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 7837,
+   "stars": 7838,
    "forks": 371,
    "created_at": "2026-12-11T04:21:45Z",
    "pushed_at": "2026-12-23T05:30:25Z",
-   "stars_per_day": 648.2,
+   "stars_per_day": 648.3,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -537,8 +537,8 @@
    "stars": 7553,
    "forks": 1105,
    "created_at": "2026-12-14T22:23:08Z",
-   "pushed_at": "2026-12-23T06:25:15Z",
-   "stars_per_day": 905.8,
+   "pushed_at": "2026-12-23T06:31:08Z",
+   "stars_per_day": 905.6,
    "readme": "https://github.com/saadkamal/opensky/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -620,7 +620,7 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 6934,
+   "stars": 6935,
    "forks": 1005,
    "created_at": "2026-12-15T16:09:30Z",
    "pushed_at": "2026-12-22T14:56:05Z",
@@ -669,7 +669,7 @@
    "topics": [],
    "license": "Apache-2.0",
    "stars": 5568,
-   "forks": 700,
+   "forks": 701,
    "created_at": "2026-12-07T06:58:03Z",
    "pushed_at": "2026-12-22T01:24:34Z",
    "stars_per_day": 348.4,
@@ -745,7 +745,7 @@
    "forks": 628,
    "created_at": "2026-12-15T09:45:49Z",
    "pushed_at": "2026-12-23T06:27:30Z",
-   "stars_per_day": 705.6,
+   "stars_per_day": 705.5,
    "readme": "https://github.com/lymvista/DeskDive/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -825,11 +825,11 @@
     "faceless-youtube"
    ],
    "license": "MIT",
-   "stars": 5508,
+   "stars": 5510,
    "forks": 876,
    "created_at": "2026-12-06T11:32:02Z",
    "pushed_at": "2026-12-20T11:53:42Z",
-   "stars_per_day": 328.0,
+   "stars_per_day": 328.1,
    "readme": "https://github.com/doorlessai/explainer-video/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -926,11 +926,11 @@
     "systems-programming"
    ],
    "license": "MIT",
-   "stars": 4662,
+   "stars": 4670,
    "forks": 106,
    "created_at": "2026-12-12T01:26:58Z",
-   "pushed_at": "2026-12-23T06:29:54Z",
-   "stars_per_day": 415.8,
+   "pushed_at": "2026-12-23T06:32:33Z",
+   "stars_per_day": 416.5,
    "readme": "https://github.com/anomalyco/blood/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -1103,7 +1103,7 @@
    "forks": 184,
    "created_at": "2026-12-08T14:10:15Z",
    "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 262.5,
+   "stars_per_day": 262.4,
    "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1397,7 +1397,7 @@
    "forks": 508,
    "created_at": "2026-12-16T14:12:21Z",
    "pushed_at": "2026-12-23T03:28:39Z",
-   "stars_per_day": 509.3,
+   "stars_per_day": 509.2,
    "readme": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1530,11 +1530,11 @@
     "rendering"
    ],
    "license": "MIT",
-   "stars": 3194,
+   "stars": 3196,
    "forks": 282,
    "created_at": "2026-12-18T20:56:48Z",
    "pushed_at": "2026-12-22T14:39:51Z",
-   "stars_per_day": 726.2,
+   "stars_per_day": 726.4,
    "readme": "https://github.com/Bndrwe/bob/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1628,7 +1628,7 @@
     "terminal-multiplexer"
    ],
    "license": "MIT",
-   "stars": 2900,
+   "stars": 2901,
    "forks": 277,
    "created_at": "2026-12-08T23:15:03Z",
    "pushed_at": "2026-12-23T05:36:18Z",
@@ -1710,11 +1710,11 @@
    "language": "Python",
    "topics": [],
    "license": null,
-   "stars": 2888,
-   "forks": 321,
+   "stars": 2892,
+   "forks": 322,
    "created_at": "2026-12-21T06:15:06Z",
    "pushed_at": "2026-12-23T03:56:02Z",
-   "stars_per_day": 1436.2,
+   "stars_per_day": 1437.2,
    "readme": "https://github.com/21ar/open-ui/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1759,7 +1759,7 @@
    "stars": 2864,
    "forks": 98,
    "created_at": "2026-12-10T07:24:56Z",
-   "pushed_at": "2026-12-23T06:29:33Z",
+   "pushed_at": "2026-12-23T06:31:43Z",
    "stars_per_day": 220.9,
    "readme": "https://github.com/future-agi/omega/blob/main/README.md",
    "requirements": {
@@ -1896,7 +1896,7 @@
    "forks": 381,
    "created_at": "2026-12-11T16:31:45Z",
    "pushed_at": "2026-12-20T09:30:06Z",
-   "stars_per_day": 244.7,
+   "stars_per_day": 244.6,
    "readme": "https://github.com/petergpt/cpp-3d-styles/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1991,7 +1991,7 @@
    "forks": 310,
    "created_at": "2026-12-16T14:01:50Z",
    "pushed_at": "2026-12-20T03:08:52Z",
-   "stars_per_day": 395.6,
+   "stars_per_day": 395.5,
    "readme": "https://github.com/SirilLM/siri-llm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2039,11 +2039,11 @@
     "llm"
    ],
    "license": "MIT",
-   "stars": 2553,
+   "stars": 2554,
    "forks": 239,
    "created_at": "2026-12-08T11:07:44Z",
    "pushed_at": "2026-12-21T07:15:31Z",
-   "stars_per_day": 172.4,
+   "stars_per_day": 172.5,
    "readme": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2436,7 +2436,7 @@
    "forks": 450,
    "created_at": "2026-12-14T16:35:31Z",
    "pushed_at": "2026-12-23T06:30:17Z",
-   "stars_per_day": 262.4,
+   "stars_per_day": 262.3,
    "readme": "https://github.com/nexu-io/opentv/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2647,7 +2647,7 @@
    "forks": 155,
    "created_at": "2026-12-16T12:56:18Z",
    "pushed_at": "2026-12-21T21:27:56Z",
-   "stars_per_day": 299.0,
+   "stars_per_day": 298.9,
    "readme": "https://github.com/TiElixir/blender-anything/blob/main/README.md",
    "requirements": {
     "gpu": {
