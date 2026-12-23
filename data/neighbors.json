@@ -1,10 +1,10 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-22T02:44:10Z",
+ "generated_at": "2026-12-23T01:28:57Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 250,
+ "listed_on_organizers_list": 272,
  "checked": 250,
  "passed": 227,
  "items": [
@@ -654,18 +654,6 @@
    "check": {
     "passed": true,
     "warnings": 0
-   }
-  },
-  {
-   "name": "deadline desk",
-   "network_url": "https://deadline-desk-agent.pages.dev/deadline_desk",
-   "site": "https://deadline-desk-agent.pages.dev/",
-   "description": "Find open prize contests and hackathons you can still enter, shortlist them and get a back-planned schedule.",
-   "description_from": "the site's own network",
-   "found_via": "links_json:jdz-green.github.io",
-   "check": {
-    "passed": true,
-    "warnings": 2
    }
   },
   {
@@ -2382,6 +2370,18 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "Strategy Pre-Study Desk",
+   "network_url": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk",
+   "site": "https://robin1987china.github.io/strategy-pre-study-desk/",
+   "description": "Arithmetic pre-study desk for trading strategy ideas: checks breakeven win rate, expectancy in R, profit factor and the chance a total is positive after N trades; saves named scenarios and freezes a read-only pre-study record behind a brow…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-22T02:43:21+00:00",
+ "generated_at": "2026-12-23T01:27:50+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -14,7 +14,7 @@
    "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
    "version": "3.7.0",
    "license": "MIT",
-   "stars": 5359,
+   "stars": 5363,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
    "readme": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md",
    "call": [
@@ -122,7 +122,7 @@
    "description": "MCP server for advanced web search using Tavily",
    "version": "0.2.15",
    "license": "MIT",
-   "stars": 2542,
+   "stars": 2545,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.tavily-ai%2Ftavily-mcp/versions/latest",
    "readme": "https://github.com/tavily-ai/tavily-mcp/blob/main/README.md",
    "call": [
@@ -249,9 +249,9 @@
    "url": "https://github.com/firecrawl/firecrawl-mcp-server.git",
    "repository": "https://github.com/firecrawl/firecrawl-mcp-server.git",
    "description": "Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.",
-   "version": "3.46.0",
+   "version": "3.47.0",
    "license": "MIT",
-   "stars": 8123,
+   "stars": 8128,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.firecrawl%2Ffirecrawl-mcp-server/versions/latest",
    "readme": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md",
    "call": [
@@ -263,7 +263,7 @@
     {
      "type": "npm",
      "identifier": "firecrawl-mcp",
-     "version": "3.46.0",
+     "version": "3.47.0",
      "runtime_hint": null,
      "transport": "stdio"
     }
@@ -290,14 +290,14 @@
      "value": "mentioned",
      "evidence": [
       {
-       "quote": "… ll profile registers with default settings (feedback tools included, not running in local-keyless mode). Setting FIRECRAWL NO SEARCH FEEDBACK=1 and/or FIRECRAWL NO ENDPOINT FEEDBACK=1 removes the co",
-       "line": 46,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L46"
+       "quote": "… creator treatment cohort]( creator-rollout), 28 against a self-hosted FIRECRAWL API URL without an API key, and 26 in local keyless startup). By default firecrawl feedback is the one feedback tool l",
+       "line": 45,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L45"
       },
       {
        "quote": "Hosted MCP (keyless free tier)",
-       "line": 50,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L50"
+       "line": 49,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L49"
       }
      ]
     },
@@ -306,13 +306,13 @@
      "evidence": [
       {
        "quote": "Hosted MCP (keyless free tier)",
-       "line": 50,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L50"
+       "line": 49,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L49"
       },
       {
-       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl , map ,",
-       "line": 58,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L58"
+       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl and map",
+       "line": 57,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L57"
       }
      ]
     },
@@ -321,8 +321,8 @@
      "evidence": [
       {
        "quote": "… e desktop app and Claude Code, run this in your terminal (requires a claude.ai login on a paid plan; see Anthropic's docs):",
-       "line": 110,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L110"
+       "line": 109,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L109"
       }
      ]
     },
@@ -331,13 +331,13 @@
      "evidence": [
       {
        "quote": "Prefer OAuth or an API key whenever the human can sign up. It unlocks the full tool set and higher limits.",
-       "line": 60,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L60"
+       "line": 59,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L59"
       },
       {
        "quote": "Replace your-api-key with your Firecrawl API key. If you don't have one yet, you can create an account and get it from https://www.firecrawl.dev/app/api-keys",
-       "line": 157,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L157"
+       "line": 156,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L156"
       }
      ]
     },
@@ -346,13 +346,13 @@
      "evidence": [
       {
        "quote": "- Automatic retries and rate limiting",
-       "line": 29,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L29"
+       "line": 28,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L28"
       },
       {
-       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl , map , and agent still need a key.",
-       "line": 58,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L58"
+       "quote": "On the keyless free tier, scrape , search , and parse work without an API key (rate-limited). Other tools such as crawl and map still need a key.",
+       "line": 57,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L57"
       }
      ]
     }
@@ -373,8 +373,8 @@
      "evidence": [
       {
        "quote": "If you are using Windows and are running into issues, try cmd /c \"set FIRECRAWL API KEY=your-api-key && npx -y firecrawl-mcp@latest\"",
-       "line": 155,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L155"
+       "line": 154,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L154"
       }
      ]
     },
@@ -384,8 +384,8 @@
       "evidence": [
        {
         "quote": "docker run -i --rm -e FIRECRAWL API KEY=fc-YOUR API KEY ghcr.io/firecrawl/firecrawl-mcp-server:latest",
-        "line": 214,
-        "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L214"
+        "line": 213,
+        "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L213"
        }
       ]
      }
@@ -397,14 +397,14 @@
      ],
      "evidence": [
       {
-       "quote": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read an",
+       "quote": "Firecrawl is the open knowledge economy for AI. It connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I",
        "line": 11,
        "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L11"
       },
       {
        "quote": "- Use firecrawl credit usage to check credits left or what credits were spent on, by month or day, optionally broken down by endpoint or API key.",
-       "line": 43,
-       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L43"
+       "line": 42,
+       "source": "https://github.com/firecrawl/firecrawl-mcp-server/blob/main/README.md#L42"
       }
      ]
     },
@@ -433,7 +433,7 @@
    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
    "version": "2.2.0",
    "license": "MIT",
-   "stars": 1653,
+   "stars": 1654,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
    "readme": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md",
    "call": [
@@ -559,9 +559,9 @@
    "url": "https://context7.com",
    "repository": "https://github.com/upstash/context7",
    "description": "Up-to-date docs for AI agents",
-   "version": "4.9.15",
+   "version": "4.9.19",
    "license": "MIT",
-   "stars": 66789,
+   "stars": 66831,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
    "readme": "https://github.com/upstash/context7/blob/master/README.md",
    "call": [
@@ -573,14 +573,14 @@
     {
      "type": "npm",
      "identifier": "@upstash/context7-mcp",
-     "version": "4.9.15",
+     "version": "4.9.19",
      "runtime_hint": null,
      "transport": "stdio"
     },
     {
      "type": "mcpb",
-     "identifier": "https://github.com/upstash/context7/releases/download/mcpb-v4.9.15/context7.mcpb",
-     "version": "4.9.15",
+     "identifier": "https://github.com/upstash/context7/releases/download/mcpb-v4.9.19/context7.mcpb",
+     "version": "4.9.19",
      "runtime_hint": null,
      "transport": "stdio"
     }
@@ -697,9 +697,9 @@
    "url": "https://mcp.apify.com",
    "repository": "https://github.com/apify/apify-mcp-server",
    "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
-   "version": "0.25.1",
+   "version": "0.25.2",
    "license": "MIT",
-   "stars": 21928,
+   "stars": 22085,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
    "readme": "https://github.com/apify/apify-mcp-server/blob/master/README.md",
    "call": [
@@ -925,7 +925,7 @@
    "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
    "version": "0.28.1",
    "license": "MIT",
-   "stars": 621,
+   "stars": 623,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.ankimcp%2Fanki-mcp-server/versions/latest",
    "readme": "https://github.com/ankimcp/anki-mcp-server/blob/main/README.md",
    "call": [
@@ -1143,7 +1143,7 @@
    "url": "https://joxo.ai",
    "repository": "https://github.com/JoxoAI/joxo",
    "description": "Your agent and your teammate's agent, on one project: shared tasks, handoffs and a team chat.",
-   "version": "1.0.29",
+   "version": "1.0.31",
    "license": null,
    "stars": 53,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.joxo%2Fjoxo/versions/latest",
@@ -1332,7 +1332,7 @@
    "description": ">",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1398,7 +1398,7 @@
    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1466,7 +1466,7 @@
    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1534,7 +1534,7 @@
    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1600,7 +1600,7 @@
    "description": "|-",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1619,14 +1619,14 @@
      ],
      "evidence": [
       {
-       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. The SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the profile",
-       "line": 236,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L236"
+       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. Current SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the pro",
+       "line": 248,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L248"
       },
       {
        "quote": "When you need to call the API and ANTHROPIC API KEY is unset, don't ask the user for a key. First run ant auth status and read its Credentials block, not the Active profile: line. If the block has an ",
-       "line": 238,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L238"
+       "line": 250,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L250"
       }
      ]
     },
@@ -1651,13 +1651,13 @@
      "evidence": [
       {
        "quote": "… s get 400 invalid request error ; no Priority Tier; fast mode as in § Fast Mode; its own rate limit (Claude Mythos 5.2 shares one with the earlier Mythos models). See shared/model-migration.md - Mig",
-       "line": 214,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L214"
+       "line": 218,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L218"
       },
       {
        "quote": "response.usage.speed reports which speed was used. Fast mode has its own rate limit separate from standard rate limits; on 429, either retry after the retry-after delay or drop speed and fa",
-       "line": 332,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L332"
+       "line": 344,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L344"
       }
      ]
     }
@@ -1678,8 +1678,8 @@
       "evidence": [
        {
         "quote": "Upgrading the Anthropic SDK package itself across a major version ( anthropic 0.x - 1.x: httpx2 , awaited async .with raw response , removed deprecated parameters / aliases / Text Completions, Python ",
-        "line": 543,
-        "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L543"
+        "line": 557,
+        "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L557"
        }
       ]
      }
@@ -1690,14 +1690,14 @@
      ],
      "evidence": [
       {
-       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. The SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the profile",
-       "line": 236,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L236"
+       "quote": "An unset ANTHROPIC API KEY does NOT mean there are no credentials. Current SDKs and the ant CLI resolve credentials in this order (first match wins): ANTHROPIC API KEY - ANTHROPIC AUTH TOKEN - the pro",
+       "line": 248,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L248"
       },
       {
        "quote": "When you need to call the API and ANTHROPIC API KEY is unset, don't ask the user for a key. First run ant auth status and read its Credentials block, not the Active profile: line. If the block has an ",
-       "line": 238,
-       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L238"
+       "line": 250,
+       "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md#L250"
       }
      ]
     },
@@ -1719,7 +1719,7 @@
    "description": ">",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1785,7 +1785,7 @@
    "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
    "license": null,
    "license_note": null,
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1853,7 +1853,7 @@
    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of conte",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1925,7 +1925,7 @@
    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1993,7 +1993,7 @@
    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2059,7 +2059,7 @@
    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2130,7 +2130,7 @@
    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 210607,
+   "stars": 210946,
    "source": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2202,7 +2202,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217831,
+   "stars": 218347,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2272,7 +2272,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217831,
+   "stars": 218347,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2338,7 +2338,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217831,
+   "stars": 218347,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2404,7 +2404,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 217831,
+   "stars": 218347,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2484,7 +2484,7 @@
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145301,
+   "stars": 145441,
    "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2571,7 +2571,7 @@
    "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145301,
+   "stars": 145441,
    "source": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2641,7 +2641,7 @@
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145301,
+   "stars": 145441,
    "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2743,7 +2743,7 @@
    "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145301,
+   "stars": 145441,
    "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2835,7 +2835,7 @@
    "description": ">-",
    "license": "MIT",
    "license_note": null,
-   "stars": 132104,
+   "stars": 132473,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2901,7 +2901,7 @@
    "description": ">-",
    "license": "MIT",
    "license_note": null,
-   "stars": 132104,
+   "stars": 132473,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2981,7 +2981,7 @@
    "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132104,
+   "stars": 132473,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3049,7 +3049,7 @@
    "description": "Use with character directions in Taste Skill for original figures that teach an interaction or react to state.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132104,
+   "stars": 132473,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3117,7 +3117,7 @@
    "description": "",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123747,
+   "stars": 123871,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/openclaw/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3205,7 +3205,7 @@
    "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123747,
+   "stars": 123871,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/2026/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3284,7 +3284,7 @@
    "description": ">-",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123747,
+   "stars": 123871,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3426,7 +3426,7 @@
    "description": ">-",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123747,
+   "stars": 123871,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3507,7 +3507,7 @@
    "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123565,
+   "stars": 123760,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3575,7 +3575,7 @@
    "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
    "license": "MIT",
    "license_note": null,
-   "stars": 123565,
+   "stars": 123760,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3650,7 +3650,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 123565,
+   "stars": 123760,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3772,7 +3772,7 @@
    "description": ">",
    "license": "MIT",
    "license_note": null,
-   "stars": 123565,
+   "stars": 123760,
    "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3838,7 +3838,7 @@
    "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build and attach Camo-safe dual-theme story or static diagrams w",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 113055,
+   "stars": 113420,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3915,7 +3915,7 @@
    "description": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified card",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 113055,
+   "stars": 113420,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3986,7 +3986,7 @@
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97304,
+   "stars": 97401,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4061,7 +4061,7 @@
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97304,
+   "stars": 97401,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4134,7 +4134,7 @@
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "license": "MIT",
    "license_note": null,
-   "stars": 97304,
+   "stars": 97401,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4203,7 +4203,7 @@
    "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
    "license": "MIT",
    "license_note": null,
-   "stars": 97304,
+   "stars": 97401,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
