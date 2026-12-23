@@ -24,7 +24,7 @@ A request is one short sentence with the repository's owner/name and the idea. T
 
 ## How it stays fresh
 
-`.github/workflows/refresh.yml` runs daily: `pipeline/build_feed.py` reads the GitHub search API and READMEs by rules (no LLM, no cost), commits `data/feed.json`, and republishes GitHub Pages. In the same run, `pipeline/build_tools.py` writes `data/tools.json` from the official MCP registry and SKILL.md files on GitHub, and `pipeline/find_neighbors.mjs` reads the organizers' list of agentic websites (and one hop of passing sites' `links.json`), runs the organizers' `check_partner.mjs` (pinned to a commit) on each, and writes `data/neighbors.json` and the `neighbor_*` bindings in `links.json`. Those bindings are inert: no agent tool references them and `allowed_peers` is unchanged, so the site reads neighbors' public files and never calls their agents.
+`.github/workflows/refresh.yml` runs daily: `pipeline/build_feed.py` reads the GitHub search API and READMEs by rules (no LLM, no cost), commits `data/feed.json`, and republishes GitHub Pages. In the same run, `pipeline/build_tools.py` writes `data/tools.json` from the official MCP registry and SKILL.md files on GitHub, and `pipeline/find_neighbors.mjs` reads the organizers' list of agentic websites (and one hop of passing sites' `links.json`), runs the organizers' `check_partner.mjs` (pinned to a commit) on each, and writes `data/neighbors.json`. Neighbors are not written into `links.json`; the site reads their public files and calls only its two partners, LicenseLedger and Already Decided, after the visitor allows each call.
 
 `.github/workflows/live-check.yml` then tests the live site in headless Chromium, the deployed MCP server, and runs the organizers' partner check on this site.
 

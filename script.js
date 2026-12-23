@@ -62,7 +62,7 @@ class Page {
       .slice(0, Math.min(Math.max(limit, 1), 25))
       .map((n) => ({ name: n.name, site: n.site, network_url: n.network_url, description: n.description, description_from: n.description_from, found_via: n.found_via }));
     return { ok: true, checked_at: this.neighbors.generated_at || null, passed: this.neighbors.passed || 0, checked: this.neighbors.checked || 0,
-      note: "Listed because their public files pass the organizers' partner check. Not an endorsement, and this site never calls them.", count: list.length, results: list };
+      note: "Listed because their public files pass the organizers' partner check. Not an endorsement. Only LicenseLedger and Already Decided are ever called, and only after the visitor allows it on a card.", count: list.length, results: list };
   }
 
   /** Plain JSON snapshot of the feed facts. No profile here. */
@@ -101,6 +101,13 @@ class Page {
     return { ok: true, repo: it };
   }
 
+  /** A check's text with the saved machine's own values taken out. */
+  static withoutValues(c) {
+    const d = String(c.detail || "");
+    const word = c.result === "ok" ? "your saved machine meets it" : c.result === "blocker" ? "your saved machine falls short" : "your saved machine may fall short";
+    return d.replace(/;? the profile has (?!none\b)[^.;]*/, `; ${word}`);
+  }
+
   /** Match repos against a profile. With no profile given, use the one saved in this browser. */
   async checkFit(ids, profile) {
     const p = profile || this.loadProfile();
@@ -111,15 +118,22 @@ class Page {
       const it = all.find((x) => x.id.toLowerCase() === String(id).toLowerCase());
       out.push(it ? checkFit(it, p) : { id, verdict: "not_in_feed", checks: [] });
     }
+    // The saved machine stays in this browser: the model gets the verdicts, not the values.
+    if (!profile) for (const r of out) for (const c of r.checks || []) c.detail = Page.withoutValues(c);
     return { ok: true, matched_in: "this browser", results: out };
   }
 
   /** Ask the official MCP registry for published MCP servers on a topic. */
   async findMcpServers(query, limit = 5) {
     const url = `${REGISTRY}?${new URLSearchParams({ search: query, limit: String(Math.min(Math.max(limit, 1), 10)) })}`;
-    const res = await fetch(url);
-    if (!res.ok) return { ok: false, reason: `The MCP registry answered ${res.status}.` };
-    const data = await res.json();
+    let data;
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+      if (!res.ok) return { ok: false, reason: `The MCP registry answered ${res.status}.` };
+      data = await res.json();
+    } catch {
+      return { ok: false, reason: "The MCP registry did not answer. Nothing was found; try again later." };
+    }
     const seen = new Set();
     const servers = [];
     for (const e of data.servers || []) {
@@ -238,15 +252,15 @@ class Board {
     else if (gpu === "mentioned") out.push(["GPU mentioned", "maybe"]);
     else out.push(["GPU: README silent", "plain"]);
     if (r.ram_gb_min) out.push([`RAM ${r.ram_gb_min.value} GB+`, "maybe"]);
-    const only = (r.os && r.os.only) || [];
-    if (only.length) out.push([`${only.join(" / ")} only`, "maybe"]);
+    const onlyOs = { windows: "Windows", macos: "macOS", linux: "Linux" }[r.os && r.os.only_value];
+    if (r.os && r.os.only && r.os.only.length) out.push([onlyOs ? `${onlyOs} only` : "One OS only", "maybe"]);
     const rt = r.runtimes || {};
     if (rt.python_min) out.push([`Python ${rt.python_min.value}+`, "info"]);
     if (rt.node_min) out.push([`Node ${rt.node_min.value}+`, "info"]);
     if (rt.docker) out.push(["Docker", "info"]);
     for (const k of (r.api_keys && r.api_keys.names) || []) out.push([`Key: ${k}`, "maybe"]);
     for (const k of r.kinds || []) out.push([Board.KIND[k] || k, "kind"]);
-    if (!it.license) out.push(["No license", "stop"]);
+    if (!it.license || it.license === "NOASSERTION") out.push(["No clear license", "stop"]);
     return out;
   }
 
@@ -258,6 +272,7 @@ class Board {
     if (it.listed_as === "official" || it.listed_as === "staple") out.push([it.listed_as === "official" ? "Official" : "Well-known", "kind"]);
     if (key.value === "required") out.push([`Key needed${key.names && key.names.length ? `: ${key.names[0]}` : ""}`, "maybe"]);
     else if (key.value === "optional") out.push(["Key optional", "go"]);
+    else if (key.value === "mentioned" && key.names && key.names.length) out.push([`Key mentioned: ${key.names[0]}`, "maybe"]);
     if (a.keyless && a.keyless.value === "mentioned") out.push(["Works without a key", "go"]);
     if (a.free_tier && a.free_tier.value === "mentioned") out.push(["Free tier mentioned", "go"]);
     if (a.paid && a.paid.value === "mentioned") out.push(["Paid plans mentioned", "maybe"]);
@@ -274,7 +289,8 @@ class Board {
   static toolCard(it, fit) {
     const li = Board.el("li", "catch tool" + (fit ? ` v-${fit.verdict}` : ""));
     if (fit && Board.VERDICT[fit.verdict]) {
-      const [label, tone] = Board.VERDICT[fit.verdict];
+      const silent = fit.checks.length === 1 && fit.checks[0].check === "coverage";
+      const [label, tone] = silent ? ["README says nothing", "plain"] : Board.VERDICT[fit.verdict];
       li.append(Board.el("p", `stamp t-${tone}`, label));
     }
     const h = Board.el("h3");
@@ -307,7 +323,8 @@ class Board {
   static card(it, fit) {
     const li = Board.el("li", "catch" + (fit ? ` v-${fit.verdict}` : ""));
     if (fit && Board.VERDICT[fit.verdict]) {
-      const [label, tone] = Board.VERDICT[fit.verdict];
+      const silent = fit.checks.length === 1 && fit.checks[0].check === "coverage";
+      const [label, tone] = silent ? ["README says nothing", "plain"] : Board.VERDICT[fit.verdict];
       li.append(Board.el("p", `stamp t-${tone}`, label));
     }
     const h = Board.el("h3");
@@ -349,9 +366,9 @@ function wireAskButtons() {
     e.preventDefault();
     const id = btn.dataset.ask || (App.page.feed && App.page.feed.items[0] && App.page.feed.items[0].id) || "";
     if (!id) return;
-    const question = `Can I use ${id}? Check that it runs on my machine, then its license and known CVEs.`;
+    const question = `Can I use ${id}? Check that it runs on my machine, then its license and known CVEs, then whether its maintainers have already decided against supporting my setup.`;
     const input = document.querySelector("#ns-input");
-    document.querySelector("#assistant")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    document.querySelector("#assistant")?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     if (input) {
       input.value = question;
       input.dispatchEvent(new Event("input", { bubbles: true }));

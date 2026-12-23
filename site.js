@@ -11,6 +11,9 @@
  * confirmation dialog, written for the visitor.
  */
 export class AssistantMount {
+  static PARTNER_HOSTS = new Set(["kevin9327.github.io", "muratbhh222-hub.github.io"]);
+  static LEAKS = [/\b\d+(?:\.\d+)?\s*(?:gb|gib|mb)\b/i, /\bv?ram\b/i, /\b[A-Z][A-Z0-9]*_(?:API_)?(?:KEY|TOKEN|SECRET)\b/, /\bsk-[\w-]{8,}/];
+
   /**
    * The first chat message once the visitor has a key: what the assistant can do here.
    */
@@ -134,6 +137,10 @@ export class AssistantMount {
    *   allows the call when this returns nothing.
    */
   static async consent(info) {
+    // Code, not only the prompt, keeps what leaves this page small: only the two partner
+    // sites, one line the card shows whole, and no memory sizes or key names.
+    const refusal = AssistantMount.refusal(info);
+    if (refusal) throw new Error(`Fresh Catch did not contact ${info.peerLabel || info.peerOrigin}: ${refusal}.`);
     // defaultConsent() adds the card at once. The card has no role, and the stylesheet
     // hides the status line while it waits, so name the card and focus its title.
     const answer = AssistantMount.defaultConsent(info);
@@ -141,7 +148,20 @@ export class AssistantMount {
     const decision = await answer;
     // Answering the card removes its buttons, so focus may fall to the page body.
     AssistantMount.keepFocusInChat();
-    return decision;
+    // Every partner call gets its own card: "Always allow" counts as one "Allow".
+    return decision === "always" ? "allow" : decision;
+  }
+
+  /**
+   * Why this page will not contact a partner with this request, or "" when it may ask.
+   * A thrown reason reaches the model as a tool error it can fix, not as a visitor's "no".
+   */
+  static refusal(info) {
+    if (!AssistantMount.PARTNER_HOSTS.has(info.peerOrigin)) return `this page asks only LicenseLedger and Already Decided, not ${info.peerOrigin}`;
+    const text = String(info.requestText || "");
+    if (text.length > 140) return `the request is ${text.length} characters and the card shows 140; send one line with owner/name and the question`;
+    if (AssistantMount.LEAKS.some((rx) => rx.test(text))) return "the request holds a memory size or a key name; send only owner/name and the question";
+    return "";
   }
 
   /**

@@ -52,7 +52,8 @@ export function checkFit(repo, profile = {}) {
     const gpu = r.gpu || { value: "unknown", evidence: [] };
     const vendors = gpu.vendors || [];
     if (gpu.value === "required") {
-      if (!profile.gpu || profile.gpu === "none") add("gpu", "blocker", "The README expects a GPU and the profile has none.", gpu.evidence);
+      if (!profile.gpu) add("gpu", "unknown", "The README expects a GPU; the profile does not say whether it has one.", gpu.evidence);
+      else if (profile.gpu === "none") add("gpu", "blocker", "The README expects a GPU and the profile has none.", gpu.evidence);
       else if (vendors.length && !vendors.includes(profile.gpu)) add("gpu", "unknown", `The README mentions ${vendors.join(", ")} GPUs; the profile has ${profile.gpu}.`, gpu.evidence);
       else add("gpu", "ok", "A GPU is expected and the profile has one.", gpu.evidence);
     } else if (gpu.value === "mentioned" && (!profile.gpu || profile.gpu === "none")) {
@@ -63,7 +64,7 @@ export function checkFit(repo, profile = {}) {
     if (r.vram_gb_min) {
       const need = r.vram_gb_min.value;
       if (profile.vram_gb == null) add("vram", "unknown", `Needs about ${need} GB of GPU memory; the profile does not say.`, r.vram_gb_min.evidence);
-      else add("vram", profile.vram_gb >= need ? "ok" : "blocker", `Needs about ${need} GB of GPU memory; the profile has ${profile.vram_gb} GB.`, r.vram_gb_min.evidence);
+      else add("vram", profile.vram_gb >= need ? "ok" : gpu.value === "required" ? "blocker" : "unknown", `Needs about ${need} GB of GPU memory; the profile has ${profile.vram_gb} GB.`, r.vram_gb_min.evidence);
     }
     if (r.ram_gb_min && profile.ram_gb != null) {
       const need = r.ram_gb_min.value;
@@ -96,9 +97,12 @@ export function checkFit(repo, profile = {}) {
     if (missing.length) add("api_keys", "unknown", `Mentions ${missing.join(", ")}, which the profile does not list.`, r.api_keys.evidence);
   }
   if (repo.access) accessChecks(repo, profile, add);
-  if (!repo.license) add("license", "unknown", repo.license_note ? `License terms are in the skill's own note: “${repo.license_note}”` : "No clear license on GitHub.");
-  else if ((profile.avoid_licenses || []).includes(repo.license)) add("license", "blocker", `License ${repo.license} is on the owner's avoid list.`);
+  const lic = String(repo.license || "").trim().toLowerCase();
+  const avoid = (profile.avoid_licenses || []).map((a) => String(a).trim().toLowerCase()).filter(Boolean);
+  if (!lic || lic === "noassertion") add("license", "unknown", repo.license_note ? `License terms are in the skill's own note: “${repo.license_note}”` : "No clear license on GitHub.");
+  else if (avoid.some((a) => lic === a || lic.startsWith(`${a}-`))) add("license", "blocker", `License ${repo.license} is on the owner's avoid list.`);
   for (const f of repo.flags || []) if (f === "star_spike_low_forks") add("popularity", "unknown", "Stars rose very fast with few forks; check the project before trusting it.");
+  if (!checks.length) add("coverage", "unknown", "The README states nothing this board can check against your machine. Silence is not proof that it runs.");
   const worst = checks.reduce((w, c) => Math.max(w, ORDER[c.result]), 0);
   return { id: repo.id, verdict: ["can_use", "check_first", "cannot_use"][worst], checks };
 }

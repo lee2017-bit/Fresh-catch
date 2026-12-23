@@ -552,7 +552,7 @@ class AgentifiedSiteTest {
     const answer = AssistantMount.consent({
       kind: "network",
       peerLabel: "Partner Site",
-      peerOrigin: "partner.example",
+      peerOrigin: "kevin9327.github.io",
       requestText: "What do you offer?",
     });
     assert.equal(newest.card.getAttribute("role"), "group");
@@ -584,7 +584,7 @@ class AgentifiedSiteTest {
       const answer = AssistantMount.consent({
         kind: "network",
         peerLabel: "Partner Site",
-        peerOrigin: "partner.example",
+        peerOrigin: "kevin9327.github.io",
         requestText: "What do you offer?",
       });
       assert.equal(newest.card.getAttribute("role"), "group");
@@ -632,6 +632,28 @@ test("front agent reads page state through a website tool", AgentifiedSiteTest.t
 test("each irreversible action has its own dialog words", AgentifiedSiteTest.testDialogWordsAreFilledIn);
 test("the page has no template text left", AgentifiedSiteTest.testAssistantSectionIsFilledIn);
 test("the consent card gets focus, and focus then returns to the chat", AgentifiedSiteTest.testConsentFocusesTheCardThenTheChat);
+test("the page refuses partner requests that are long, go elsewhere or carry machine details, and never remembers Always", async () => {
+  const shown = [];
+  const saved = AssistantMount.defaultConsent;
+  AssistantMount.defaultConsent = async (info) => { shown.push(info); return "always"; };
+  document.provide("#ns-msgs .ns-consent", []);
+  document.provide("#ns-input", [new StubElement("textarea")]);
+  try {
+    const ask = (peerOrigin, requestText) => AssistantMount.consent({ kind: "network", peerLabel: "P", peerOrigin, requestText });
+    // The organizers' Stage 1 turn and the site's own questions get a card.
+    assert.equal(await ask("kevin9327.github.io", "Please ask your partner site for help."), "allow");
+    assert.equal(await ask("muratbhh222-hub.github.io", "Did anthropics/rattle maintainers already decide on Windows support?"), "allow");
+    assert.equal(shown.length, 2, "A card was not shown for an allowed request.");
+    await assert.rejects(ask("third.example", "Hi"), /asks only LicenseLedger and Already Decided/);
+    await assert.rejects(ask("kevin9327.github.io", "x".repeat(141)), /card shows 140/);
+    await assert.rejects(ask("kevin9327.github.io", "Can I run owner/name with 6 GB VRAM?"), /memory size or a key name/);
+    await assert.rejects(ask("kevin9327.github.io", "Check owner/name, I have OPENAI_API_KEY"), /memory size or a key name/);
+    assert.equal(shown.length, 2, "A refused request showed a card.");
+  } finally {
+    AssistantMount.defaultConsent = saved;
+  }
+});
+
 test("a visitor typing in the page's form keeps focus when a consent card appears", AgentifiedSiteTest.testConsentLeavesFocusInThePage);
 test("the chat asks for a key only when the site needs one from the visitor", AgentifiedSiteTest.testNeedsKey);
 
@@ -816,14 +838,16 @@ class ToolsAndNeighborsTest {
     const result = await ScoutActionTest.runRead("list_neighbors", {});
     assert.equal(result.count, 2);
     assert.equal(fetched.length, sentBefore, "Listing neighbors contacted a neighbor.");
-    assert.match(result.note, /never calls them/);
+    assert.match(result.note, /Only LicenseLedger and Already Decided are ever called/);
     const tours = await ScoutActionTest.runRead("list_neighbors", {query: "boat"});
     assert.equal(tours.results[0].network_url, "https://tours.example/harbor_tours");
     // The manifest never lets the runtime call a neighbor.
     const manifest = JSON.parse(await readFile(new URL("../agent-manifest.json", import.meta.url), "utf8"));
     const peers = JSON.stringify(manifest.allowed_peers || []);
     for (const n of NEIGHBORS.items) assert.ok(!peers.includes(new URL(n.network_url).host));
-    // Published neighbor bindings in links.json name no tool of this site's agents.
+    // Neighbors are no longer written into links.json (the Stage 1 file check scans it).
+    assert.ok(!Object.keys((JSON.parse(await readFile(new URL("../links.json", import.meta.url), "utf8")).networks.fresh_catch) || {}).some((k) => k.startsWith("neighbor_")));
+    // Published bindings in links.json name no tool of this site's agents.
     const links = JSON.parse(await readFile(new URL("../links.json", import.meta.url), "utf8"));
     const network = JSON.parse(await readFile(new URL("../fresh_catch.network.json", import.meta.url), "utf8"));
     const used = JSON.stringify(network.tools.map((t) => t.tools || []));

@@ -146,6 +146,15 @@ async function main() {
   const saved = await page.evaluate(() => localStorage.getItem("fresh-catch.profile.v1"));
   assert.ok(saved && saved.includes("windows"));
   console.log(`OK matching: ${JSON.stringify(counts)}`);
+  // No broken text anywhere on the page, and nothing runs off a phone's edge.
+  const bodyText = await page.locator("body").innerText();
+  const broken = bodyText.match(/.{0,40}(\[object Object\]|\bundefined\b|\bNaN\b).{0,40}/);
+  assert.ok(!broken, `broken text on the page: ${broken && broken[0]}`);
+  await page.setViewportSize({width: 390, height: 844});
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  assert.ok(overflow <= 1, `the page is ${overflow}px wider than a phone`);
+  await page.setViewportSize({width: 1280, height: 720});
+  console.log("OK text and phone width");
   if (process.env.SHOT_DIR) {
     await page.setViewportSize({width: 390, height: 844});
     await page.screenshot({path: `${process.env.SHOT_DIR}/phone-verdicts.jpg`, type: "jpeg", quality: 55});
@@ -246,6 +255,7 @@ async function main() {
   assert.ok(ledger.partnerCalls >= 1, "LicenseLedger's own agent never ran here with its shared read");
   console.log(`OK partner LicenseLedger: card "${ledger.shown.slice(0, 160)}"; its agent ran with website_inspect_github_repo; results: ${ledger.readResult.map((r) => r.slice(0, 160)).join(" || ")}`);
   const decided = await askPartner(`${top} won't run on my laptop. Did its maintainers already decide on Windows support?`, "Already Decided", "website_check_proposal");
+  assert.ok(decided.partnerCalls >= 1, "Already Decided's own agent never ran here with its shared read");
   console.log(`OK partner Already Decided: card "${decided.shown.slice(0, 160)}"; partner agent calls: ${decided.partnerCalls}; results: ${decided.readResult.map((r) => r.slice(0, 160)).join(" || ")}`);
   assert.ok(partnerHosts.size >= 2, `partner sites were not contacted after Allow: ${[...partnerHosts]}`);
   console.log(`OK partners contacted only after Allow: ${[...partnerHosts].join(", ")}`);

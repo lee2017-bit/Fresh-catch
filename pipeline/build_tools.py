@@ -134,6 +134,8 @@ def near_quotes(lines, url, pattern, limit=2):
             continue
         start = max(0, m.start() - 90)
         q = feed.clean(("… " if start else "") + raw[start:m.end() + 110])
+        # The board never gives prices, so an amount in a quote is masked.
+        q = re.sub(r"(?:US)?[$€£¥]\s?\d[\d,.]*[kKmM]?", "[amount]", q)
         if len(q) >= 6:
             out.append({"quote": q, "line": i + 1, "source": f"{url}#L{i + 1}" if url else None})
         if len(out) >= limit:
@@ -304,10 +306,21 @@ def frontmatter(text):
     out = {}
     if not m:
         return out, text
-    for line in m.group(1).splitlines():
+    lines = m.group(1).splitlines()
+    for i, line in enumerate(lines):
         mm = re.match(r"^([A-Za-z][\w-]*):\s*(.*)$", line)
-        if mm:
-            out[mm.group(1).lower()] = mm.group(2).strip().strip('"\'')[:300]
+        if not mm:
+            continue
+        value = mm.group(2).strip()
+        if re.fullmatch(r"[>|][+-]?\d?", value):
+            # A YAML block scalar ("description: >"): the value is the indented lines below.
+            block = []
+            for nxt in lines[i + 1:]:
+                if nxt.strip() and not nxt.startswith((" ", "\t")):
+                    break
+                block.append(nxt.strip())
+            value = " ".join(b for b in block if b)
+        out[mm.group(1).lower()] = value.strip('"\'')[:300]
     return out, text[m.end():]
 
 
@@ -359,8 +372,8 @@ def skill_item(full_name, branch, path, repo_license, stars, why):
         flags.append("no_clear_license")
     folder = path.rsplit("/", 1)[0] if "/" in path else ""
     name = fm.get("name") or folder.rsplit("/", 1)[-1] or full_name
-    if feed.off_board({"full_name": name, "description": fm.get("description")}):
-        return None
+    if not fm.get("description") or feed.off_board({"full_name": name, "description": fm.get("description")}):
+        return None  # no front matter: a guide, not a skill
     return {
         "id": f"skill:{full_name}/{folder}".rstrip("/"),
         "type": "skill",
@@ -377,7 +390,7 @@ def skill_item(full_name, branch, path, repo_license, stars, why):
                     "folder": f"https://github.com/{full_name}/tree/{branch}/{folder}" if folder else None},
         "compatibility": fm.get("compatibility"),
         "uses": uses,
-        "access": {"key": {"value": "required" if req["api_keys"]["names"] else "unknown", "names": req["api_keys"]["names"],
+        "access": {"key": {"value": "mentioned" if req["api_keys"]["names"] else "unknown", "names": req["api_keys"]["names"],
                            "evidence": req["api_keys"]["evidence"]}, **access_tags(lines, url)},
         "requirements": req,
         "flags": flags,

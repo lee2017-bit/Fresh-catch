@@ -1,0 +1,4 @@
+# Repos kept off the board by hand, one owner/name per line.
+lostfnm/hotd0g
+emberian/swarmholler
+khanhduytran0/3uFPSync

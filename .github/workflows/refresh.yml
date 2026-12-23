@@ -38,6 +38,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Site tests (matching, tags, consent guard, agent files)
+        run: node --test "tests/*.test.mjs"
       - name: Find and check neighbor sites
         continue-on-error: true
         # The organizers' checker at a pinned commit, so a change upstream never runs here
@@ -57,11 +59,14 @@ jobs:
         run: |
           git config user.name "fresh-catch-bot"
           git config user.email "fresh-catch-bot@users.noreply.github.com"
+          # The page's own tests again, on today's data, before anything is published.
+          node --test "tests/*.test.mjs"
           git add data/feed.json data/tools.json data/neighbors.json links.json
           if git diff --cached --quiet; then echo "No change in the catch."; exit 0; fi
           git commit -m "Refresh today's catch"
           # A push to main while this ran moves main on: rebase the data commit onto it and retry.
-          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase origin main || exit 1; sleep 5; done
+          # On a clash in the data files, today's data (the commit being replayed) wins.
+          for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase -X theirs origin main || exit 1; sleep 5; done
           exit 1
       - name: Publish to gh-pages
         run: git push --force origin HEAD:gh-pages

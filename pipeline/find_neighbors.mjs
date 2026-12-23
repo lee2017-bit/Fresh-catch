@@ -194,16 +194,12 @@ class NeighborFinder {
       return;
     }
     await writeFile(this.args.out, JSON.stringify(doc, null, 1) + "\n");
-    // Publish the neighbors as named bindings in links.json. No agent of this site names
-    // them in its tools and allowed_peers does not list them, so the runtime never calls
-    // them: the bindings are an address book for other sites and crawlers.
+    // Neighbors are not written into links.json: the organizers' Stage 1 file check scans
+    // links.json for secrets, and a neighbor's URL is text this site does not control.
+    // Drop any neighbor_* bindings an older run left there.
     const links = JSON.parse(await readFile(this.args.links, "utf8"));
     const own = links.networks?.fresh_catch || {};
     const kept = Object.fromEntries(Object.entries(own).filter(([k]) => !k.startsWith("neighbor_")));
-    for (const it of items) {
-      const key = `neighbor_${new URL(it.network_url).host.replace(/[^a-z0-9]+/gi, "_")}_${it.network_url.split("/").pop()}`.toLowerCase().slice(0, 80);
-      kept[key] = it.network_url;
-    }
     links.networks = { ...(links.networks || {}), fresh_catch: kept };
     await writeFile(this.args.links, JSON.stringify(links, null, 2) + "\n");
     console.error(`Checked ${all.size} sites (${listed} on the organizers' list); ${items.length} passed.`);

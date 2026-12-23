@@ -37,8 +37,9 @@ def search(days, min_stars, limit):
     q = f"created:>{since} stars:>{min_stars} fork:false archived:false"
     url = f"{API}/search/repositories?" + urllib.parse.urlencode(
         {"q": q, "sort": "stars", "order": "desc", "per_page": min(limit + 20, 100)})
+    # A few spares, so the board stays full when a README rule takes a repo off.
     kept = [r for r in json.loads(http_get(url))["items"] if not off_board(r)]
-    return kept[:limit]
+    return kept[:limit + 8]
 
 
 # Kept off the board: adult or uncensored models, piracy and cheating tools. A short,
@@ -46,9 +47,36 @@ def search(days, min_stars, limit):
 OFF_BOARD = re.compile(r"\b(uncensored|nsfw|porn|hentai|crack(ed|s)?|keygen|warez|pirat\w*|aimbot|cheats?)\b", re.I)
 
 
+# Read in the README's first 60 lines: what a project says it is. It names unpatched
+# exploits, shadow libraries and DRM-credential tools, not the security topic itself, so
+# scanners, fuzzers and safety tools stay on the board.
+OFF_BOARD_README = re.compile(
+    r"\b(?:is|as|still) an? (?:0|zero)[- ]?day\b|\bsandbox escape for\b"
+    r"|\b(?:jailbreak|exploit|rce|lpe) for (?:ios|ipados|android|windows|macos|playstation|ps[45]|switch|xbox)\b"
+    r"|\bnot (?:yet )?(?:been )?(?:fixed|patched)\b[^\n]{0,80}\b(?:exploit|0[- ]?day)\b|\bunpatched\b[^\n]{0,60}\b(?:exploit|sandbox escape)\b"
+    r"|\banna[\u2019']?s archive\b|\blibgen\b(?!\.h)|\blibrary genesis\b|\bsci-?hub\b|\bz-?library\b"
+    r"|\b(?:fairplay|widevine|playready)\b[^\n]{0,60}\b(?:cred(?:ential)?s?|keys?|decrypt\w*|bypass\w*|dump\w*)\b|\bpermasign\w*",
+    re.I)
+# Repos kept off by hand, one owner/name per line, for what a word rule misses.
+OFF_BOARD_FILE = os.path.join(os.path.dirname(__file__), "off_board.txt")
+
+
+def hand_list():
+    try:
+        with open(OFF_BOARD_FILE, encoding="utf-8") as f:
+            return {ln.strip().lower() for ln in f if ln.strip() and not ln.startswith("#")}
+    except FileNotFoundError:
+        return set()
+
+
 def off_board(r):
     text = " ".join([r.get("full_name") or "", r.get("description") or "", " ".join(r.get("topics") or [])])
-    return bool(OFF_BOARD.search(text))
+    return bool(OFF_BOARD.search(text)) or (r.get("full_name") or "").lower() in hand_list()
+
+
+def off_board_readme(r, readme):
+    head = "\n".join((readme or "").splitlines()[:60])
+    return bool(OFF_BOARD_README.search((r.get("description") or "") + "\n" + head))
 
 
 def fetch_readme(full_name, branch):
@@ -73,7 +101,7 @@ def clean(line):
 NEGATED = re.compile(r"\b(no|without|zero|not|don't|doesn't)\b[^\n]{0,30}\b(gpu|cuda|nvidia|vram)\b", re.I)
 
 
-def evidence(lines, url, pattern, flags=re.I, limit=2, skip_negated=False):
+def evidence(lines, url, pattern, flags=re.I, limit=2, skip_negated=False, skip_questions=False):
     out = []
     rx = re.compile(pattern, flags)
     for i, raw in enumerate(lines):
@@ -81,6 +109,8 @@ def evidence(lines, url, pattern, flags=re.I, limit=2, skip_negated=False):
             continue
         if rx.search(raw):
             q = clean(raw)
+            if skip_questions and q.rstrip(" *").endswith("?"):
+                continue
             if len(q) >= 6:
                 out.append({"quote": q, "line": i + 1, "source": f"{url}#L{i + 1}" if url else None})
             if len(out) >= limit:
@@ -90,9 +120,9 @@ def evidence(lines, url, pattern, flags=re.I, limit=2, skip_negated=False):
 
 def numbers_near(text, unit_rx):
     vals = []
-    for m in re.finditer(r"(?P<n>\d{1,3}(?:\.\d)?)\s*(?:GB|G|GiB)\b[^\n,;]{0,12}?" + unit_rx, text, re.I):
+    for m in re.finditer(r"(?<![\d.])(?P<n>\d{1,3}(?:\.\d+)?)\s*(?:GB|G|GiB)\b[^\n,;]{0,12}?" + unit_rx, text, re.I):
         vals.append(float(m.group("n")))
-    for m in re.finditer(unit_rx + r"[^\n,;]{0,12}?(?P<n>\d{1,3}(?:\.\d)?)\s*(?:GB|GiB)\b", text, re.I):
+    for m in re.finditer(unit_rx + r"[^\n,;]{0,12}?(?<![\d.])(?P<n>\d{1,3}(?:\.\d+)?)\s*(?:GB|GiB)\b", text, re.I):
         vals.append(float(m.group("n")))
     return [v for v in vals if 0 < v <= 1024]
 
@@ -109,11 +139,15 @@ def extract(readme, url):
 
     gpu_need = r"\b(requires?|need(s|ed)?|must have|recommended)\b[^\n]{0,60}\b(gpu|cuda|nvidia|vram)\b|\b(gpu|cuda)\b[^\n]{0,40}\b(required|needed)\b"
     cpu_ok = (r"\b(cpu[- ]only|runs? on (a |the )?cpu|renders? on the cpu|no gpu|zero[- ]gpu|without (a )?gpu|cpu inference|"
-              r"gpu (is )?not (needed|required)|does(n'?t| not) (need|require) a gpu)\b")
+              r"gpu (is )?not (needed|required)|does(n'?t| not) (need|require) a gpu|or (on )?(a |the )?cpu|cpu backend)\b")
     gpu_any = r"\b(cuda|vram|rocm|gpu|geforce|radeon)\b"  # "NVIDIA" alone is often a model author
-    ev_need, ev_cpu, ev_any = evidence(lines, url, gpu_need, skip_negated=True), evidence(lines, url, cpu_ok), evidence(lines, url, gpu_any)
+    ev_need, ev_cpu, ev_any = evidence(lines, url, gpu_need, skip_negated=True, skip_questions=True), evidence(lines, url, cpu_ok), evidence(lines, url, gpu_any)
     if ev_cpu and not ev_need:
         req["gpu"] = {"value": "not_required", "evidence": ev_cpu}
+    elif ev_need and ev_cpu:
+        # The README asks for a GPU in one place and names a CPU path in another: say "mentioned",
+        # which the matcher turns into "check first", and show both lines.
+        req["gpu"] = {"value": "mentioned", "evidence": [ev_cpu[0], ev_need[0]]}
     elif ev_need:
         req["gpu"] = {"value": "required", "evidence": ev_need}
     elif ev_any:
@@ -124,7 +158,7 @@ def extract(readme, url):
     # "Apple silicon Mac" (a CPU) does not make a GPU vendor.
     hw = [ln.lower() for ln in lines if re.search(r"\b(gpu|cuda|vram|rtx|geforce|radeon|rx ?\d{3,4}|graphics|rocm|mps|metal)\b", ln, re.I)]
     hw_text = "\n".join(hw)
-    vendors = [v for v, rx in (("nvidia", r"\b(cuda|nvidia|rtx|geforce)\b"), ("amd", r"\b(rocm|radeon|amd|rx ?\d{3,4})\b"), ("apple", r"\b(mps|metal)\b"))
+    vendors = [v for v, rx in (("nvidia", r"\b(cuda|nvidia|rtx|geforce)\b"), ("amd", r"\b(rocm|radeon|amd|rx ?\d{3,4})\b"), ("apple", r"\b(mps|metal|mlx|apple silicon)\b"))
                if re.search(rx, hw_text)]
     if vendors:
         req["gpu"]["vendors"] = vendors
@@ -132,8 +166,11 @@ def extract(readme, url):
     vram = numbers_near(readme, r"\b(vram|gpu memory|graphics memory)\b")
     if vram:
         req["vram_gb_min"] = {"value": min(vram), "evidence": evidence(lines, url, r"\d\s*(GB|GiB)[^\n,;]{0,12}(vram|gpu memory)|(vram|gpu memory)[^\n,;]{0,12}\d\s*(GB|GiB)")}
-        if req["gpu"]["value"] != "required":
-            # A stated VRAM amount means the README expects a GPU, whatever else it says.
+        if ev_cpu:
+            # The README names a CPU path, so the VRAM figure applies only if a GPU is used.
+            req["gpu"]["value"] = "mentioned"
+        elif req["gpu"]["value"] != "required":
+            # A stated VRAM amount means the README expects a GPU.
             req["gpu"]["value"] = "required"
             req["gpu"]["evidence"] = req["vram_gb_min"]["evidence"] or req["gpu"]["evidence"]
     ram = numbers_near(readme, r"\b(ram|system memory)\b")
@@ -171,9 +208,11 @@ def extract(readme, url):
         req["os"]["only_value"] = {"ubuntu": "linux"}.get(name, name)
 
     rt = {}
-    m = re.search(r"python\s*(?:version\s*)?(?:>=|≥|\^|~=)?\s*(3\.\d{1,2})\s*(\+|or (later|higher|newer)|and above)?", low)
+    py_rx = (r"python\s*(?:version\s*)?(?:>=|≥|\^|~=)\s*(3\.\d{1,2})|python\s*(?:version\s*)?(3\.\d{1,2})\s*(?:\+|or (?:later|higher|newer|above)|and above)"
+             r"|\b(?:requires?|needs?|use an?)\s+python\s*(3\.\d{1,2})")
+    m = re.search(py_rx, low)
     if m:
-        rt["python_min"] = {"value": m.group(1), "evidence": evidence(lines, url, r"python\s*(version\s*)?(>=|≥|\^|~=)?\s*3\.\d", limit=1)}
+        rt["python_min"] = {"value": next(g for g in m.groups() if g), "evidence": evidence(lines, url, py_rx, limit=1)}
     m = re.search(r"node(?:\.js)?\s*(?:version\s*)?(?:>=|≥|\^|v)?\s*(1[4-9]|2\d)\b", low)
     if m:
         rt["node_min"] = {"value": int(m.group(1)), "evidence": evidence(lines, url, r"node(\.js)?\s*(version\s*)?(>=|≥|\^|v)?\s*(1[4-9]|2\d)\b", limit=1)}
@@ -207,7 +246,12 @@ def build(days, min_stars, limit):
     now = dt.datetime.now(dt.timezone.utc)
     items = []
     for r in search(days, min_stars, limit):
+        if len(items) >= limit:
+            break
         url, readme = fetch_readme(r["full_name"], r.get("default_branch") or "main")
+        if off_board_readme(r, readme):
+            print(f"kept off the board by its README: {r['full_name']}", file=sys.stderr)
+            continue
         created = dt.datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
         age_days = max((now - created).total_seconds() / 86400, 0.5)
         flags = []
@@ -251,6 +295,9 @@ def main():
     p.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "data", "feed.json"))
     a = p.parse_args()
     feed = build(a.days, a.min_stars, a.limit)
+    # A thin answer from GitHub must not replace a good board with an empty one.
+    if len(feed["items"]) < max(10, a.limit // 2):
+        sys.exit(f"only {len(feed['items'])} repos found; keeping the previous feed")
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
     print(f"wrote {len(feed['items'])} repos to {a.out}", file=sys.stderr)

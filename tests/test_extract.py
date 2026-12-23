@@ -46,5 +46,22 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(sorted(r["gpu"]["vendors"]), ["amd", "nvidia"])
 
 
+    # Cases from the review of 2026-12-23.
+    def test_decimal_ram_is_read_whole(self):
+        self.assertEqual(ex("Peak footprint in the benchmark: `8.38 GB` RAM.")["ram_gb_min"]["value"], 8.38)
+
+    def test_a_faq_question_is_not_a_gpu_need(self):
+        r = ex("<summary><b>Do I need Three.js experience or a dedicated GPU?</b></summary>\nNo. It exports the MP4 on any standard laptop.")
+        self.assertNotEqual(r["gpu"]["value"], "required")
+
+    def test_binary_name_is_not_a_python_minimum(self):
+        r = ex("No JVM, no Python and no project setup.\nOn each binary but python3.12 the output matched.")
+        self.assertNotIn("python_min", r["runtimes"])
+        self.assertEqual(ex("Requires Python 3.10 or later.")["runtimes"]["python_min"]["value"], "3.10")
+
+    def test_cpu_path_softens_a_gpu_memory_need(self):
+        r = ex("Runs on Apple silicon, NVIDIA, AMD, Vulkan or CPU.\nWhat each machine needs (about 13 GB of disk, from 8 GB of GPU memory).")
+        self.assertEqual(r["gpu"]["value"], "mentioned")
+
 if __name__ == "__main__":
     unittest.main()

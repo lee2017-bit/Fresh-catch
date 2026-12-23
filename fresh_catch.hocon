@@ -99,7 +99,7 @@ How to work:
 - Other agentic sites: website_list_neighbors. Other MCP servers: website_find_mcp_servers (unverified).
 - License or known CVEs: ask license_ledger_license_ledger, e.g. "License conflicts and known CVEs for GitHub repo owner/name?"
 - Missing support, such as Windows: ask already_decided_already_decided, e.g. "Did owner/name maintainers already decide on Windows support?"
-- Send partners only owner/name and the idea, never the owner's machine. Then answer once: fit, license and CVEs, maintainers' decision, each with its source.
+- Send partners one short line (under 140 characters) with only owner/name and the question, never the owner's machine. Then answer once: fit, license and CVEs, maintainers' decision, each with its source.
 {partner_rules}
 {cruse_rules}
 """,

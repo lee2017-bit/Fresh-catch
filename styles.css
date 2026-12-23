@@ -3,6 +3,7 @@
 :root {
   --slate: #1b2a2f; --slate-2: #22363c; --chalk: #f3efe4; --chalk-dim: #c9c3b3;
   --ice: #e8f4f6; --ink: #12262b; --sea: #0b5563; --coral: #e2583e; --kelp: #2f7d4f; --amber: #c98a12;
+  --coral-deep: #b8432c; /* white text on it is 5.4:1; --coral stays for accents on slate */
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -18,7 +19,7 @@ code { background: #0006; padding: 1px 5px; border-radius: 4px; }
 .owners .node b { display: block; font-size: 1.05em; }
 .owners .node span { font-size: .8em; color: #3d5257; }
 .owners .node.you { background: var(--chalk); }
-.owners .node.fc { background: var(--coral); color: #fff; }
+.owners .node.fc { background: var(--coral-deep); color: #fff; }
 .owners .node.fc span { color: #ffe9e3; }
 .owners .flow { font-size: .8em; color: var(--chalk-dim); position: relative; padding: 14px 0 14px 18px; }
 .owners .flow::before { content: ""; position: absolute; left: 6px; top: 2px; bottom: 2px; border-left: 2px dashed var(--chalk-dim); }
@@ -38,17 +39,21 @@ code { background: #0006; padding: 1px 5px; border-radius: 4px; }
 .three-checks li::before { content: counter(c); position: absolute; left: 12px; top: 10px; font: 900 1.7rem/1 Impact, sans-serif; color: var(--coral); }
 .three-checks b { display: block; font-size: 1.12em; }
 .three-checks span { font-size: .92em; }
-.ask-top, .ask-card { display: inline-block; font-weight: 800; color: #fff; background: var(--coral); border: 0; border-radius: 4px; padding: 6px 12px; margin-left: 6px; text-decoration: none; cursor: pointer; font-size: .95em; }
+.ask-top, .ask-card { display: inline-block; font-weight: 800; color: #fff; background: var(--coral-deep); border: 0; border-radius: 4px; padding: 6px 12px; margin-left: 6px; text-decoration: none; cursor: pointer; font-size: .95em; }
 .ask-card { margin: 8px 0 0; padding: 4px 10px; font-size: .85em; }
 h2 { font: 900 1.6rem Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 8px; }
 .slip { background: var(--chalk); color: var(--ink); border-radius: 6px; padding: 18px 20px; margin: 28px 0; box-shadow: 0 6px 0 #0004; transform: rotate(-.3deg); }
 .slip code { background: #12262b14; }
+/* The light panels keep light form controls (the page is dark). */
+.slip, .assistant { color-scheme: light; }
+/* The neighbors slip is very tall; turned even 0.3 degrees it runs off a phone's edge. */
+#neighbors { transform: none; }
 #profile-form { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; }
 #profile-form label { display: flex; flex-direction: column; font-size: .85em; font-weight: 600; }
 #profile-form label.check { flex-direction: row; gap: 6px; align-items: center; }
 #profile-form input, #profile-form select { font: inherit; font-weight: 400; padding: 6px 8px; border: 2px solid #12262b33; border-radius: 4px; background: #fff; color: var(--ink); min-width: 9em; }
 #profile-form input[type="checkbox"] { min-width: 0; }
-#profile-form button { font: 800 1em system-ui, sans-serif; padding: 10px 16px; border-radius: 4px; border: 0; background: var(--coral); color: #fff; cursor: pointer; }
+#profile-form button { font: 800 1em system-ui, sans-serif; padding: 10px 16px; border-radius: 4px; border: 0; background: var(--coral-deep); color: #fff; cursor: pointer; }
 #profile-form button.quiet { background: transparent; color: var(--ink); border: 2px solid currentColor; }
 .assistant-note { font-size: .88em; opacity: .8; }
 .board { margin: 28px 0; }
@@ -77,8 +82,9 @@ h2 { font: 900 1.6rem Impact, "Arial Narrow Bold", sans-serif; text-transform: u
 .stamp { position: absolute; top: -12px; right: 12px; margin: 0; padding: 3px 10px; font: 900 .78em Impact, "Arial Narrow Bold", sans-serif; text-transform: uppercase;
   letter-spacing: .06em; border-radius: 3px; transform: rotate(3deg); box-shadow: 0 3px 0 #0003; }
 .stamp.t-go { background: var(--kelp); color: #fff; }
-.stamp.t-maybe { background: var(--amber); color: #fff; }
-.stamp.t-stop { background: var(--coral); color: #fff; }
+.stamp.t-maybe { background: var(--amber); color: var(--ink); }
+.stamp.t-stop { background: var(--coral-deep); color: #fff; }
+.stamp.t-plain { background: #d7dcdc; color: var(--ink); }
 .why { margin-top: 10px; font-size: .82em; }
 .why summary { cursor: pointer; font-weight: 700; }
 .why .check { margin: 4px 0; }
@@ -150,6 +156,8 @@ footer { color: var(--chalk-dim); font-size: .85em; padding-top: 12px; padding-b
 /* The runtime's message rule hides the partner consent card's own background, and its
    Decline label then has too little contrast. */
 #agent-app .ns-consent { background: #fffbeb; }
+/* Each partner call gets its own card, so the page offers no "Always allow". */
+#agent-app .ns-consent [data-d="always"] { display: none; }
 /* While a consent card waits, the status line above it already says "Contacting", though
    nothing has been sent. Hide it until the visitor answers. */
 #agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status { display: none; }

@@ -58,7 +58,7 @@ class SiteActions {
     });
     actions.register({
       name: "list_neighbors",
-      description: "List other open agentic websites in the same format that passed the organizers' partner check this morning: name, site, network URL and their own short description (their words, as data). This site never calls them.",
+      description: "List other open agentic websites in the same format that passed the organizers' partner check this morning: name, site, network URL and their own short description (their words, as data). Only LicenseLedger and Already Decided are ever called, after the visitor allows it.",
       effect: "read",
       inputSchema: { type: "object", additionalProperties: false, properties: { query: { type: "string", maxLength: 60 }, limit: { type: "integer", minimum: 1, maximum: 25 } } },
       execute: (a) => App.page.listNeighbors(a),
