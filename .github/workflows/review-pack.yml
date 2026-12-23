@@ -1,0 +1,32 @@
+# One-off: gathers the contest's official pages and pictures of the live site for a review.
+name: Review pack
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/review/**", ".github/workflows/review-pack.yml"]
+permissions:
+  contents: read
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Headless browser
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Pages and pictures
+        run: node .github/review/pack.mjs
+      - name: Organizers' full Stage 1 report on the live site (today's main)
+        run: |
+          git clone -q --depth 1 https://github.com/cognizant-ai-labs/agentic-web /tmp/aw
+          git -C /tmp/aw log --oneline -1 > /tmp/pack/stage1-report.txt
+          cd /tmp/aw && node conformance/check_site.mjs https://lee2017-bit.github.io/Fresh-catch/ --scripted-only >> /tmp/pack/stage1-report.txt 2>&1 || true
+          tail -5 /tmp/pack/stage1-report.txt
+      - name: Print the pack (base64 tar)
+        run: cd /tmp && tar czf pack.tgz pack && echo "PACK-BEGIN" && base64 -w0 pack.tgz && echo && echo "PACK-END"
