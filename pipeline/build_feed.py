@@ -142,6 +142,8 @@ def extract(readme, url):
               r"gpu (is )?not (needed|required)|does(n'?t| not) (need|require) a gpu|or (on )?(a |the )?cpu|cpu backend)\b")
     gpu_any = r"\b(cuda|vram|rocm|gpu|geforce|radeon)\b"  # "NVIDIA" alone is often a model author
     ev_need, ev_cpu, ev_any = evidence(lines, url, gpu_need, skip_negated=True, skip_questions=True), evidence(lines, url, cpu_ok), evidence(lines, url, gpu_any)
+    # "It needs WebGL2" is a browser feature that any graphics chip gives, not a GPU need.
+    ev_need = [e for e in ev_need if not re.search(r"\bweb ?gl\d?\b|\bwebgpu\b", e["quote"], re.I)]
     if ev_cpu and not ev_need:
         req["gpu"] = {"value": "not_required", "evidence": ev_cpu}
     elif ev_need and ev_cpu:

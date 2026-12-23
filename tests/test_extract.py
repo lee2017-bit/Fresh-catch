@@ -63,5 +63,9 @@ class ExtractTest(unittest.TestCase):
         r = ex("Runs on Apple silicon, NVIDIA, AMD, Vulkan or CPU.\nWhat each machine needs (about 13 GB of disk, from 8 GB of GPU memory).")
         self.assertEqual(r["gpu"]["value"], "mentioned")
 
+    def test_a_browser_graphics_feature_is_not_a_gpu_need(self):
+        r = ex("- Graphics: it needs WebGL2; NVIDIA and AMD on Windows and Mali on phones work.")
+        self.assertNotEqual(r["gpu"]["value"], "required")
+
 if __name__ == "__main__":
     unittest.main()
