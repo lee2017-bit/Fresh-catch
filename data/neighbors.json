@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-23T06:38:31Z",
+ "generated_at": "2026-12-24T01:32:52Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 272,
+ "listed_on_organizers_list": 292,
  "checked": 250,
- "passed": 227,
+ "passed": 226,
  "items": [
   {
    "name": "AccessRelay",
@@ -61,18 +61,6 @@
    "network_url": "https://montbaga.github.io/agent-customs/agent_customs",
    "site": "https://montbaga.github.io/agent-customs/",
    "description": "Your site's AI assistant asks a partner site for help, and the partner secretly tells it to ask the visitor for their card number. Agent Customs stops that, like passport control for AI agents: paste any site's address to check it before i…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
-   "name": "Agent Passport",
-   "network_url": "https://agent-passport-ruby.vercel.app/agent_passport",
-   "site": "https://agent-passport-ruby.vercel.app/",
-   "description": "Static, zero-server Open Agentic Web manifest inspector: loads any public agent network URL, normalizes 8 spec fields, surfaces 5 factual policy and capability flags without a security verdict, detects SHA-256 manifest drift, and records b…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1524,7 +1512,7 @@
    "name": "Nijama? (நிஜமா?)",
    "network_url": "https://nijama.tnjobs.site/nijama",
    "site": "https://nijama.tnjobs.site/",
-   "description": "Paste a job offer from WhatsApp or SMS, in Tamil, English or Tanglish, and Nijama says Do not pay, Be careful or Looks fine, and why. Fixed rules in the page decide, not a model, and each reason quotes the message. Phone numbers, emails, U…",
+   "description": "Paste a job offer from WhatsApp or SMS, in Tamil, English or Tanglish, and Nijama says Do not pay, Be careful or No scam signs found, and why. Fixed rules in the page decide, not a model, and each reason quotes the message. Phone numbers, …",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
@@ -1641,18 +1629,6 @@
    }
   },
   {
-   "name": "Open Agentic Guard",
-   "network_url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
-   "site": "https://xgbtxy.github.io/open-agentic-guard/",
-   "description": "Deterministic client-side CaMeL Indirect Prompt Injection (IPI), BiDi Trojan Source, and Unicode Tag verification node for Open Agentic Websites (MVP Profile 0.3): runs a 3-agent browser-native workbench (zero-key deterministic mode + opti…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "Open Web Colosseum",
    "network_url": "https://open-web-colosseum.vercel.app/colosseum_arena",
    "site": "https://open-web-colosseum.vercel.app/",
@@ -1674,6 +1650,30 @@
    "check": {
     "passed": true,
     "warnings": 1
+   }
+  },
+  {
+   "name": "OpenRFQ Supplier A",
+   "network_url": "https://lab-sa.komalvardhan.com/supplier_a",
+   "site": "https://lab-sa.komalvardhan.com/",
+   "description": "A steel sheet supplier's sales desk: quotes on an RFQ from its own published price book, so a buyer can pin the quote to the exact file by SHA-256. Its billing desk sends the delivery note and invoice for a purchase order, and the site re-…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "OpenRFQ Supplier B",
+   "network_url": "https://lab-sb.komalvardhan.com/supplier_b",
+   "site": "https://lab-sb.komalvardhan.com/",
+   "description": "A second steel sheet supplier with faster delivery and a higher price, quoting from its own published price book. Any site can quote on the desk the same way with the public OpenRFQ supplier kit (github.com/KomalSrinivasan/openrfq-supplier…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
    }
   },
   {
@@ -2373,18 +2373,6 @@
    }
   },
   {
-   "name": "Strategy Pre-Study Desk",
-   "network_url": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk",
-   "site": "https://robin1987china.github.io/strategy-pre-study-desk/",
-   "description": "Arithmetic pre-study desk for trading strategy ideas: checks breakeven win rate, expectancy in R, profit factor and the chance a total is positive after N trades; saves named scenarios and freezes a read-only pre-study record behind a brow…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "Strategy shelf (demo)",
    "network_url": "https://strategy-shelf.pages.dev/strategy_shelf",
    "site": "https://strategy-shelf.pages.dev/",
@@ -2705,7 +2693,7 @@
    "found_via": "organizers_list",
    "check": {
     "passed": true,
-    "warnings": 1
+    "warnings": 0
    }
   },
   {
