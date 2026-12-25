@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-24T01:32:52Z",
+ "generated_at": "2026-12-25T01:25:44Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 292,
+ "listed_on_organizers_list": 298,
  "checked": 250,
- "passed": 226,
+ "passed": 229,
  "items": [
   {
    "name": "AccessRelay",
@@ -642,6 +642,18 @@
    "check": {
     "passed": true,
     "warnings": 0
+   }
+  },
+  {
+   "name": "Deadline Desk",
+   "network_url": "https://deadline-desk-agent.vercel.app/deadline_desk",
+   "site": "https://deadline-desk-agent.pages.dev/",
+   "description": "A board of prize contests and hackathons you can still enter: filters by category, language, AI policy, prize and deadline, keeps a shortlist and plans start, draft and submit dates back from each deadline. Callable by peers: its bridge sh…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 1
    }
   },
   {
@@ -1629,6 +1641,18 @@
    }
   },
   {
+   "name": "Open Agentic Guard",
+   "network_url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
+   "site": "https://xgbtxy.github.io/open-agentic-guard/",
+   "description": "Deterministic client-side CaMeL Indirect Prompt Injection (IPI), BiDi Trojan Source, and Unicode Tag verification node for Open Agentic Websites (MVP Profile 0.3): runs a 3-agent browser-native workbench (zero-key deterministic mode + opti…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
    "name": "Open Web Colosseum",
    "network_url": "https://open-web-colosseum.vercel.app/colosseum_arena",
    "site": "https://open-web-colosseum.vercel.app/",
@@ -2305,6 +2329,18 @@
    "network_url": "https://wbavon.github.io/sow-clock/sow_clock",
    "site": "https://wbavon.github.io/sow-clock/",
    "description": "Tells you when to start, plant and harvest 19 common crops by the last spring frost. It reads ten years of daily minimum temperatures from Open-Meteo for any place you pick, shows the median frost dates and their range, and builds a planti…",
+   "description_from": "organizers' list",
+   "found_via": "organizers_list",
+   "check": {
+    "passed": true,
+    "warnings": 0
+   }
+  },
+  {
+   "name": "Spare Hours",
+   "network_url": "https://spare-hours-agent.vercel.app/spare_hours",
+   "site": "https://spare-hours-agent.pages.dev/",
+   "description": "Checks whether a contest entry or side project fits the free hours in your week, and gives the day to start. Calls Deadline Desk, after a consent card, and tests its open calls against your own week. Callable by peers: its bridge shares an…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {

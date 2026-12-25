@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/tools/v1",
- "generated_at": "2026-12-24T01:32:07+00:00",
+ "generated_at": "2026-12-25T01:24:59+00:00",
  "window_days": 21,
  "method": "APIs: the official MCP registry entry (how to call it, which keys it declares) plus README quotes. Skills: SKILL.md files from GitHub. Rules only, no LLM. 'mentioned' means the source has a quote about it; 'unknown' means the source did not say. Prices are never filled in.",
  "items": [
@@ -14,7 +14,7 @@
    "description": "Official Exa MCP for web search, content fetching, and multi-step research.",
    "version": "3.7.0",
    "license": "MIT",
-   "stars": 5367,
+   "stars": 5372,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/ai.exa%2Fexa/versions/latest",
    "readme": "https://github.com/exa-labs/exa-mcp-server/blob/main/README.md",
    "call": [
@@ -433,7 +433,7 @@
    "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
    "version": "2.2.0",
    "license": "MIT",
-   "stars": 1657,
+   "stars": 1661,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.brave%2Fbrave-search-mcp-server/versions/latest",
    "readme": "https://github.com/brave/brave-search-mcp-server/blob/main/README.md",
    "call": [
@@ -561,7 +561,7 @@
    "description": "Up-to-date docs for AI agents",
    "version": "4.9.19",
    "license": "MIT",
-   "stars": 66880,
+   "stars": 66925,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/io.github.upstash%2Fcontext7/versions/latest",
    "readme": "https://github.com/upstash/context7/blob/master/README.md",
    "call": [
@@ -699,7 +699,7 @@
    "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store ⚡",
    "version": "0.25.3",
    "license": "MIT",
-   "stars": 22233,
+   "stars": 22367,
    "source": "https://registry.modelcontextprotocol.io/v0/servers/com.apify%2Fapify-mcp-server/versions/latest",
    "readme": "https://github.com/apify/apify-mcp-server/blob/master/README.md",
    "call": [
@@ -1332,7 +1332,7 @@
    "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\", \"",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1398,7 +1398,7 @@
    "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1466,7 +1466,7 @@
    "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1534,7 +1534,7 @@
    "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1600,7 +1600,7 @@
    "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any fo",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1719,7 +1719,7 @@
    "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke t",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1785,7 +1785,7 @@
    "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc",
    "license": null,
    "license_note": null,
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1853,7 +1853,7 @@
    "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of conte",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1925,7 +1925,7 @@
    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -1993,7 +1993,7 @@
    "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2059,7 +2059,7 @@
    "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2130,7 +2130,7 @@
    "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext",
    "license": null,
    "license_note": "Complete terms in LICENSE.txt",
-   "stars": 211312,
+   "stars": 211900,
    "source": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2202,7 +2202,7 @@
    "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find",
    "license": "MIT",
    "license_note": null,
-   "stars": 218857,
+   "stars": 219323,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2272,7 +2272,7 @@
    "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
    "license": "MIT",
    "license_note": null,
-   "stars": 218857,
+   "stars": 219323,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2338,7 +2338,7 @@
    "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\".",
    "license": "MIT",
    "license_note": null,
-   "stars": 218857,
+   "stars": 219323,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2404,7 +2404,7 @@
    "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
    "license": "MIT",
    "license_note": null,
-   "stars": 218857,
+   "stars": 219323,
    "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2484,7 +2484,7 @@
    "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145565,
+   "stars": 145686,
    "source": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2571,7 +2571,7 @@
    "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145565,
+   "stars": 145686,
    "source": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2641,7 +2641,7 @@
    "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145565,
+   "stars": 145686,
    "source": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2743,7 +2743,7 @@
    "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
    "license": "MIT",
    "license_note": null,
-   "stars": 145565,
+   "stars": 145686,
    "source": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2835,7 +2835,7 @@
    "description": "Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep facts precise and match the reader's language. Works independently of the design skill.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132930,
+   "stars": 133280,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2901,7 +2901,7 @@
    "description": "Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132930,
+   "stars": 133280,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -2981,7 +2981,7 @@
    "description": "Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132930,
+   "stars": 133280,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3049,7 +3049,7 @@
    "description": "Use with character directions in Taste Skill for original figures that teach an interaction or react to state.",
    "license": "MIT",
    "license_note": null,
-   "stars": 132930,
+   "stars": 133280,
    "source": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3108,6 +3108,355 @@
    "frontmatter_lines": 5
   },
   {
+   "id": "skill:paperclipai/paperclip/skills/agentmail",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "agentmail",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 124182,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/complain",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "complain",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/complain",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 124182,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/complain"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "unknown",
+     "names": [],
+     "evidence": []
+    },
+    "keyless": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "… s company, agent, run, and task attribution automatically. This is internal feedback, not anonymous feedback.",
+       "line": 36,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md#L36"
+      }
+     ]
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/microsoft-teams",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "microsoft-teams",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/microsoft-teams",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 124182,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/microsoft-teams"
+   },
+   "compatibility": null,
+   "uses": [],
+   "access": {
+    "key": {
+     "value": "mentioned",
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "with Authorization: Bearer $PAPERCLIP API KEY , X-Paperclip-Run-Id: $PAPERCLIP RUN ID ,",
+       "line": 20,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md#L20"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "with Authorization: Bearer $PAPERCLIP API KEY , X-Paperclip-Run-Id: $PAPERCLIP RUN ID ,",
+       "line": 20,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md#L20"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 5
+  },
+  {
+   "id": "skill:paperclipai/paperclip/skills/paperclip-board",
+   "type": "skill",
+   "listed_as": "fresh",
+   "name": "paperclip-board",
+   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board",
+   "repository": "https://github.com/paperclipai/paperclip",
+   "description": "Manage a Paperclip company as a user via chat. Use when the user wants onboarding, company or agent management, approvals, task monitoring, cost oversight, work product review, or help finding things in the Paperclip web UI.",
+   "license": "MIT",
+   "license_note": null,
+   "stars": 124182,
+   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
+   "install": {
+    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
+    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board"
+   },
+   "compatibility": null,
+   "uses": [
+    "node",
+    "bash"
+   ],
+   "access": {
+    "key": {
+     "value": "mentioned",
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
+       "line": 19,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
+      },
+      {
+       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
+       "line": 21,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
+      }
+     ]
+    },
+    "keyless": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "free_tier": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "paid": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "signup": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "rate_limit": {
+     "value": "unknown",
+     "evidence": []
+    }
+   },
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 584,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
+      },
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 584,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
+      },
+      {
+       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
+       "line": 584,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "PAPERCLIP_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
+       "line": 19,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
+      },
+      {
+       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
+       "line": 21,
+       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
+      }
+     ]
+    },
+    "install": [
+     "curl -sS \"$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/dashboard\"",
+     "curl -sS \"$PAPERCLIP_API_URL/api/companies\"",
+     "curl -sS -X POST \"$PAPERCLIP_API_URL/api/companies\" \\",
+     "curl -sS -X PATCH \"$PAPERCLIP_API_URL/api/companies/{companyId}\" \\"
+    ],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": [],
+   "frontmatter_lines": 8
+  },
+  {
    "id": "skill:thedotmack/claude-mem/claude-mem-cursor/skills/2026",
    "type": "skill",
    "listed_as": "fresh",
@@ -3117,7 +3466,7 @@
    "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123973,
+   "stars": 124051,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/2026/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3196,7 +3545,7 @@
    "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus r",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123973,
+   "stars": 124051,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/agent-cost-report/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3338,7 +3687,7 @@
    "description": "Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference.",
    "license": "Apache-2.0",
    "license_note": null,
-   "stars": 123973,
+   "stars": 124051,
    "source": "https://github.com/thedotmack/claude-mem/blob/main/claude-mem-cursor/skills/install/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3410,337 +3759,6 @@
    "frontmatter_lines": 6
   },
   {
-   "id": "skill:paperclipai/paperclip/skills/agentmail",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "agentmail",
-   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail",
-   "repository": "https://github.com/paperclipai/paperclip",
-   "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 123961,
-   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/agentmail"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:paperclipai/paperclip/skills/complain",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "complain",
-   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/complain",
-   "repository": "https://github.com/paperclipai/paperclip",
-   "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 123961,
-   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/complain"
-   },
-   "compatibility": null,
-   "uses": [
-    "node",
-    "bash"
-   ],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "… s company, agent, run, and task attribution automatically. This is internal feedback, not anonymous feedback.",
-       "line": 36,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md#L36"
-      }
-     ]
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": [],
-   "frontmatter_lines": 5
-  },
-  {
-   "id": "skill:paperclipai/paperclip/skills/paperclip-board",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "paperclip-board",
-   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board",
-   "repository": "https://github.com/paperclipai/paperclip",
-   "description": "Manage a Paperclip company as a user via chat. Use when the user wants onboarding, company or agent management, approvals, task monitoring, cost oversight, work product review, or help finding things in the Paperclip web UI.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 123961,
-   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-board"
-   },
-   "compatibility": null,
-   "uses": [
-    "node",
-    "bash"
-   ],
-   "access": {
-    "key": {
-     "value": "mentioned",
-     "names": [
-      "PAPERCLIP_API_KEY"
-     ],
-     "evidence": [
-      {
-       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
-       "line": 19,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
-      },
-      {
-       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
-       "line": 21,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
-      }
-     ]
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
-       "line": 584,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
-      },
-      {
-       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
-       "line": 584,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
-      },
-      {
-       "quote": "- Quick search: press Cmd+K (macOS) or Ctrl+K (Windows/Linux) on any page in Paperclip. It opens over the current page, so they do not lose their place; Esc closes it.",
-       "line": 584,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L584"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [
-      "PAPERCLIP_API_KEY"
-     ],
-     "evidence": [
-      {
-       "quote": "Auth mode: If PAPERCLIP API KEY is set, include Authorization: Bearer $PAPERCLIP API KEY on all requests. In local trusted mode (default for local dev), the operator's own terminal tools need no auth ",
-       "line": 19,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L19"
-      },
-      {
-       "quote": "Inside a Paperclip agent run: you act with that run's own credentials only — your Paperclip tools or PAPERCLIP API KEY . Requests from an agent run never receive board access. A 401 or 403 is the answ",
-       "line": 21,
-       "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md#L21"
-      }
-     ]
-    },
-    "install": [
-     "curl -sS \"$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/dashboard\"",
-     "curl -sS \"$PAPERCLIP_API_URL/api/companies\"",
-     "curl -sS -X POST \"$PAPERCLIP_API_URL/api/companies\" \\",
-     "curl -sS -X PATCH \"$PAPERCLIP_API_URL/api/companies/{companyId}\" \\"
-    ],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": [],
-   "frontmatter_lines": 8
-  },
-  {
-   "id": "skill:paperclipai/paperclip/skills/paperclip-converting-plans-to-tasks",
-   "type": "skill",
-   "listed_as": "fresh",
-   "name": "paperclip-converting-plans-to-tasks",
-   "url": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks",
-   "repository": "https://github.com/paperclipai/paperclip",
-   "description": "Decide whether Paperclip work needs delegation, and connect justified tasks with owners and real dependencies. Use when turning an authorized plan into work.",
-   "license": "MIT",
-   "license_note": null,
-   "stars": 123961,
-   "source": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
-   "install": {
-    "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
-    "folder": "https://github.com/paperclipai/paperclip/tree/master/skills/paperclip-converting-plans-to-tasks"
-   },
-   "compatibility": null,
-   "uses": [],
-   "access": {
-    "key": {
-     "value": "unknown",
-     "names": [],
-     "evidence": []
-    },
-    "keyless": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "free_tier": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "paid": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "signup": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "rate_limit": {
-     "value": "unknown",
-     "evidence": []
-    }
-   },
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": [],
-   "frontmatter_lines": 7
-  },
-  {
    "id": "skill:tt-a1i/archify/archify-pr",
    "type": "skill",
    "listed_as": "fresh",
@@ -3750,7 +3768,7 @@
    "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build and attach Camo-safe dual-theme story or static diagrams w",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 113708,
+   "stars": 113912,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3827,7 +3845,7 @@
    "description": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified card",
    "license": "Apache-2.0",
    "license_note": "Apache-2.0",
-   "stars": 113708,
+   "stars": 113912,
    "source": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3898,7 +3916,7 @@
    "description": "Use when you need to ask questions about a codebase or understand code using a knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97487,
+   "stars": 97574,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-chat/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -3973,7 +3991,7 @@
    "description": "Launch the interactive web dashboard to visualize a codebase's knowledge graph",
    "license": "MIT",
    "license_note": null,
-   "stars": 97487,
+   "stars": 97574,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-dashboard/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4046,7 +4064,7 @@
    "description": "Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks",
    "license": "MIT",
    "license_note": null,
-   "stars": 97487,
+   "stars": 97574,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-diff/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
@@ -4115,7 +4133,7 @@
    "description": "Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowledge graph.",
    "license": "MIT",
    "license_note": null,
-   "stars": 97487,
+   "stars": 97574,
    "source": "https://github.com/KnowifyLab/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-domain/SKILL.md",
    "install": {
     "how": "Copy the skill folder into your agent's skills folder (for Claude Code: ~/.claude/skills/ or .claude/skills/).",
