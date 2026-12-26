@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-25T01:25:44Z",
+ "generated_at": "2026-12-26T01:18:01Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 298,
+ "listed_on_organizers_list": 334,
  "checked": 250,
- "passed": 229,
+ "passed": 228,
  "items": [
   {
    "name": "AccessRelay",
@@ -630,18 +630,6 @@
    "check": {
     "passed": true,
     "warnings": 1
-   }
-  },
-  {
-   "name": "Dalbit Express",
-   "network_url": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
-   "site": "https://piaryyoon-ux.github.io/dalbit-express/",
-   "description": "Same-day parcel courier in a fictional city: quotes and books a pickup in the visitor's browser, with prices computed by code. Callable by peers: its bridge shares a price quote by area, size, weight and window with every site. Calls Banda…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
    }
   },
   {
