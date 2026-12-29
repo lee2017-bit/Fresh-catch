@@ -1,6 +1,6 @@
 {
  "schema": "fresh-catch/feed/v1",
- "generated_at": "2026-12-28T01:16:03+00:00",
+ "generated_at": "2026-12-29T03:44:20+00:00",
  "window_days": 21,
  "min_stars": 150,
  "method": "GitHub search API, README rules (no LLM). Each requirement cites README lines; unknown means the README did not say.",
@@ -23,11 +23,11 @@
     "open-source"
    ],
    "license": "MIT",
-   "stars": 45432,
-   "forks": 7479,
+   "stars": 46393,
+   "forks": 7593,
    "created_at": "2026-12-15T00:03:35Z",
-   "pushed_at": "2026-12-27T11:16:54Z",
-   "stars_per_day": 3481.3,
+   "pushed_at": "2026-12-29T00:24:18Z",
+   "stars_per_day": 3277.9,
    "readme": "https://github.com/walidboulanouar/freefall/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -35,13 +35,13 @@
      "evidence": [
       {
        "quote": "Pointer lane (optional): with FREEFALL POINTER=dexter and FREEFALL DEXTER URL=ws://host:port/ws pointing at a running Dexter-1 server, the planner can write point \"Click the \\\"Apply\\\" button\" and a sm",
-       "line": 466,
-       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L466"
+       "line": 469,
+       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L469"
       },
       {
        "quote": "- instabox by InsForge: cloud macOS, Windows, Linux and GPU sandboxes for testing",
-       "line": 637,
-       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L637"
+       "line": 642,
+       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L642"
       }
      ],
      "vendors": [
@@ -62,7 +62,7 @@
        "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L25"
       },
       {
-       "quote": "Version 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported (see below). Windows and Linux are in preview: a Windows MSI (not si",
+       "quote": "Version 0.4.0 (29 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported (see below). Windows and Linux are in preview: a Windows MSI (not si",
        "line": 44,
        "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L44"
       },
@@ -96,14 +96,14 @@
      ],
      "evidence": [
       {
-       "quote": "- Any model. One vendor:model string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM Studio, vLLM or any OpenAI-compatible server. Or your ChatGPT plan, with no API key, through t",
-       "line": 195,
-       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L195"
+       "quote": "export OPENROUTER API KEY=... and OPENAI API KEY for the decision model",
+       "line": 238,
+       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L238"
       },
       {
-       "quote": "export OPENROUTER API KEY=... and OPENAI API KEY for the decision model",
-       "line": 235,
-       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L235"
+       "quote": "chatgpt: or chatgpt: your ChatGPT plan, no API key: runs the Codex CLI you installed and signed in with ( codex login ), locked down (no shell, apps, web search or MCP servers, read-only, ephemeral) t",
+       "line": 446,
+       "source": "https://github.com/walidboulanouar/freefall/blob/main/README.md#L446"
       }
      ]
     },
@@ -129,11 +129,11 @@
    "language": "Rust",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 33825,
-   "forks": 2887,
+   "stars": 34149,
+   "forks": 2936,
    "created_at": "2026-12-17T15:10:54Z",
    "pushed_at": "2026-12-17T18:59:46Z",
-   "stars_per_day": 3246.1,
+   "stars_per_day": 2963.5,
    "readme": "https://github.com/anthropics/rattle/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -175,15 +175,15 @@
   {
    "id": "the-shop/mitnc",
    "url": "https://github.com/the-shop/mitnc",
-   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
    "language": null,
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 25520,
-   "forks": 730,
+   "stars": 25870,
+   "forks": 740,
    "created_at": "2026-12-19T13:24:49Z",
-   "pushed_at": "2026-12-24T14:35:25Z",
-   "stars_per_day": 3004.5,
+   "pushed_at": "2026-12-28T10:53:04Z",
+   "stars_per_day": 2695.7,
    "readme": "https://github.com/the-shop/mitnc/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -227,11 +227,11 @@
     "watchos"
    ],
    "license": "GPL-3.0",
-   "stars": 22080,
-   "forks": 2477,
+   "stars": 22773,
+   "forks": 2540,
    "created_at": "2026-12-09T12:52:57Z",
-   "pushed_at": "2026-12-28T01:10:15Z",
-   "stars_per_day": 1192.5,
+   "pushed_at": "2026-12-29T03:42:50Z",
+   "stars_per_day": 1160.8,
    "readme": "https://github.com/tiann/iDroid/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -239,13 +239,13 @@
      "evidence": [
       {
        "quote": "- Hardware-accelerated graphics (up to 120 FPS). Metal runs on your phone's GPU via",
-       "line": 70,
-       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L70"
+       "line": 71,
+       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L71"
       },
       {
        "quote": "Vulkan at up to your screen's refresh rate. Devices without a supported GPU are not",
-       "line": 71,
-       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L71"
+       "line": 72,
+       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L72"
       }
      ],
      "vendors": [
@@ -257,13 +257,13 @@
      "evidence": [
       {
        "quote": "Memory 6 GB RAM for iOS, 8 GB recommended. Support for 4 GB is experimental. Enable memory expansion if available.",
-       "line": 120,
-       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L120"
+       "line": 121,
+       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L121"
       },
       {
        "quote": "(via OrbStack, Docker Desktop, or Colima) with at least 8 GB of RAM available to Docker",
-       "line": 210,
-       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L210"
+       "line": 211,
+       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L211"
       }
      ]
     },
@@ -281,8 +281,8 @@
       },
       {
        "quote": "- Real processes. Each iOS process runs as a Linux process inside the app's sandbox,",
-       "line": 98,
-       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L98"
+       "line": 99,
+       "source": "https://github.com/tiann/iDroid/blob/main/README.md#L99"
       }
      ]
     },
@@ -292,8 +292,8 @@
       "evidence": [
        {
         "quote": "docker run --rm -it \\",
-        "line": 214,
-        "source": "https://github.com/tiann/iDroid/blob/main/README.md#L214"
+        "line": 215,
+        "source": "https://github.com/tiann/iDroid/blob/main/README.md#L215"
        }
       ]
      }
@@ -322,11 +322,11 @@
     "refinement-types"
    ],
    "license": "MIT",
-   "stars": 16504,
-   "forks": 676,
+   "stars": 20382,
+   "forks": 862,
    "created_at": "2026-12-12T01:26:58Z",
-   "pushed_at": "2026-12-28T01:15:09Z",
-   "stars_per_day": 1032.0,
+   "pushed_at": "2026-12-29T03:43:56Z",
+   "stars_per_day": 1192.3,
    "readme": "https://github.com/anomalyco/blood/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -386,11 +386,11 @@
    "language": "C",
    "topics": [],
    "license": "AGPL-3.0",
-   "stars": 12083,
-   "forks": 1656,
+   "stars": 12258,
+   "forks": 1672,
    "created_at": "2026-12-17T08:51:46Z",
-   "pushed_at": "2026-12-27T22:18:44Z",
-   "stars_per_day": 1131.0,
+   "pushed_at": "2026-12-28T20:19:00Z",
+   "stars_per_day": 1040.0,
    "readme": "https://github.com/jonathanmuller/NoModem/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -401,6 +401,56 @@
      "mentioned": [],
      "only": [],
      "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "fursonek/smooth",
+   "url": "https://github.com/fursonek/smooth",
+   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "language": "Rust",
+   "topics": [],
+   "license": "GPL-3.0",
+   "stars": 10858,
+   "forks": 1168,
+   "created_at": "2026-12-24T22:29:12Z",
+   "pushed_at": "2026-12-29T01:03:49Z",
+   "stars_per_day": 2573.7,
+   "readme": "https://github.com/fursonek/smooth/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Release build, Ryzen 7 9800X3D, Radeon RX 7900 XTX, Windows 11 build 26300, December 2026:",
+       "line": 158,
+       "source": "https://github.com/fursonek/smooth/blob/main/README.md#L158"
+      }
+     ],
+     "vendors": [
+      "amd"
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.",
+       "line": 3,
+       "source": "https://github.com/fursonek/smooth/blob/main/README.md#L3"
+      }
+     ]
     },
     "runtimes": {},
     "api_keys": {
@@ -430,11 +480,11 @@
     "linux"
    ],
    "license": "MIT",
-   "stars": 9197,
-   "forks": 1380,
+   "stars": 9516,
+   "forks": 1431,
    "created_at": "2026-12-14T22:23:08Z",
-   "pushed_at": "2026-12-28T01:06:08Z",
-   "stars_per_day": 701.0,
+   "pushed_at": "2026-12-28T08:44:29Z",
+   "stars_per_day": 669.1,
    "readme": "https://github.com/saadkamal/opensky/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -510,51 +560,49 @@
    "flags": []
   },
   {
-   "id": "fursonek/smooth",
-   "url": "https://github.com/fursonek/smooth",
-   "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-   "language": "Rust",
+   "id": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "language": "JavaScript",
    "topics": [],
-   "license": "GPL-3.0",
-   "stars": 8787,
-   "forks": 922,
-   "created_at": "2026-12-24T22:29:12Z",
-   "pushed_at": "2026-12-26T19:38:29Z",
-   "stars_per_day": 2820.1,
-   "readme": "https://github.com/fursonek/smooth/blob/main/README.md",
+   "license": "MIT",
+   "stars": 8612,
+   "forks": 1261,
+   "created_at": "2026-12-15T16:09:30Z",
+   "pushed_at": "2026-12-27T13:26:46Z",
+   "stars_per_day": 638.8,
+   "readme": "https://github.com/azakhary/humanoit/blob/main/README.md",
    "requirements": {
     "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "Release build, Ryzen 7 9800X3D, Radeon RX 7900 XTX, Windows 11 build 26300, December 2026:",
-       "line": 137,
-       "source": "https://github.com/fursonek/smooth/blob/main/README.md#L137"
-      }
-     ],
-     "vendors": [
-      "amd"
-     ]
+     "value": "unknown",
+     "evidence": []
     },
     "os": {
-     "mentioned": [
-      "windows"
-     ],
+     "mentioned": [],
      "only": [],
-     "evidence": [
-      {
-       "quote": "A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.",
-       "line": 3,
-       "source": "https://github.com/fursonek/smooth/blob/main/README.md#L3"
-      }
-     ]
+     "evidence": []
     },
-    "runtimes": {},
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "Use Node.js 22.12 or newer . This preview needs a private asset directory. From the repository root, run",
+        "line": 53,
+        "source": "https://github.com/azakhary/humanoit/blob/main/README.md#L53"
+       }
+      ]
+     }
+    },
     "api_keys": {
      "names": [],
      "evidence": []
     },
-    "install": [],
+    "install": [
+     "npm ci",
+     "npm run setup:local",
+     "npm run dev"
+    ],
     "kinds": []
    },
    "flags": []
@@ -576,11 +624,11 @@
     "vllm"
    ],
    "license": "Apache-2.0",
-   "stars": 8381,
-   "forks": 447,
+   "stars": 8514,
+   "forks": 466,
    "created_at": "2026-12-11T04:21:45Z",
-   "pushed_at": "2026-12-27T15:47:11Z",
-   "stars_per_day": 496.8,
+   "pushed_at": "2026-12-28T11:04:23Z",
+   "stars_per_day": 473.7,
    "readme": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -662,65 +710,17 @@
    "flags": []
   },
   {
-   "id": "azakhary/humanoit",
-   "url": "https://github.com/azakhary/humanoit",
-   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-   "language": "JavaScript",
-   "topics": [],
-   "license": "MIT",
-   "stars": 8259,
-   "forks": 1213,
-   "created_at": "2026-12-15T16:09:30Z",
-   "pushed_at": "2026-12-27T13:26:46Z",
-   "stars_per_day": 667.1,
-   "readme": "https://github.com/azakhary/humanoit/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {
-     "node_min": {
-      "value": 22,
-      "evidence": [
-       {
-        "quote": "Use Node.js 22.12 or newer . This preview needs a private asset directory. From the repository root, run",
-        "line": 53,
-        "source": "https://github.com/azakhary/humanoit/blob/main/README.md#L53"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "npm ci",
-     "npm run setup:local",
-     "npm run dev"
-    ],
-    "kinds": []
-   },
-   "flags": []
-  },
-  {
    "id": "yetone/alma",
    "url": "https://github.com/yetone/alma",
    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
    "language": "Go",
    "topics": [],
    "license": "MIT",
-   "stars": 6921,
-   "forks": 1073,
+   "stars": 7762,
+   "forks": 1198,
    "created_at": "2026-12-24T12:09:19Z",
-   "pushed_at": "2026-12-28T01:04:04Z",
-   "stars_per_day": 1951.6,
+   "pushed_at": "2026-12-29T02:36:45Z",
+   "stars_per_day": 1669.5,
    "readme": "https://github.com/yetone/alma/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -796,11 +796,11 @@
     "typescript"
    ],
    "license": "Apache-2.0",
-   "stars": 6771,
-   "forks": 146,
+   "stars": 7278,
+   "forks": 166,
    "created_at": "2026-12-10T07:24:56Z",
-   "pushed_at": "2026-12-27T22:54:16Z",
-   "stars_per_day": 381.6,
+   "pushed_at": "2026-12-29T03:00:09Z",
+   "stars_per_day": 386.2,
    "readme": "https://github.com/future-agi/omega/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -943,11 +943,11 @@
     "linux"
    ],
    "license": "Apache-2.0",
-   "stars": 6690,
-   "forks": 761,
+   "stars": 6923,
+   "forks": 779,
    "created_at": "2026-12-15T09:45:49Z",
-   "pushed_at": "2026-12-27T20:12:42Z",
-   "stars_per_day": 529.0,
+   "pushed_at": "2026-12-28T19:40:31Z",
+   "stars_per_day": 503.5,
    "readme": "https://github.com/lymvista/DeskDive/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1021,12 +1021,12 @@
    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
    "language": "Python",
    "topics": [],
-   "license": null,
-   "stars": 5480,
-   "forks": 553,
+   "license": "MIT",
+   "stars": 6123,
+   "forks": 671,
    "created_at": "2026-12-21T06:15:06Z",
-   "pushed_at": "2026-12-24T03:59:24Z",
-   "stars_per_day": 806.8,
+   "pushed_at": "2026-12-28T22:38:26Z",
+   "stars_per_day": 775.5,
    "readme": "https://github.com/21ar/open-ui/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1048,49 +1048,7 @@
      "cli"
     ]
    },
-   "flags": [
-    "no_clear_license"
-   ]
-  },
-  {
-   "id": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "description": "Curated list of awesome Claude trading resources.",
-   "language": "Python",
-   "topics": [
-    "algorithmic-trading",
-    "claude"
-   ],
-   "license": "NOASSERTION",
-   "stars": 4846,
-   "forks": 715,
-   "created_at": "2026-12-08T10:52:45Z",
-   "pushed_at": "2026-12-09T10:21:23Z",
-   "stars_per_day": 247.3,
-   "readme": "https://github.com/RitOnchain/awesome-claude-trading/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "model"
-    ]
-   },
-   "flags": [
-    "no_clear_license"
-   ]
+   "flags": []
   },
   {
    "id": "anomalyco/bloodshot",
@@ -1099,11 +1057,11 @@
    "language": "C",
    "topics": [],
    "license": "MIT",
-   "stars": 4618,
-   "forks": 234,
+   "stars": 6040,
+   "forks": 318,
    "created_at": "2026-12-25T22:13:37Z",
-   "pushed_at": "2026-12-28T01:10:54Z",
-   "stars_per_day": 2171.4,
+   "pushed_at": "2026-12-29T03:25:08Z",
+   "stars_per_day": 1870.2,
    "readme": "https://github.com/anomalyco/bloodshot/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -1175,11 +1133,11 @@
     "rendering"
    ],
    "license": "MIT",
-   "stars": 4398,
-   "forks": 402,
+   "stars": 4628,
+   "forks": 423,
    "created_at": "2026-12-18T20:56:48Z",
-   "pushed_at": "2026-12-27T08:21:42Z",
-   "stars_per_day": 479.1,
+   "pushed_at": "2026-12-28T07:53:12Z",
+   "stars_per_day": 450.1,
    "readme": "https://github.com/Bndrwe/bob/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1187,8 +1145,8 @@
      "evidence": [
       {
        "quote": "lit by the lamps and the sun of the scene, with halos and beams. Fur and weather render on the CPU.",
-       "line": 228,
-       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L228"
+       "line": 227,
+       "source": "https://github.com/Bndrwe/bob/blob/main/README.md#L227"
       }
      ],
      "vendors": [
@@ -1229,8 +1187,8 @@
     },
     "install": [
      "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
-     "curl -fL --create-dirs -o ~/.local/bin/bob-gpu https://github.com/bndrwe/bob/releases/download/v1.3.2/bob-gpu-linux-x86_64",
-     "curl -fL --create-dirs -o ~/.local/bin/bob-fbx https://github.com/bndrwe/bob/releases/download/v1.3.2/bob-fbx-linux-x86_64",
+     "curl -fL --create-dirs -o ~/.local/bin/bob-gpu https://github.com/bndrwe/bob/releases/download/v1.3.3/bob-gpu-linux-x86_64",
+     "curl -fL --create-dirs -o ~/.local/bin/bob-fbx https://github.com/bndrwe/bob/releases/download/v1.3.3/bob-fbx-linux-x86_64",
      "curl -LO https://github.com/bndrwe/bob/releases/latest/download/bob-linux-x86_64"
     ],
     "kinds": [
@@ -1242,78 +1200,29 @@
    "flags": []
   },
   {
-   "id": "51bodila/quant-trading-math",
-   "url": "https://github.com/51bodila/quant-trading-math",
-   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-   "language": "Python",
+   "id": "context-dot-dev/blood-browser",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "language": "JavaScript",
    "topics": [
-    "algorithmic-trading",
-    "black-scholes",
-    "python",
-    "quant",
-    "quant-interview",
-    "quantitative-finance"
+    "automation",
+    "blood",
+    "browser",
+    "cdp",
+    "headless-browser",
+    "mcp",
+    "playwright",
+    "puppeteer",
+    "selenium",
+    "web-scraping"
    ],
    "license": "MIT",
-   "stars": 4188,
-   "forks": 908,
-   "created_at": "2026-12-09T22:03:13Z",
-   "pushed_at": "2026-12-10T17:31:23Z",
-   "stars_per_day": 230.9,
-   "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "pip install git+https://github.com/51bodila/quant-trading-math",
-     "pip install -e \".[dev]\""
-    ],
-    "kinds": [
-     "mcp_server",
-     "agent_skill",
-     "cli",
-     "library",
-     "model"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-   "language": "TypeScript",
-   "topics": [
-    "2d-animation",
-    "agent-skills",
-    "ai-agent",
-    "anime",
-    "arkit",
-    "avatar",
-    "cloudflare-workers",
-    "face-tracking",
-    "gemini",
-    "live2d"
-   ],
-   "license": "AGPL-3.0",
-   "stars": 4155,
-   "forks": 486,
-   "created_at": "2026-12-09T12:17:22Z",
-   "pushed_at": "2026-12-27T09:59:18Z",
-   "stars_per_day": 224.1,
-   "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
+   "stars": 4352,
+   "forks": 305,
+   "created_at": "2026-12-25T22:36:33Z",
+   "pushed_at": "2026-12-28T21:10:35Z",
+   "stars_per_day": 1354.2,
+   "readme": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md",
    "requirements": {
     "gpu": {
      "value": "unknown",
@@ -1321,30 +1230,54 @@
     },
     "os": {
      "mentioned": [
+      "linux",
+      "macos",
       "windows"
      ],
      "only": [],
      "evidence": [
       {
-       "quote": "安全警示：警惕冒充官方的 Windows 安装包。 第三方发布的 LangCore-Live2D-Studio-x64.7z 及其中的 LangCore-Live2D-Studio-x64.exe 不是本项目发布的，疑似含有恶意软件。请勿下载或运行。",
-       "line": 2,
-       "source": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md#L2"
+       "quote": "Windows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell.",
+       "line": 37,
+       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L37"
+      },
+      {
+       "quote": "Linux and macOS",
+       "line": 46,
+       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L46"
+      },
+      {
+       "quote": "Linux and macOS",
+       "line": 46,
+       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L46"
       }
      ]
     },
-    "runtimes": {},
+    "runtimes": {
+     "docker": {
+      "value": true,
+      "evidence": [
+       {
+        "quote": "docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com",
+        "line": 211,
+        "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L211"
+       }
+      ]
+     }
+    },
     "api_keys": {
      "names": [],
      "evidence": []
     },
     "install": [
-     "pnpm install",
-     "pnpm run dev",
-     "pnpm run build",
-     "pnpm run deploy"
+     "npx -y @context-dot-dev/blood-browser html example.com",
+     "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
+     "curl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'",
+     "docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com"
     ],
     "kinds": [
-     "agent_skill",
+     "mcp_server",
+     "cli",
      "library"
     ]
    },
@@ -1357,11 +1290,11 @@
    "language": "C++",
    "topics": [],
    "license": "NOASSERTION",
-   "stars": 4093,
-   "forks": 604,
+   "stars": 4201,
+   "forks": 616,
    "created_at": "2026-12-16T14:12:21Z",
-   "pushed_at": "2026-12-28T00:03:58Z",
-   "stars_per_day": 357.1,
+   "pushed_at": "2026-12-29T03:18:58Z",
+   "stars_per_day": 334.4,
    "readme": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1417,18 +1350,29 @@
    ]
   },
   {
-   "id": "QwenLM/Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "description": "",
-   "language": null,
-   "topics": [],
-   "license": null,
-   "stars": 3949,
-   "forks": 197,
-   "created_at": "2026-12-08T14:10:15Z",
-   "pushed_at": "2026-12-11T06:28:27Z",
-   "stars_per_day": 202.9,
-   "readme": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md",
+   "id": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+   "language": "TypeScript",
+   "topics": [
+    "2d-animation",
+    "agent-skills",
+    "ai-agent",
+    "anime",
+    "arkit",
+    "avatar",
+    "cloudflare-workers",
+    "face-tracking",
+    "gemini",
+    "live2d"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 4201,
+   "forks": 493,
+   "created_at": "2026-12-09T12:17:22Z",
+   "pushed_at": "2026-12-29T03:38:03Z",
+   "stars_per_day": 213.9,
+   "readme": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md",
    "requirements": {
     "gpu": {
      "value": "unknown",
@@ -1441,9 +1385,9 @@
      "only": [],
      "evidence": [
       {
-       "quote": "The JavaScript decoder reads these parameters, synthesizes a waveform for each window, and adds the waveforms where adjacent windows overlap. The figure labels the resulting waveform WaveAudio. In thi",
-       "line": 77,
-       "source": "https://github.com/QwenLM/Qwen-SVG/blob/main/README.md#L77"
+       "quote": "安全警示：警惕冒充官方的 Windows 安装包。 第三方发布的 LangCore-Live2D-Studio-x64.7z 及其中的 LangCore-Live2D-Studio-x64.exe 不是本项目发布的，疑似含有恶意软件。请勿下载或运行。",
+       "line": 2,
+       "source": "https://github.com/Misakago/langcore-live2d-studio/blob/main/README.md#L2"
       }
      ]
     },
@@ -1452,100 +1396,64 @@
      "names": [],
      "evidence": []
     },
-    "install": [],
-    "kinds": []
+    "install": [
+     "pnpm install",
+     "pnpm run dev",
+     "pnpm run build",
+     "pnpm run deploy"
+    ],
+    "kinds": [
+     "agent_skill",
+     "library"
+    ]
    },
-   "flags": [
-    "no_clear_license"
-   ]
+   "flags": []
   },
   {
-   "id": "anshpay/simbox",
-   "url": "https://github.com/anshpay/simbox",
-   "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+   "id": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
    "language": "Python",
    "topics": [
-    "apple",
-    "devtools",
-    "ios-simulator",
-    "kvm",
-    "linux",
-    "macos",
-    "qemu",
-    "swift",
-    "swiftui",
-    "vulkan"
+    "algorithmic-trading",
+    "black-scholes",
+    "python",
+    "quant",
+    "quant-interview",
+    "quantitative-finance"
    ],
    "license": "MIT",
-   "stars": 3800,
-   "forks": 343,
-   "created_at": "2026-12-08T11:49:20Z",
-   "pushed_at": "2026-12-27T03:31:47Z",
-   "stars_per_day": 194.3,
-   "readme": "https://github.com/anshpay/simbox/blob/main/README.md",
+   "stars": 4198,
+   "forks": 908,
+   "created_at": "2026-12-09T22:03:13Z",
+   "pushed_at": "2026-12-10T17:31:23Z",
+   "stars_per_day": 218.2,
+   "readme": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
    "requirements": {
     "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "On a 64-bit Intel or AMD Linux machine (allow 45 GB free disk for iOS, Vulkan GPU recommended with automatic CPU fallback):",
-       "line": 267,
-       "source": "https://github.com/anshpay/simbox/blob/main/README.md#L267"
-      },
-      {
-       "quote": "Troubleshooting Quick fixes for install, disk space, GPU, VM, and MCP issues.",
-       "line": 401,
-       "source": "https://github.com/anshpay/simbox/blob/main/README.md#L401"
-      }
-     ],
-     "vendors": [
-      "amd",
-      "apple"
-     ]
+     "value": "unknown",
+     "evidence": []
     },
     "os": {
-     "mentioned": [
-      "linux",
-      "macos"
-     ],
+     "mentioned": [],
      "only": [],
-     "evidence": [
-      {
-       "quote": "Give your AI coding agent a safe, repeatable way to reproduce bugs, inject HTTP faults, diff SQLite/JSON/plist state, and run iOS, Android, and macOS from one CLI.",
-       "line": 5,
-       "source": "https://github.com/anshpay/simbox/blob/main/README.md#L5"
-      },
-      {
-       "quote": "1. Check my OS, CPU architecture, libc and its version (on Linux), and whether uv and",
-       "line": 23,
-       "source": "https://github.com/anshpay/simbox/blob/main/README.md#L23"
-      }
-     ]
+     "evidence": []
     },
-    "runtimes": {
-     "python_min": {
-      "value": "3.12",
-      "evidence": [
-       {
-        "quote": "Python 3.12+ are installed.",
-        "line": 24,
-        "source": "https://github.com/anshpay/simbox/blob/main/README.md#L24"
-       }
-      ]
-     }
-    },
+    "runtimes": {},
     "api_keys": {
      "names": [],
      "evidence": []
     },
     "install": [
-     "uv tool install simbox==0.5.0",
-     "cargo install --path crates/simbox-cli --locked --bin simbox-v2",
-     "uv tool install ."
+     "pip install git+https://github.com/51bodila/quant-trading-math",
+     "pip install -e \".[dev]\""
     ],
     "kinds": [
      "mcp_server",
-     "cli"
+     "agent_skill",
+     "cli",
+     "library",
+     "model"
     ]
    },
    "flags": []
@@ -1560,11 +1468,11 @@
     "free-llm-api"
    ],
    "license": "NOASSERTION",
-   "stars": 3458,
-   "forks": 417,
+   "stars": 3480,
+   "forks": 422,
    "created_at": "2026-12-10T15:21:20Z",
    "pushed_at": "2026-12-10T21:54:21Z",
-   "stars_per_day": 198.6,
+   "stars_per_day": 187.9,
    "readme": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1611,182 +1519,6 @@
    ]
   },
   {
-   "id": "stencil-hq/tern",
-   "url": "https://github.com/stencil-hq/tern",
-   "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-   "language": "Rust",
-   "topics": [
-    "ai-agents",
-    "cross-platform",
-    "developer-tools",
-    "gpu-rendering",
-    "remote-terminal",
-    "rust",
-    "terminal",
-    "terminal-emulator",
-    "terminal-multiplexer"
-   ],
-   "license": "MIT",
-   "stars": 3413,
-   "forks": 389,
-   "created_at": "2026-12-08T23:15:03Z",
-   "pushed_at": "2026-12-28T01:12:24Z",
-   "stars_per_day": 178.8,
-   "readme": "https://github.com/stencil-hq/tern/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "A neoterminal for the Electron-weary. Tern is a multiplexing terminal on Stencil's own native UI stack — a retained DOM, a CSS engine, text shaping and a GPU renderer, all in Rust — with no web view o",
-       "line": 24,
-       "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L24"
-      },
-      {
-       "quote": "7 platforms · 13 built-in blocks · 73 command lenses · 5 GPU backends · 4 SDKs · 43 languages.",
-       "line": 26,
-       "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L26"
-      }
-     ],
-     "vendors": [
-      "apple"
-     ]
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Windows (PowerShell)",
-       "line": 36,
-       "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L36"
-      },
-      {
-       "quote": "macOS · Linux",
-       "line": 30,
-       "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L30"
-      },
-      {
-       "quote": "macOS · Linux",
-       "line": 30,
-       "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L30"
-      }
-     ]
-    },
-    "runtimes": {
-     "python_min": {
-      "value": "3.11",
-      "evidence": [
-       {
-        "quote": "Test fixtures, reference images and the docs' figures aren't stored in Git: just assets (Python 3.11 or later) fetches them from cdn.stencil.so, and the recipes that need them (tests, clippy, scenario",
-        "line": 120,
-        "source": "https://github.com/stencil-hq/tern/blob/main/README.md#L120"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "curl -fsSL https://stencil.so/tern.sh | sh"
-    ],
-    "kinds": [
-     "cli"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "context-dot-dev/blood-browser",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "language": "JavaScript",
-   "topics": [
-    "automation",
-    "blood",
-    "browser",
-    "cdp",
-    "headless-browser",
-    "mcp",
-    "playwright",
-    "puppeteer",
-    "selenium",
-    "web-scraping"
-   ],
-   "license": "MIT",
-   "stars": 3315,
-   "forks": 226,
-   "created_at": "2026-12-25T22:36:33Z",
-   "pushed_at": "2026-12-27T17:25:34Z",
-   "stars_per_day": 1570.5,
-   "readme": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Windows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell.",
-       "line": 31,
-       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L31"
-      },
-      {
-       "quote": "Linux and macOS",
-       "line": 40,
-       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L40"
-      },
-      {
-       "quote": "Linux and macOS",
-       "line": 40,
-       "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L40"
-      }
-     ]
-    },
-    "runtimes": {
-     "docker": {
-      "value": true,
-      "evidence": [
-       {
-        "quote": "docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com",
-        "line": 203,
-        "source": "https://github.com/context-dot-dev/blood-browser/blob/main/README.md#L203"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-     "npx -y @context-dot-dev/blood-browser html example.com",
-     "curl http://127.0.0.1:9222/v1/html -H 'Content-Type: application/json' -d '{\"url\":\"https://example.com\"}'",
-     "docker run --rm ghcr.io/context-dot-dev/blood-browser html example.com"
-    ],
-    "kinds": [
-     "mcp_server",
-     "cli",
-     "library"
-    ]
-   },
-   "flags": []
-  },
-  {
    "id": "PycKamil/skyfall",
    "url": "https://github.com/PycKamil/skyfall",
    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
@@ -1804,11 +1536,11 @@
     "voice-control"
    ],
    "license": "MIT",
-   "stars": 3161,
-   "forks": 251,
+   "stars": 3279,
+   "forks": 260,
    "created_at": "2026-12-19T22:45:06Z",
-   "pushed_at": "2026-12-27T23:24:29Z",
-   "stars_per_day": 390.0,
+   "pushed_at": "2026-12-28T23:55:52Z",
+   "stars_per_day": 356.1,
    "readme": "https://github.com/PycKamil/skyfall/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1824,8 +1556,8 @@
      "evidence": [
       {
        "quote": "AXEnhancedUserInterface , which can make window managers move its windows less",
-       "line": 295,
-       "source": "https://github.com/PycKamil/skyfall/blob/main/README.md#L295"
+       "line": 297,
+       "source": "https://github.com/PycKamil/skyfall/blob/main/README.md#L297"
       },
       {
        "quote": "A local-first computer-use agent for macOS.",
@@ -1855,11 +1587,11 @@
    "language": "C++",
    "topics": [],
    "license": "MIT",
-   "stars": 3144,
-   "forks": 432,
+   "stars": 3224,
+   "forks": 450,
    "created_at": "2026-12-11T16:31:45Z",
    "pushed_at": "2026-12-20T09:30:06Z",
-   "stars_per_day": 192.1,
+   "stars_per_day": 184.6,
    "readme": "https://github.com/petergpt/cpp-3d-styles/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1898,11 +1630,11 @@
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2882,
-   "forks": 326,
+   "stars": 2913,
+   "forks": 331,
    "created_at": "2026-12-16T14:01:50Z",
    "pushed_at": "2026-12-20T03:08:52Z",
-   "stars_per_day": 251.3,
+   "stars_per_day": 231.7,
    "readme": "https://github.com/SirilLM/siri-llm/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -1919,132 +1651,6 @@
        "quote": "- @xuhl945：反馈了 macOS 上证书要信任到系统级的问题。",
        "line": 99,
        "source": "https://github.com/SirilLM/siri-llm/blob/main/README.md#L99"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": []
-   },
-   "flags": []
-  },
-  {
-   "id": "erkamyaman/sleepytoken",
-   "url": "https://github.com/erkamyaman/sleepytoken",
-   "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "language": "Rust",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "automation",
-    "claude-code",
-    "cli",
-    "codex",
-    "coding-agents",
-    "gemini-cli",
-    "grok",
-    "llm"
-   ],
-   "license": "MIT",
-   "stars": 2874,
-   "forks": 264,
-   "created_at": "2026-12-08T11:07:44Z",
-   "pushed_at": "2026-12-27T19:27:49Z",
-   "stars_per_day": 146.7,
-   "readme": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Prebuilt binaries for macOS, Linux and Windows are on each",
-       "line": 124,
-       "source": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md#L124"
-      },
-      {
-       "quote": "Prebuilt binaries for macOS, Linux and Windows are on each",
-       "line": 124,
-       "source": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md#L124"
-      },
-      {
-       "quote": "Prebuilt binaries for macOS, Linux and Windows are on each",
-       "line": 124,
-       "source": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md#L124"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [
-      "LINEAR_API_KEY",
-      "OPENAI_API_KEY"
-     ],
-     "evidence": [
-      {
-       "quote": "Aider takes part only with a model or an API key: a key like OPENAI API KEY , AIDER MODEL , a",
-       "line": 158,
-       "source": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md#L158"
-      },
-      {
-       "quote": "Notion, Linear, Jira recent pages and your open issues, when NOTION TOKEN , LINEAR API KEY or JIRA URL + JIRA EMAIL + JIRA API TOKEN are set",
-       "line": 174,
-       "source": "https://github.com/erkamyaman/sleepytoken/blob/main/README.md#L174"
-      }
-     ]
-    },
-    "install": [
-     "brew install sleepytoken   # or: npm install -g sleepytoken, cargo install sleepytoken"
-    ],
-    "kinds": [
-     "mcp_server",
-     "cli",
-     "library",
-     "model"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "larp-more-better/larp-more-better",
-   "url": "https://github.com/larp-more-better/larp-more-better",
-   "description": "",
-   "language": "Rust",
-   "topics": [],
-   "license": "GPL-3.0",
-   "stars": 2699,
-   "forks": 249,
-   "created_at": "2026-12-10T22:43:24Z",
-   "pushed_at": "2026-12-26T16:20:23Z",
-   "stars_per_day": 157.8,
-   "readme": "https://github.com/larp-more-better/larp-more-better/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "General-purpose Windows x64 compatibility and translation runtime for Xbox Series (GDK) titles.",
-       "line": 3,
-       "source": "https://github.com/larp-more-better/larp-more-better/blob/main/README.md#L3"
       }
      ]
     },
@@ -2076,11 +1682,11 @@
     "dsh-plugin"
    ],
    "license": "Apache-2.0",
-   "stars": 2698,
-   "forks": 549,
+   "stars": 2795,
+   "forks": 569,
    "created_at": "2026-12-14T16:35:31Z",
-   "pushed_at": "2026-12-27T15:39:39Z",
-   "stars_per_day": 201.9,
+   "pushed_at": "2026-12-29T03:40:42Z",
+   "stars_per_day": 193.2,
    "readme": "https://github.com/nexu-io/opentv/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2088,13 +1694,13 @@
      "evidence": [
       {
        "quote": "- opentv-3d-sculta ( opentv://skills/sculta-3d ): Zero-GPU pure-Rust Sculta 3D white-box blocking wired into keyframes & video.",
-       "line": 137,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L137"
+       "line": 141,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L141"
       },
       {
        "quote": "OpenTV ships 210+ ready-to-remix video templates (short dramas, motion comics, AI films, music MVs, commercial TVCs, and pet IPs), end-to-end rendered films ( examples/ ), 5 zero-GPU Sculta 3D sets ( ",
-       "line": 173,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L173"
+       "line": 177,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L177"
       }
      ]
     },
@@ -2108,18 +1714,18 @@
      "evidence": [
       {
        "quote": "1. Launch Native Desktop App (macOS, Windows & Linux)",
-       "line": 95,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L95"
+       "line": 99,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L99"
       },
       {
        "quote": "1. Launch Native Desktop App (macOS, Windows & Linux)",
-       "line": 95,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L95"
+       "line": 99,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L99"
       },
       {
        "quote": "1. Launch Native Desktop App (macOS, Windows & Linux)",
-       "line": 95,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L95"
+       "line": 99,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L99"
       }
      ]
     },
@@ -2129,8 +1735,8 @@
       "evidence": [
        {
         "quote": "Backend & FFmpeg Node.js 22.19+, Hono 5, SSE, FFmpeg / FFprobe server/index.ts · server/media/ffmpeg.ts",
-        "line": 475,
-        "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L475"
+        "line": 479,
+        "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L479"
        }
       ]
      }
@@ -2142,13 +1748,13 @@
      "evidence": [
       {
        "quote": "cp .env.example .env.local add ATLASCLOUD API KEY (or sign in to OpenDesign Go in Settings)",
-       "line": 144,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L144"
+       "line": 148,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L148"
       },
       {
        "quote": "Account (2) opentv account login , opentv account status Browser sign-in to OpenDesign & API key status",
-       "line": 460,
-       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L460"
+       "line": 464,
+       "source": "https://github.com/nexu-io/opentv/blob/main/README.md#L464"
       }
      ]
     },
@@ -2167,17 +1773,295 @@
    "flags": []
   },
   {
+   "id": "larp-more-better/larp-more-better",
+   "url": "https://github.com/larp-more-better/larp-more-better",
+   "description": "",
+   "language": "Rust",
+   "topics": [],
+   "license": "GPL-3.0",
+   "stars": 2778,
+   "forks": 256,
+   "created_at": "2026-12-10T22:43:24Z",
+   "pushed_at": "2026-12-26T16:20:23Z",
+   "stars_per_day": 152.6,
+   "readme": "https://github.com/larp-more-better/larp-more-better/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "General-purpose Windows x64 compatibility and translation runtime for Xbox Series (GDK) titles.",
+       "line": 3,
+       "source": "https://github.com/larp-more-better/larp-more-better/blob/main/README.md#L3"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "topics": [
+    "3d-reconstruction",
+    "agent-skills",
+    "blender",
+    "camera-tracking",
+    "claude-code",
+    "python"
+   ],
+   "license": "MIT",
+   "stars": 2728,
+   "forks": 233,
+   "created_at": "2026-12-16T12:56:18Z",
+   "pushed_at": "2026-12-26T17:43:15Z",
+   "stars_per_day": 216.2,
+   "readme": "https://github.com/TiElixir/blender-anything/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {
+     "python_min": {
+      "value": "3.10",
+      "evidence": [
+       {
+        "quote": "You need Blender 5, ffmpeg and Python 3.10 or newer.",
+        "line": 49,
+        "source": "https://github.com/TiElixir/blender-anything/blob/main/README.md#L49"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": [
+     "agent_skill"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "id": "Cosmo/pectin",
+   "url": "https://github.com/Cosmo/pectin",
+   "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+   "language": "C",
+   "topics": [
+    "diy-electronics",
+    "macos",
+    "raspberry-pi",
+    "tinkering"
+   ],
+   "license": "MIT",
+   "stars": 2607,
+   "forks": 162,
+   "created_at": "2026-12-16T03:30:17Z",
+   "pushed_at": "2026-12-28T22:09:35Z",
+   "stars_per_day": 200.4,
+   "readme": "https://github.com/Cosmo/pectin/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "mentioned",
+     "evidence": [
+      {
+       "quote": "Desktop graphics Works GPU-accelerated, with a hardware cursor on both displays. Moving large windows can still stutter.",
+       "line": 67,
+       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L67"
+      }
+     ],
+     "vendors": [
+      "amd",
+      "apple"
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Desktop graphics Works GPU-accelerated, with a hardware cursor on both displays. Moving large windows can still stutter.",
+       "line": 67,
+       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L67"
+      },
+      {
+       "quote": "macOS on a Raspberry Pi. The Mac desktop you know, on a computer that fits in your hand.",
+       "line": 6,
+       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L6"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "aliumutidiz/frame-rust",
+   "url": "https://github.com/aliumutidiz/frame-rust",
+   "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+   "language": "Rust",
+   "topics": [
+    "animated-wallpaper",
+    "cubism",
+    "desktop-app",
+    "desktop-wallpaper",
+    "directx12",
+    "dx12",
+    "live-wallpaper",
+    "live2d",
+    "rust",
+    "video-wallpaper"
+   ],
+   "license": "GPL-3.0",
+   "stars": 2599,
+   "forks": 116,
+   "created_at": "2026-12-13T16:05:35Z",
+   "pushed_at": "2026-12-28T17:02:51Z",
+   "stars_per_day": 167.8,
+   "readme": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Live wallpapers and desktop widgets for Windows, written in Rust.",
+       "line": 8,
+       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L8"
+      },
+      {
+       "quote": "Linux (experimental)",
+       "line": 87,
+       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L87"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "LiteLoaderCC/LiteloaderCC",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+   "language": "JavaScript",
+   "topics": [
+    "anthropic",
+    "anthropic-claude",
+    "claude",
+    "claude-code",
+    "network",
+    "network-analysis",
+    "network-security",
+    "reverse-enginnering"
+   ],
+   "license": "NOASSERTION",
+   "stars": 2578,
+   "forks": 281,
+   "created_at": "2026-12-23T04:35:10Z",
+   "pushed_at": "2026-12-28T18:41:37Z",
+   "stars_per_day": 432.2,
+   "readme": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "linux",
+      "macos",
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "现已确认：Claude 桌面端 20.3155.2 的 Windows 和 macOS 版均已移除 umber-finch 设备检查模块 。官方安装包中不再包含 umber-finch.bin ， app.asar 中的相关代码也已全部消失；Linux 版的 app.asar 中同样没有发现。",
+       "line": 26,
+       "source": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/README.md#L26"
+      },
+      {
+       "quote": "现已确认：Claude 桌面端 20.3155.2 的 Windows 和 macOS 版均已移除 umber-finch 设备检查模块 。官方安装包中不再包含 umber-finch.bin ， app.asar 中的相关代码也已全部消失；Linux 版的 app.asar 中同样没有发现。",
+       "line": 26,
+       "source": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/README.md#L26"
+      },
+      {
+       "quote": "12 月 27 日 约 02:00 我在 Linux Do 发帖公开 umber-finch 的完整拆解",
+       "line": 20,
+       "source": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/README.md#L20"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
    "id": "Taichu-AI/ZDTaichu5.1-4B",
    "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
    "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
    "language": "Python",
    "topics": [],
    "license": "Apache-2.0",
-   "stars": 2541,
-   "forks": 3,
+   "stars": 2545,
+   "forks": 4,
    "created_at": "2026-12-18T15:11:56Z",
    "pushed_at": "2026-12-25T16:03:26Z",
-   "stars_per_day": 269.8,
+   "stars_per_day": 241.9,
    "readme": "https://github.com/Taichu-AI/ZDTaichu5.1-4B/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2233,107 +2117,44 @@
    "flags": []
   },
   {
-   "id": "TiElixir/blender-anything",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "language": "Python",
+   "id": "museaigen/awesome-muse-prompts",
+   "url": "https://github.com/museaigen/awesome-muse-prompts",
+   "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+   "language": null,
    "topics": [
-    "3d-reconstruction",
-    "agent-skills",
-    "blender",
-    "camera-tracking",
-    "claude-code",
-    "python"
+    "ai-image-prompts",
+    "ai-video-prompts",
+    "awesome-list",
+    "muse-ai",
+    "muse-image",
+    "muse-video",
+    "text-to-video"
    ],
    "license": "MIT",
-   "stars": 2538,
-   "forks": 216,
-   "created_at": "2026-12-16T12:56:18Z",
-   "pushed_at": "2026-12-26T17:43:15Z",
-   "stars_per_day": 220.4,
-   "readme": "https://github.com/TiElixir/blender-anything/blob/main/README.md",
+   "stars": 2369,
+   "forks": 304,
+   "created_at": "2026-12-11T06:47:32Z",
+   "pushed_at": "2026-12-22T08:33:38Z",
+   "stars_per_day": 132.5,
+   "readme": "https://github.com/museaigen/awesome-muse-prompts/blob/main/README.md",
    "requirements": {
     "gpu": {
      "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {
-     "python_min": {
-      "value": "3.10",
-      "evidence": [
-       {
-        "quote": "You need Blender 5, ffmpeg and Python 3.10 or newer.",
-        "line": 49,
-        "source": "https://github.com/TiElixir/blender-anything/blob/main/README.md#L49"
-       }
-      ]
-     }
-    },
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "agent_skill"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "Cosmo/pectin",
-   "url": "https://github.com/Cosmo/pectin",
-   "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
-   "language": "C",
-   "topics": [
-    "diy-electronics",
-    "macos",
-    "raspberry-pi",
-    "tinkering"
-   ],
-   "license": "MIT",
-   "stars": 2442,
-   "forks": 152,
-   "created_at": "2026-12-16T03:30:17Z",
-   "pushed_at": "2026-12-28T01:04:44Z",
-   "stars_per_day": 205.1,
-   "readme": "https://github.com/Cosmo/pectin/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "Desktop graphics Works GPU-accelerated, with a hardware cursor on both displays. Moving large windows can still stutter.",
-       "line": 66,
-       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L66"
-      }
-     ],
+     "evidence": [],
      "vendors": [
-      "amd",
       "apple"
      ]
     },
     "os": {
      "mentioned": [
-      "macos",
       "windows"
      ],
      "only": [],
      "evidence": [
       {
-       "quote": "Desktop graphics Works GPU-accelerated, with a hardware cursor on both displays. Moving large windows can still stutter.",
-       "line": 66,
-       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L66"
-      },
-      {
-       "quote": "macOS on a Raspberry Pi. The Mac desktop you know, on a computer that fits in your hand.",
-       "line": 6,
-       "source": "https://github.com/Cosmo/pectin/blob/main/README.md#L6"
+       "quote": "Outside park: dark-green lamp and low fence first, then docked dark carousel horses, pale castle, plush-toy pile, then broad colorful flags. After the wide cut, sky opens upper right with streaming fl",
+       "line": 230,
+       "source": "https://github.com/museaigen/awesome-muse-prompts/blob/main/README.md#L230"
       }
      ]
     },
@@ -2343,90 +2164,8 @@
      "evidence": []
     },
     "install": [],
-    "kinds": []
-   },
-   "flags": []
-  },
-  {
-   "id": "aliumutidiz/frame-rust",
-   "url": "https://github.com/aliumutidiz/frame-rust",
-   "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
-   "language": "Rust",
-   "topics": [
-    "animated-wallpaper",
-    "cubism",
-    "desktop-app",
-    "desktop-wallpaper",
-    "directx12",
-    "dx12",
-    "live-wallpaper",
-    "live2d",
-    "rust",
-    "video-wallpaper"
-   ],
-   "license": "GPL-3.0",
-   "stars": 2435,
-   "forks": 107,
-   "created_at": "2026-12-13T16:05:35Z",
-   "pushed_at": "2026-12-27T13:56:43Z",
-   "stars_per_day": 169.3,
-   "readme": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "mentioned",
-     "evidence": [
-      {
-       "quote": "Measured on Windows 11 (Ryzen 9 8945H, Radeon 780M, RTX 4070 idle), 1920×1080 at 30 FPS, on an earlier 2.x build.",
-       "line": 177,
-       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L177"
-      },
-      {
-       "quote": "Fullscreen or maximized app 0% GPU",
-       "line": 201,
-       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L201"
-      }
-     ],
-     "vendors": [
-      "nvidia",
-      "amd"
-     ]
-    },
-    "os": {
-     "mentioned": [
-      "linux",
-      "macos",
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Live wallpapers for Windows and Linux, written in Rust.",
-       "line": 8,
-       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L8"
-      },
-      {
-       "quote": "macOS ·",
-       "line": 46,
-       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L46"
-      },
-      {
-       "quote": "Live wallpapers for Windows and Linux, written in Rust.",
-       "line": 8,
-       "source": "https://github.com/aliumutidiz/frame-rust/blob/main/README.md#L8"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [
-     "cargo build --release -p frame-ui -p frame-tools",
-     "cargo xtask ci   # fmt, clippy and tests"
-    ],
     "kinds": [
-     "cli"
+     "model"
     ]
    },
    "flags": []
@@ -2438,11 +2177,11 @@
    "language": "TypeScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2324,
-   "forks": 85,
+   "stars": 2354,
+   "forks": 89,
    "created_at": "2026-12-10T17:27:35Z",
-   "pushed_at": "2026-12-28T00:16:11Z",
-   "stars_per_day": 134.1,
+   "pushed_at": "2026-12-28T23:16:37Z",
+   "stars_per_day": 127.7,
    "readme": "https://github.com/anomalyco/tear/blob/dev/README.md",
    "requirements": {
     "gpu": {
@@ -2485,132 +2224,17 @@
    "flags": []
   },
   {
-   "id": "museaigen/awesome-muse-prompts",
-   "url": "https://github.com/museaigen/awesome-muse-prompts",
-   "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
-   "language": null,
-   "topics": [
-    "ai-image-prompts",
-    "ai-video-prompts",
-    "awesome-list",
-    "muse-ai",
-    "muse-image",
-    "muse-video",
-    "text-to-video"
-   ],
-   "license": "MIT",
-   "stars": 2200,
-   "forks": 289,
-   "created_at": "2026-12-11T06:47:32Z",
-   "pushed_at": "2026-12-22T08:33:38Z",
-   "stars_per_day": 131.2,
-   "readme": "https://github.com/museaigen/awesome-muse-prompts/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": [],
-     "vendors": [
-      "apple"
-     ]
-    },
-    "os": {
-     "mentioned": [
-      "windows"
-     ],
-     "only": [],
-     "evidence": [
-      {
-       "quote": "Outside park: dark-green lamp and low fence first, then docked dark carousel horses, pale castle, plush-toy pile, then broad colorful flags. After the wide cut, sky opens upper right with streaming fl",
-       "line": 230,
-       "source": "https://github.com/museaigen/awesome-muse-prompts/blob/main/README.md#L230"
-      }
-     ]
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [],
-     "evidence": []
-    },
-    "install": [],
-    "kinds": [
-     "model"
-    ]
-   },
-   "flags": []
-  },
-  {
-   "id": "superdesk-one/superdesk",
-   "url": "https://github.com/superdesk-one/superdesk",
-   "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
-   "language": null,
-   "topics": [
-    "ai-agents",
-    "aster",
-    "binance",
-    "bybit",
-    "coingecko",
-    "coinmarketcap",
-    "crypto",
-    "crypto-screener",
-    "dex",
-    "hyperliquid"
-   ],
-   "license": null,
-   "stars": 2052,
-   "forks": 1,
-   "created_at": "2026-12-20T10:29:22Z",
-   "pushed_at": "2026-12-27T20:14:24Z",
-   "stars_per_day": 269.4,
-   "readme": "https://github.com/superdesk-one/superdesk/blob/main/README.md",
-   "requirements": {
-    "gpu": {
-     "value": "unknown",
-     "evidence": []
-    },
-    "os": {
-     "mentioned": [],
-     "only": [],
-     "evidence": []
-    },
-    "runtimes": {},
-    "api_keys": {
-     "names": [
-      "YOUR_API_KEY"
-     ],
-     "evidence": [
-      {
-       "quote": "Try it free: 4 skills for Claude, no API key",
-       "line": 146,
-       "source": "https://github.com/superdesk-one/superdesk/blob/main/README.md#L146"
-      },
-      {
-       "quote": "1. Create an API key on superdesk.one: Account → MCP . It comes with the MCP + PRO plan.",
-       "line": 163,
-       "source": "https://github.com/superdesk-one/superdesk/blob/main/README.md#L163"
-      }
-     ]
-    },
-    "install": [],
-    "kinds": [
-     "mcp_server"
-    ]
-   },
-   "flags": [
-    "no_clear_license"
-   ]
-  },
-  {
    "id": "SamG-Coder/ProcThreeTree",
    "url": "https://github.com/SamG-Coder/ProcThreeTree",
    "description": "",
    "language": "JavaScript",
    "topics": [],
    "license": "MIT",
-   "stars": 2034,
-   "forks": 279,
+   "stars": 2131,
+   "forks": 293,
    "created_at": "2026-12-11T20:35:36Z",
-   "pushed_at": "2026-12-27T08:08:58Z",
-   "stars_per_day": 125.6,
+   "pushed_at": "2026-12-28T23:44:13Z",
+   "stars_per_day": 123.2,
    "readme": "https://github.com/SamG-Coder/ProcThreeTree/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2639,7 +2263,7 @@
      "evidence": []
     },
     "install": [
-     "npm install three@0.187.0 https://github.com/SamG-Coder/ProcThreeTree/releases/download/v2.30.0/threejs-tree-gen-2.30.0.tgz",
+     "npm install three@0.187.0 https://github.com/SamG-Coder/ProcThreeTree/releases/download/v2.31.0/threejs-tree-gen-2.31.0.tgz",
      "npm ci",
      "npm run dev"
     ],
@@ -2657,11 +2281,11 @@
    "language": "Swift",
    "topics": [],
    "license": "GPL-3.0",
-   "stars": 2013,
-   "forks": 144,
+   "stars": 2058,
+   "forks": 145,
    "created_at": "2026-12-12T11:38:12Z",
    "pushed_at": "2026-12-26T17:55:30Z",
-   "stars_per_day": 129.3,
+   "stars_per_day": 123.4,
    "readme": "https://github.com/huami1314/Facet/blob/main/README.md",
    "requirements": {
     "gpu": {
@@ -2683,6 +2307,318 @@
        "source": "https://github.com/huami1314/Facet/blob/main/README.md#L62"
       }
      ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "cayden970207/nb3-pixel-craft",
+   "url": "https://github.com/cayden970207/nb3-pixel-craft",
+   "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse",
+   "language": "Python",
+   "topics": [
+    "agent-skill",
+    "cc0",
+    "gamedev",
+    "godot",
+    "indie-game",
+    "isometric",
+    "nano-banana-3",
+    "pixel-art",
+    "sprite-sheet",
+    "top-down"
+   ],
+   "license": "NOASSERTION",
+   "stars": 2054,
+   "forks": 234,
+   "created_at": "2026-12-13T03:00:55Z",
+   "pushed_at": "2026-12-27T04:34:33Z",
+   "stars_per_day": 128.1,
+   "readme": "https://github.com/cayden970207/nb3-pixel-craft/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Three times of day morning, sunset and night, each with real light and shadow. Windows and lamps light up in the evening",
+       "line": 142,
+       "source": "https://github.com/cayden970207/nb3-pixel-craft/blob/main/README.md#L142"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "npx skills add cayden970207/nb3-pixel-craft"
+    ],
+    "kinds": [
+     "agent_skill"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "superdesk-one/superdesk",
+   "url": "https://github.com/superdesk-one/superdesk",
+   "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+   "language": null,
+   "topics": [
+    "ai-agents",
+    "aster",
+    "binance",
+    "bybit",
+    "coingecko",
+    "coinmarketcap",
+    "crypto",
+    "crypto-screener",
+    "dex",
+    "hyperliquid"
+   ],
+   "license": null,
+   "stars": 2049,
+   "forks": 1,
+   "created_at": "2026-12-20T10:29:22Z",
+   "pushed_at": "2026-12-28T17:41:39Z",
+   "stars_per_day": 235.0,
+   "readme": "https://github.com/superdesk-one/superdesk/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [
+      "YOUR_API_KEY"
+     ],
+     "evidence": [
+      {
+       "quote": "Try it free: 4 skills for Claude, no API key",
+       "line": 150,
+       "source": "https://github.com/superdesk-one/superdesk/blob/main/README.md#L150"
+      },
+      {
+       "quote": "1. Create an API key on superdesk.one: Account → MCP . It comes with the MCP + PRO plan.",
+       "line": 167,
+       "source": "https://github.com/superdesk-one/superdesk/blob/main/README.md#L167"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "mcp_server"
+    ]
+   },
+   "flags": [
+    "no_clear_license"
+   ]
+  },
+  {
+   "id": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+   "language": "Swift",
+   "topics": [
+    "appkit",
+    "apple-intelligence",
+    "apple-maps",
+    "apple-news",
+    "apple-silicon",
+    "cat-app",
+    "chatgpt",
+    "claude",
+    "deepseek",
+    "gemini"
+   ],
+   "license": "GPL-3.0",
+   "stars": 1997,
+   "forks": 137,
+   "created_at": "2026-12-16T07:40:07Z",
+   "pushed_at": "2026-12-28T01:35:41Z",
+   "stars_per_day": 155.6,
+   "readme": "https://github.com/yushu-ing/MacOverseas/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [
+      "macos"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "原生 macOS 跨区 Apple 生态体检与解锁启动台",
+       "line": 25,
+       "source": "https://github.com/yushu-ing/MacOverseas/blob/main/README.md#L25"
+      }
+     ]
+    },
+    "runtimes": {},
+    "api_keys": {
+     "names": [],
+     "evidence": [
+      {
+       "quote": "- Siri 使用任何模型（仅限 macOS 27.3 26C62 千问桥接，仅主动启用时） ：写入或移除 /Library/Application Support/MacOverseas/QwenBridge/ （经 SHA-256 验签的 MacQwenBridgeHelper ）、 /Library/LaunchDaemons/com.chuupiaye.macoverseas.qwenbr",
+       "line": 184,
+       "source": "https://github.com/yushu-ing/MacOverseas/blob/main/README.md#L184"
+      },
+      {
+       "quote": "- 仅当你主动配置并启用 「Siri 使用任何模型（千问桥接）」 时，本地守护进程与配置弹窗才会向你自行填写的模型 API 端点（如 OpenAI / Anthropic / Gemini / xAI / DeepSeek 或自定义地址）发起模型拉取、连通测试与对话转发请求，并通过系统 DNS 或公共 DNS（ 223.5.5.5 / 119.29.29.29 / 1.1.1.1 ）绕过 /etc",
+       "line": 198,
+       "source": "https://github.com/yushu-ing/MacOverseas/blob/main/README.md#L198"
+      }
+     ]
+    },
+    "install": [],
+    "kinds": [
+     "cli"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "id": "recompdev/tequila",
+   "url": "https://github.com/recompdev/tequila",
+   "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+   "language": "HLSL",
+   "topics": [],
+   "license": "GPL-3.0",
+   "stars": 1975,
+   "forks": 140,
+   "created_at": "2026-12-11T20:13:49Z",
+   "pushed_at": "2026-12-29T01:37:37Z",
+   "stars_per_day": 114.1,
+   "readme": "https://github.com/recompdev/tequila/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "required",
+     "evidence": [
+      {
+       "quote": "Component Entry (8–10 GB VRAM) Recommended (12 GB VRAM) High-End (16 GB+ VRAM)",
+       "line": 95,
+       "source": "https://github.com/recompdev/tequila/blob/main/README.md#L95"
+      }
+     ],
+     "vendors": [
+      "nvidia",
+      "amd"
+     ]
+    },
+    "vram_gb_min": {
+     "value": 10.0,
+     "evidence": [
+      {
+       "quote": "Component Entry (8–10 GB VRAM) Recommended (12 GB VRAM) High-End (16 GB+ VRAM)",
+       "line": 95,
+       "source": "https://github.com/recompdev/tequila/blob/main/README.md#L95"
+      }
+     ]
+    },
+    "ram_gb_min": {
+     "value": 16.0,
+     "evidence": [
+      {
+       "quote": "RAM 16 GB (disable pipeline RAM retention if tight) 32 GB 32 GB+",
+       "line": 99,
+       "source": "https://github.com/recompdev/tequila/blob/main/README.md#L99"
+      }
+     ]
+    },
+    "os": {
+     "mentioned": [
+      "windows"
+     ],
+     "only": [],
+     "evidence": [
+      {
+       "quote": "Tequila v0.8.2 is a Windows D3D12 compatibility runtime with its own desktop launcher, focused on clean visuals, smooth frame pacing, and stability on NVIDIA RTX GPUs (8 GB to 16 GB+) and modern multi",
+       "line": 5,
+       "source": "https://github.com/recompdev/tequila/blob/main/README.md#L5"
+      }
+     ]
+    },
+    "runtimes": {
+     "node_min": {
+      "value": 22,
+      "evidence": [
+       {
+        "quote": "Requirements: Rust toolchain ( x86 64-pc-windows-msvc ), LLVM/Clang, Windows SDK, dxc.exe , and Node.js 22+ (for the launcher frontend).",
+        "line": 135,
+        "source": "https://github.com/recompdev/tequila/blob/main/README.md#L135"
+       }
+      ]
+     }
+    },
+    "api_keys": {
+     "names": [],
+     "evidence": []
+    },
+    "install": [
+     "cargo build --release --locked -p larp --bin tequila"
+    ],
+    "kinds": []
+   },
+   "flags": []
+  },
+  {
+   "id": "canaone-ca/canada-one",
+   "url": "https://github.com/canaone-ca/canada-one",
+   "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+   "language": "JavaScript",
+   "topics": [
+    "accessibility",
+    "canada",
+    "city-guide",
+    "classifieds",
+    "english-language",
+    "local-news",
+    "newcomers",
+    "offline-first",
+    "progressive-web-app",
+    "public-transit"
+   ],
+   "license": "CC-BY-4.0",
+   "stars": 1958,
+   "forks": 4,
+   "created_at": "2026-12-24T10:10:00Z",
+   "pushed_at": "2026-12-28T08:34:29Z",
+   "stars_per_day": 413.8,
+   "readme": "https://github.com/canaone-ca/canada-one/blob/main/README.md",
+   "requirements": {
+    "gpu": {
+     "value": "unknown",
+     "evidence": []
+    },
+    "os": {
+     "mentioned": [],
+     "only": [],
+     "evidence": []
     },
     "runtimes": {},
     "api_keys": {
