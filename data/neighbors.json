@@ -1,10 +1,10 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-30T01:55:41Z",
+ "generated_at": "2026-12-31T01:46:34Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 428,
+ "listed_on_organizers_list": 437,
  "checked": 250,
  "passed": 225,
  "items": [
