@@ -1,10 +1,10 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2026-12-31T01:46:34Z",
+ "generated_at": "2027-01-01T01:57:06Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
- "listed_on_organizers_list": 437,
+ "listed_on_organizers_list": 484,
  "checked": 250,
  "passed": 225,
  "items": [
@@ -2172,7 +2172,7 @@
    "name": "ShambaLink",
    "network_url": "https://shambalink.codewitheugene.top/shambalink",
    "site": "https://shambalink.codewitheugene.top/",
-   "description": "A farmer's assistant that asks independent agro dealer sites on their own origins for quotes, compares them against a private budget only the browser knows, and reserves the best verified quote in the dealer's own window. Deterministic quo…",
+   "description": "Neighbours combine seed and fertiliser orders into one delivery from independent dealer sites on their own origins. Each household's page checks the prices and its share against a budget only that browser knows, and answers with a signed y…",
    "description_from": "organizers' list",
    "found_via": "organizers_list",
    "check": {
