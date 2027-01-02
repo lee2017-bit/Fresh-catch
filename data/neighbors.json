@@ -1,12 +1,12 @@
 {
  "schema": "fresh-catch/neighbors/v1",
- "generated_at": "2027-01-01T01:57:06Z",
+ "generated_at": "2027-01-02T02:01:13Z",
  "method": "Candidates come from the organizers' list of agentic websites and, one hop out, from the links.json of sites that pass. Each is checked with the organizers' check_partner.mjs from this site's origin; only sites with no errors are listed. Their files were read, nothing of theirs was run, and their agents were never called. Names and descriptions are their words, shortened.",
  "checker": "cognizant-ai-labs/agentic-web skills/agentify-website/scripts/check_partner.mjs",
  "origin": "https://lee2017-bit.github.io",
  "listed_on_organizers_list": 484,
  "checked": 250,
- "passed": 225,
+ "passed": 224,
  "items": [
   {
    "name": "AccessRelay",
@@ -2457,18 +2457,6 @@
    }
   },
   {
-   "name": "Trido",
-   "network_url": "https://trido.vercel.app/trido_classroom",
-   "site": "https://trido.vercel.app/",
-   "description": "A voice-first classroom smartboard, built with a teacher who has motor disabilities. The teacher says \"Prepare a photosynthesis lesson for grade 7\" and four agents plan the lesson for Indonesia's Kurikulum Merdeka and build it on the board…",
-   "description_from": "organizers' list",
-   "found_via": "organizers_list",
-   "check": {
-    "passed": true,
-    "warnings": 0
-   }
-  },
-  {
    "name": "Trip Relay",
    "network_url": "https://pham-canh.github.io/trip-relay/skyline_air",
    "site": "https://pham-canh.github.io/trip-relay/",
@@ -2489,7 +2477,7 @@
    "found_via": "organizers_list",
    "check": {
     "passed": true,
-    "warnings": 2
+    "warnings": 8
    }
   },
   {
